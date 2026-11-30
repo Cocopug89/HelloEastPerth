@@ -146,4 +146,12 @@ window.EPCG_EVENTS = [
   { d:"2026-12-18", t:"Carols by Candlelight", type:"community", submitted:true, time:"6 pm to 9.30 pm",
     venue:"St Andrew's Church, 182 Bennett St, East Perth",
     note:"Carols by candlelight at St Andrew's Church, with a shared-plate dinner. Bring a plate to share." }
+  ,
+  /* Added 30 Nov 2026 from the November 2026 newsletter (sent 30 Nov, mailchi.mp/b1aafc5c166e). A City of Perth
+     event run in collaboration with EPCG, so type epcg. Time is the newsletter's "from 4 pm"; the scraped Visit
+     Perth listing (hub-data.js) stays in What's On as well. */
+  { d:"2026-12-06", t:"Brass on the Grass", type:"epcg", time:"from 4 pm",
+    venue:"Victoria Gardens, Royal St, East Perth",
+    note:"Our end-of-year neighbourhood celebration. Christmas favourites from the WA Brass Band, East Perth Community Choir and Highgate Primary School, food trucks, and letters to Santa for the kids. Free and all ages. Come and say hello at the EPCG table.",
+    url:"https://www.visitperth.com/events/brass-on-the-grass/" }
 ];
