@@ -1,9 +1,9 @@
 // Built by _build/build_map.py from the EPCG Business Directory. Public fields only. Do not hand-edit.
 window.EAT_DRINK_META = {
- generated: "2026-11-03 14:26"
+ generated: "2026-12-01 13:44"
 };
 window.EAT_DRINK = {
- "built": "2026-11-03",
+ "built": "2026-12-01",
  "count": 98,
  "venues": [
   {
@@ -42,6 +42,20 @@ window.EAT_DRINK = {
    "pin": "checked address",
    "lat": -31.959437,
    "lng": 115.869241
+  },
+  {
+   "id": "M-0003",
+   "name": "Alejandro’s restaurant",
+   "kind": "restaurant",
+   "cuisine": "",
+   "address": "11 Moreau Parade, East Perth WA 6004",
+   "precinct": "Riverside and Queens Riverside",
+   "website": "",
+   "socials": [],
+   "checked": "online 2026-12-01",
+   "pin": "checked building",
+   "lat": -31.960874,
+   "lng": 115.877495
   },
   {
    "id": "B-0504",
@@ -763,29 +777,6 @@ window.EAT_DRINK = {
    ],
    "checked": "online 2026-10-04",
    "pin": "checked venue",
-   "lat": -31.960448,
-   "lng": 115.872792
-  },
-  {
-   "id": "B-0390",
-   "name": "Kinky Lizard Cafe Espresso Bar",
-   "kind": "cafe",
-   "cuisine": "",
-   "address": "Unit 78a/20 Royal St, East Perth WA 6004",
-   "precinct": "Royal St and Claisebrook Cove",
-   "website": "http://www.kinkylizard.com.au/",
-   "socials": [
-    {
-     "k": "Instagram",
-     "u": "https://www.instagram.com/kinkylizard"
-    },
-    {
-     "k": "Facebook",
-     "u": "https://www.facebook.com/kinkylizardespressobar"
-    }
-   ],
-   "checked": "online 2026-10-04",
-   "pin": "checked venue",
    "lat": -31.952955,
    "lng": 115.879445
   },
@@ -802,6 +793,20 @@ window.EAT_DRINK = {
    "pin": "checked venue",
    "lat": -31.958624,
    "lng": 115.868665
+  },
+  {
+   "id": "M-0002",
+   "name": "La Veen Coffee - Maison",
+   "kind": "cafe",
+   "cuisine": "Coffee shop",
+   "address": "10 Adelaide Terrace, East Perth WA 6004",
+   "precinct": "Adelaide Tce and Terrace Rd",
+   "website": "https://www.laveencoffee.com.au/pages/maison",
+   "socials": [],
+   "checked": "online 2026-12-01",
+   "pin": "checked building",
+   "lat": -31.96101,
+   "lng": 115.876538
   },
   {
    "id": "B-0392",
@@ -1186,9 +1191,9 @@ window.EAT_DRINK = {
     }
    ],
    "checked": "online 2026-10-04",
-   "pin": "checked building",
-   "lat": -31.961408,
-   "lng": 115.874591
+   "pin": "address",
+   "lat": -31.961395,
+   "lng": 115.874626
   },
   {
    "id": "B-0284",
@@ -1205,9 +1210,9 @@ window.EAT_DRINK = {
     }
    ],
    "checked": "online 2026-10-04",
-   "pin": "checked address",
-   "lat": -31.964614,
-   "lng": 115.878282
+   "pin": "building",
+   "lat": -31.964489,
+   "lng": 115.878398
   },
   {
    "id": "B-0146",
@@ -1446,24 +1451,10 @@ window.EAT_DRINK = {
    "precinct": "Hay St east, Plain St, Goderich St, Bennett St",
    "website": "",
    "socials": [],
-   "checked": "online 2026-11-03",
+   "checked": "online 2026-12-01",
    "pin": "checked venue",
    "lat": -31.957548,
    "lng": 115.868242
-  },
-  {
-   "id": "B-N0078",
-   "name": "The Houseology Club",
-   "kind": "bar",
-   "cuisine": "Night club",
-   "address": "237 Hay St, East Perth WA 6004",
-   "precinct": "Hay St east, Plain St, Goderich St, Bennett St",
-   "website": "",
-   "socials": [],
-   "checked": "online 2026-10-04",
-   "pin": "checked building",
-   "lat": -31.958512,
-   "lng": 115.871458
   },
   {
    "id": "B-0157",
@@ -1730,7 +1721,7 @@ window.EAT_DRINK = {
    "precinct": "Hay St east, Plain St, Goderich St, Bennett St",
    "website": "",
    "socials": [],
-   "checked": "online 2026-11-03",
+   "checked": "online 2026-12-01",
    "pin": "checked address",
    "lat": -31.95762,
    "lng": 115.868863
