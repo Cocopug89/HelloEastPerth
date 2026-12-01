@@ -294,6 +294,29 @@
   };
 
 
+  /* BRASS ON THE GRASS, Victoria Gardens, Sun 6 Dec 2026. Live 1 Dec 2026 on ALL THREE boards (Graham Bolton, by
+     phone to Jason, 1 Dec: feature it more prominently until Sunday, with a picnic-style photo). A City of Perth
+     event run with EPCG (epcg-events.js, from the November newsletter), so "Community Event", never Sponsored.
+     SOURCES: time 4 to 7 pm and free from the City's approval EVI-2026/187 (hub-data.js); line-up, food trucks and
+     Santa from the November 2026 newsletter (epcg-events.js entry).
+     ARTWORK: brass-on-the-grass-2026.jpg, a 720x1200 crop of EPCG's own photo of the 2025 event (library file
+     "Brass on the Grass Crowd - Day - Credit EPCG"), picnic rug in front, stage behind, by
+     `11 EPCG/East Perth Community Group/Communications/_build/build_hub_card_brass.py`.
+     Drops off after 6 Dec on its own: east goes back to EASTSIDE, central and west fall back. */
+  var BRASS = {
+    img:   "brass-on-the-grass-2026.jpg",
+    alt:   "Families on picnic rugs and chairs on the lawn at Brass on the Grass in Victoria Gardens, East Perth",
+    name:  "Brass on the Grass",
+    blurb: "Bring a rug and a picnic to our end-of-year neighbourhood celebration: Christmas favourites from the <b>WA Brass Band</b>, <b>East Perth Community Choir</b> and <b>Highgate Primary School</b>, food trucks and letters to Santa.",
+    highlight: "🎺 <b>Free, all ages.</b> Come and say hello at the EPCG table.",
+    meta:  "📅 Sun 6 Dec, 4 to 7 pm &nbsp;&middot;&nbsp; 📍 Victoria Gardens, Royal St, East Perth &nbsp;&middot;&nbsp; Photo: EPCG",
+    ribbon:"🎺 Community Event",
+    thumbpos:"50% 78%",  /* phone strip crop: the picnic rug */
+    until: "2026-12-06",
+    ctas:  [{label:"Event details", href:"https://www.visitperth.com/events/brass-on-the-grass/", style:"b1"}]
+  };
+
+
   /* Perth has no daylight saving, so UTC+8 all year gives today's Perth date. */
   var TODAY = new Date(Date.now() + 8*3600*1000).toISOString().slice(0,10);
   function live(c){ return (c && (!c.until || TODAY <= c.until)) ? c : null; }
@@ -301,9 +324,10 @@
   /* A zone whose card has passed its `until` resolves to null and the boards fall back to
      FALLBACK. Expired cards can stay in the file; they no longer render. */
   window.SPOTLIGHT = {
-    east:    live(EASTSIDE),  /* 8 Nov to 31 Dec 2026, then falls back to WIRIN (east's card since 1 Oct). */
-    central: live(HUMANLIB),  /* 9 to 21 Nov 2026, then falls back */
-    west:    live(MOON),      /* expired 28 Sep 2026, falls back */
+    /* BRASS leads all three boards to 6 Dec 2026, then each zone returns to what it had. */
+    east:    live(BRASS) || live(EASTSIDE),  /* EASTSIDE 8 Nov to 31 Dec 2026, then falls back to WIRIN */
+    central: live(BRASS) || live(HUMANLIB),  /* HUMANLIB expired 21 Nov 2026, falls back */
+    west:    live(BRASS) || live(MOON),      /* MOON expired 28 Sep 2026, falls back */
     FALLBACK: WIRIN           /* undated. Swap for an "advertise here" card once selling */
   };
 })();
