@@ -1,8 +1,8 @@
 {
  "meta": {
-  "db_version": 116,
+  "db_version": 117,
   "first_built": "2026-07-08",
-  "last_scrape": "2026-12-02",
+  "last_scrape": "2026-12-03",
   "source": "https://www.transperth.wa.gov.au/service-updates",
   "coordinate_source": "data.wa.gov.au PTA-001 (ArcGIS: https://public-services.slip.wa.gov.au/public/rest/services/SLIP_Public_Services/Transport/MapServer/14). Query by stopnumber (bus/CAT) or stopname LIKE (rail), outSR=4326. Exact stop/station coordinates, not approximations.",
   "scope": "City of Perth LGA only",
@@ -80,50 +80,6 @@
      -31.95650944364326,
      115.8837900004289,
      "Matagarup Bridge CAT 79"
-    ]
-   ]
-  },
-  {
-   "id": "26329",
-   "zones": [
-    "east"
-   ],
-   "mode": "cat",
-   "sev": "medium",
-   "title": "Yellow CAT - Claisebrook, Health Dept and Education Dept Stops Not in Use (Wed 2 Dec)",
-   "routes": "Yellow CAT",
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "ongoing": false,
-   "loc": "Royal St and City Farm Pl, East Perth",
-   "stops": "Claisebrook Station CAT 45 (ID 16965), Health Department CAT 46 (16957) and CAT 78 (16956), Education Department CAT 47 (16958) and CAT 77 (16955)",
-   "impact": "Wed 2 Dec, 12.00pm to 12.30pm, Yellow CAT disrupted for road closures and five East Perth stops not in use; Yellow CAT services Fielder St Claisebrook Station (16966) for the duration only; minor delays possible",
-   "url": "https://www.transperth.wa.gov.au/Service-Updates/Service-Update-Details/26329",
-   "pts": [
-    [
-     -31.950934198220878,
-     115.87120381797048,
-     "Claisebrook Station CAT 45"
-    ],
-    [
-     -31.951998333094334,
-     115.87100444448917,
-     "Health Department CAT 46"
-    ],
-    [
-     -31.952105000156745,
-     115.87072000038307,
-     "Health Department CAT 78"
-    ],
-    [
-     -31.95210111106384,
-     115.8725738882224,
-     "Education Department CAT 47"
-    ],
-    [
-     -31.952183021027864,
-     115.87222808999331,
-     "Education Department CAT 77"
     ]
    ]
   },
@@ -663,6 +619,30 @@
      -31.94956,
      115.87224,
      "Claisebrook Station"
+    ]
+   ]
+  },
+  {
+   "id": "26354",
+   "zones": [
+    "central"
+   ],
+   "mode": "train",
+   "sev": "medium",
+   "title": "Airport, Ellenbrook & Midland Lines - Day Closure (Perth-High Wycombe, Perth-Ellenbrook, Perth-Midland)",
+   "routes": "Airport, Ellenbrook & Midland lines",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "ongoing": false,
+   "loc": "Perth Station",
+   "stops": "Perth Station (lines disrupted Perth-High Wycombe, Perth-Ellenbrook, Perth-Midland)",
+   "impact": "Sun 17 Jan 2027, day closure, Airport, Ellenbrook and Midland lines disrupted from Perth to High Wycombe, Ellenbrook and Midland",
+   "url": "https://www.transperth.wa.gov.au/Service-Updates/Service-Update-Details/26354",
+   "pts": [
+    [
+     -31.95118,
+     115.86004,
+     "Perth Station"
     ]
    ]
   },
@@ -1431,6 +1411,22 @@
   {
    "id": "26332",
    "reason": "Route 999 stops are Centenary Av, Wilson/Waterford - outside the City."
+  },
+  {
+   "id": "26335",
+   "reason": "Routes 19/360/960 stops are Alexander Dr, Menora/Mount Lawley/Inglewood - outside the City."
+  },
+  {
+   "id": "26339",
+   "reason": "Route 990 and Surf CAT stops are Scarborough (Princess Rd to Gildercliffe St) - outside the City; Surf CAT is not a City CAT."
+  },
+  {
+   "id": "26355/26357/26358/26359/26360",
+   "reason": "Yanchep (Clarkson-Yanchep), Armadale (Cannington-Byford), Fremantle (Claremont-Fremantle) and Midland (Bayswater-Midland) closures - no City station affected."
+  },
+  {
+   "id": "26329",
+   "reason": "Yellow CAT 2 Dec stops: dropped as ended 2 Dec and off the Transperth list."
   }
  ]
 }
