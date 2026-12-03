@@ -1,10 +1,10 @@
 // Built by _build/build_map.py from the EPCG Business Directory. Public fields only. Do not hand-edit.
 window.EAT_DRINK_META = {
- generated: "2026-12-01 13:44"
+ generated: "2026-12-03 15:06"
 };
 window.EAT_DRINK = {
- "built": "2026-12-01",
- "count": 98,
+ "built": "2026-12-03",
+ "count": 97,
  "venues": [
   {
    "id": "B-0289",
@@ -42,20 +42,6 @@ window.EAT_DRINK = {
    "pin": "checked address",
    "lat": -31.959437,
    "lng": 115.869241
-  },
-  {
-   "id": "M-0003",
-   "name": "Alejandro’s restaurant",
-   "kind": "restaurant",
-   "cuisine": "",
-   "address": "11 Moreau Parade, East Perth WA 6004",
-   "precinct": "Riverside and Queens Riverside",
-   "website": "",
-   "socials": [],
-   "checked": "online 2026-12-01",
-   "pin": "checked building",
-   "lat": -31.960874,
-   "lng": 115.877495
   },
   {
    "id": "B-0504",
