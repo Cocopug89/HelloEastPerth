@@ -154,4 +154,71 @@ window.EPCG_EVENTS = [
     venue:"Victoria Gardens, Royal St, East Perth",
     note:"Our end-of-year neighbourhood celebration. Christmas favourites from the WA Brass Band, East Perth Community Choir and Highgate Primary School, food trucks, and letters to Santa for the kids. Free and all ages. Come and say hello at the EPCG table.",
     url:"https://www.visitperth.com/events/brass-on-the-grass/" }
+  ,
+  /* Added 3 Dec 2026 on Jason's instruction, from the State Buildings newsletter "December at State Buildings"
+     (jason.bo@gmail.com, 3 Dec 2026 10:00), checked against the venue's own pages the same day. Cathedral Square
+     is in the CBD, not the East Perth precincts. One entry per Friday so each shows on its day. */
+  { d:"2026-12-04", t:"Friday Lunchtime Acoustics: Trent Williams", type:"community", time:"12 to 1.30 pm",
+    venue:"Cathedral Square lawn, St Georges Tce and Barrack St, Perth",
+    note:"Free live music on the lawn at Cathedral Square, with local Perth musicians playing through Friday lunch.",
+    url:"https://statebuildings.com/events/acoustic-sessions-at-cathedral-square" }
+  ,
+  { d:"2026-12-11", t:"Friday Lunchtime Acoustics: Julius Lutero", type:"community", time:"12 to 1.30 pm",
+    venue:"Cathedral Square lawn, St Georges Tce and Barrack St, Perth",
+    note:"Free live music on the lawn at Cathedral Square, with local Perth musicians playing through Friday lunch.",
+    url:"https://statebuildings.com/events/acoustic-sessions-at-cathedral-square" }
+  ,
+  { d:"2026-12-18", t:"Friday Lunchtime Acoustics: Julius Lutero", type:"community", time:"12 to 1.30 pm",
+    venue:"Cathedral Square lawn, St Georges Tce and Barrack St, Perth",
+    note:"Free live music on the lawn at Cathedral Square, the last of the December lunchtime sets.",
+    url:"https://statebuildings.com/events/acoustic-sessions-at-cathedral-square" }
+  ,
+  /* Same source. The venue page gives Wednesdays and Fridays at 4 pm with no end date; the newsletter says
+     "throughout December", so d is the last Wednesday of the month. Price is the venue's "From $35". */
+  { d:"2026-12-30", t:"State Buildings Summer Heritage Tours", type:"community", time:"Wednesdays and Fridays, 4 to 4.45 pm, through December",
+    venue:"Postal Hall, State Buildings, St Georges Tce and Barrack St, Perth",
+    note:"A 45-minute tour of the history and hidden details of the 140-year-old State Buildings, led by the concierge team. Meet under the clock in Postal Hall. From $35, booked through the venue.",
+    url:"https://statebuildings.com/events/heritage-tours-summer" }
+  ,
+  /* Added 3 Dec 2026 on Jason's instruction: St George's Cathedral's Christmas run only, read from the cathedral's
+     ChurchSuite calendar (perthcathedral.churchsuite.com, the calendar embedded at perthcathedral.org/calendar-2/).
+     Services, guided tours and parish events are deliberately left off. The calendar gives no price for these, so
+     none is stated. A Goldfields Christmas Carol (4 Dec) is left off because hub-data.js already carries it from Destination Perth.
+     CBD, not the East Perth precincts. */
+  { d:"2026-12-18", t:"Open Night at the Cathedral", type:"community", time:"6.30 to 9 pm",
+    venue:"St George's Cathedral, 38 St Georges Tce, Perth",
+    note:"An open evening at St George's Cathedral in the lead-up to Christmas.",
+    url:"https://perthcathedral.churchsuite.com/events/oewfzmwd" }
+  ,
+  { d:"2026-12-19", t:"Family Nativity Service", type:"community", time:"10.30 am to 12 pm",
+    venue:"St George's Cathedral, 38 St Georges Tce, Perth",
+    note:"A Christmas nativity service for families at St George's Cathedral.",
+    url:"https://perthcathedral.churchsuite.com/events/bttbjplz" }
+  ,
+  { d:"2026-12-20", t:"Lessons and Carols", type:"community", time:"7.30 to 9 pm",
+    venue:"St George's Cathedral, 38 St Georges Tce, Perth",
+    note:"The cathedral's service of Christmas readings and carols, the first of three evenings (also 23 and 24 December).",
+    url:"https://perthcathedral.churchsuite.com/events/pvi1hh0m" }
+  ,
+  { d:"2026-12-21", t:"Simply Christmas", type:"community", time:"6.30 to 7.30 pm",
+    venue:"St George's Cathedral, 38 St Georges Tce, Perth",
+    note:"An hour of Christmas at St George's Cathedral.",
+    url:"https://perthcathedral.churchsuite.com/events/czlspuum" }
+  ,
+  { d:"2026-12-23", t:"Lessons and Carols", type:"community", time:"7.30 to 9 pm",
+    venue:"St George's Cathedral, 38 St Georges Tce, Perth",
+    note:"The cathedral's service of Christmas readings and carols, the second of three evenings.",
+    url:"https://perthcathedral.churchsuite.com/events/1hejtipn" }
+  ,
+  { d:"2026-12-24", t:"Lessons and Carols", type:"community", time:"7.30 to 9 pm",
+    venue:"St George's Cathedral, 38 St Georges Tce, Perth",
+    note:"The cathedral's Christmas Eve service of readings and carols, the last of three evenings.",
+    url:"https://perthcathedral.churchsuite.com/events/qmbqxalg" }
+  ,
+  /* Added 3 Dec 2026 on Jason's instruction, from the City of Perth Facebook post of 3 Dec 2026 ("Live, work or spend
+     time in the CBD?"). Another of the City's team pop-ups; the 1 Nov Wellington Square one is in spotlight.js. No
+     public event page was given, so no url. CBD, not the East Perth precincts. */
+  { d:"2026-12-10", t:"Meet the City's Teams in Murray Street Mall", type:"community", time:"9 am to 2 pm",
+    venue:"iCity Kiosk, Murray Street Mall, Perth",
+    note:"A relaxed catch-up with the City of Perth's Community Safety, Safe City Rangers, Waste and Cleaning, and Parks teams. Bring a question, an idea or something you'd like to raise. No formalities." }
 ];

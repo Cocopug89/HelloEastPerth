@@ -1,8 +1,8 @@
 {
  "meta": {
-  "db_version": 117,
+  "db_version": 118,
   "first_built": "2026-07-08",
-  "last_scrape": "2026-12-03",
+  "last_scrape": "2026-12-04",
   "source": "https://www.transperth.wa.gov.au/service-updates",
   "coordinate_source": "data.wa.gov.au PTA-001 (ArcGIS: https://public-services.slip.wa.gov.au/public/rest/services/SLIP_Public_Services/Transport/MapServer/14). Query by stopnumber (bus/CAT) or stopname LIKE (rail), outSR=4326. Exact stop/station coordinates, not approximations.",
   "scope": "City of Perth LGA only",
@@ -55,7 +55,8 @@
    "26238 Routes 23/995 Mounts Bay Rd (ended 28 Nov), 26200 Blue CAT Pride Parade (ended 28 Nov) and 26289 West Perth/CBD stops (ended 28 Nov, no longer listed) dropped; 26307 Route 262 (Mundijong), 26283, 26291-26293, 26295-26298, 26301, 26277, 26279, 26286-26288 and 29 November school service changes (no City stop named) all outside the City",
    "21697-1 Red CAT Nile St/Matagarup (detail page no longer found, no longer listed) and 26252 Yellow CAT Yagan Square/Arena (ended 29 Nov) dropped; 26292 Routes 82/85 (Cambridge St, Wembley/Floreat), 26296 Routes 177/178 (Berwick St, St James), 26298 Routes 178/200-205/502-505/915 (Leach Hwy, Brentwood/Bateman), 26295 Route 45 (Bassendean), 26297 Routes 38/998 (Cloverdale), 26301 (Kardinya), 26293 Route 423 (Sorrento), 26283, 26291, 26307, 26286, 26288, 26287 and 29 November school service changes (all affected stops outside the City)",
    "26299 Charles St West Perth (ended 30 Nov, no longer listed) dropped; 26329 Yellow CAT (2 Dec) added; 26326 Routes 39/935 (Stanton Rd, Redcliffe), 26328 Route 19 (Holmfirth St, Menora/Coolbinia), 26315 Route 41 (Bayswater), 26317 Routes 111/148/158/659/910 (Canning Hwy, Applecross), 26318 Route 487 (Alkimos), 26327 Route 444 (Gibson Av, Padbury) and 26321-26323, 26325, 26330, 26314, 26316, 26319, 26320 (all affected stops outside the City; Elizabeth Quay and Perth Busport only destinations)",
-   "26350 Armadale & Thornlie-Cockburn Lines (Victoria Park to Byford/Cockburn Central, 5-7 Jan; no City station affected), 26335 Routes 19/360/960 (Alexander Dr, Menora/Mount Lawley), 26338 Route 19 (Holmfirth St, Menora), 26334 Routes 67/950 (Beaufort St, Inglewood), 26332 Route 999 (Centenary Av, Wilson/Waterford), 26333, 26336, 26339, 26341-26347 and 26283 (all affected stops outside the City); 26337 added (Adelaide Tce East Perth, 3 Dec), 26351/26352/26353 added (January 2027 Perth rail works); 1-november-service-changes (Hay St CAT stops) dropped as no longer on Transperth"
+   "26350 Armadale & Thornlie-Cockburn Lines (Victoria Park to Byford/Cockburn Central, 5-7 Jan; no City station affected), 26335 Routes 19/360/960 (Alexander Dr, Menora/Mount Lawley), 26338 Route 19 (Holmfirth St, Menora), 26334 Routes 67/950 (Beaufort St, Inglewood), 26332 Route 999 (Centenary Av, Wilson/Waterford), 26333, 26336, 26339, 26341-26347 and 26283 (all affected stops outside the City); 26337 added (Adelaide Tce East Perth, 3 Dec), 26351/26352/26353 added (January 2027 Perth rail works); 1-november-service-changes (Hay St CAT stops) dropped as no longer on Transperth",
+   "26337 Adelaide Tce East Perth (3 Dec) and 25788 Armadale/Thornlie-Cockburn nightly closures (29 Nov to 3 Dec) dropped as ended; 26375 Routes 24/97 (Nicholson Rd / Derby Rd, Shenton Park and Subiaco; Hospital Av CAT stops are alternatives only), 26365 Route 950 (Beaufort St, Bedford), 26360 Midland Line (Bayswater-Midland), 26359/26358 Fremantle Line (Claremont-Fremantle), 26357 Armadale Line (Cannington-Byford), 26355 Yanchep Line (Clarkson-Yanchep), 26372 Route 549 (Kwinana/Medina), 26373 Routes 355/356 (Beechboro/Bennett Springs), 26374 Route 443 (Padbury), 26371 Route 451 (Warwick), 26366, 26367, 26368, 26362, 26363, 26364, 26340, 26343, 26344 and 26338 (all affected stops outside the City); 26179 Christmas Pageant unchanged"
   ]
  },
  "disruptions": [
@@ -84,26 +85,86 @@
    ]
   },
   {
-   "id": "26337",
+   "id": "26370",
    "zones": [
     "east"
    ],
-   "mode": "bus",
-   "sev": "low",
-   "title": "Routes 32, 39, 72, 160, 177, 178, 270, 910, 930, 935 & 940 - Adelaide Tce Stop Not in Use (Thu 3 Dec)",
-   "routes": "Routes 32, 39, 72, 160, 177, 178, 270, 910, 930, 935 and 940",
-   "start": "2026-12-03",
-   "end": "2026-12-03",
+   "mode": "cat",
+   "sev": "medium",
+   "title": "Route 51 & Yellow CAT - Stops Not in Use (Sat 5 Dec until 11am)",
+   "routes": "Route 51 and Yellow CAT",
+   "start": "2026-12-05",
+   "end": "2026-12-05",
    "ongoing": false,
-   "loc": "Adelaide Tce before Plain St, East Perth",
-   "stops": "Adelaide Tce before Plain St (ID 10137)",
-   "impact": "Thu 3 Dec from 9pm until last service, single East Perth stop not in use for a bus stop closure; alternatives are Adelaide Tce before Bennett St (10136) and Adelaide Tce Westend Causeway (10139 or 10138 by route)",
-   "url": "https://www.transperth.wa.gov.au/Service-Updates/Service-Update-Details/26337",
+   "loc": "Brook St and Royal St, East Perth",
+   "stops": "Brook St before Royal St (ID 28933); Royal Square CAT 76 (ID 16954)",
+   "impact": "Sat 5 Dec from first service until 11am, Route 51 and Yellow CAT disrupted for road closures; alternatives are Wellington Square CAT 54 (12917) for Route 51 and Victoria Gardens CAT 75 (16952) or Education Department CAT 77 (16955) for the Yellow CAT",
+   "url": "https://www.transperth.wa.gov.au/Service-Updates/Service-Update-Details/26370",
    "pts": [
     [
-     -31.960416110378993,
-     115.87399055531328,
-     "Adelaide Tce before Plain St"
+     -31.952257721352787,
+     115.87483677961184,
+     "Brook St before Royal St"
+    ],
+    [
+     -31.9532596877685,
+     115.87607799642302,
+     "Royal Square CAT 76"
+    ]
+   ]
+  },
+  {
+   "id": "26369",
+   "zones": [
+    "central",
+    "west"
+   ],
+   "mode": "bus",
+   "sev": "medium",
+   "title": "Routes 28, 30, 31, 81-85 & 910 - CBD and West Perth Stops Not in Use (Sat 5 Dec until 2pm)",
+   "routes": "Routes 28, 30, 31, 81, 82, 83, 84, 85 and 910",
+   "start": "2026-12-05",
+   "end": "2026-12-05",
+   "ongoing": false,
+   "loc": "Wellington St, Sutherland St, Milligan St and St Georges Tce, Perth / West Perth",
+   "stops": "Wellington St after George St (ID 12927); Wellington St Watertown CAT 61 (23086); Sutherland St CAT 36 (26654); St Georges Tce Stand 1 CAT 31 (10117); Stand 2 (10116); Stand 5 (10122); Milligan St after Murray St (28732)",
+   "impact": "Sat 5 Dec from first service until 2pm, seven City stops not in use for road closures; alternatives are Harold Boas Gardens CAT 41 (12928), City West Station CAT 37 (12932), Elizabeth Quay Bus Station Stand A2 (12224), St Georges Tce Stand 8 (10124) and Perth Busport",
+   "url": "https://www.transperth.wa.gov.au/Service-Updates/Service-Update-Details/26369",
+   "pts": [
+    [
+     -31.9483755562705,
+     115.84899944403618,
+     "Wellington St after George St"
+    ],
+    [
+     -31.947651478372887,
+     115.84675915974773,
+     "Wellington St Watertown CAT 61"
+    ],
+    [
+     -31.946253333658355,
+     115.84690888903722,
+     "Sutherland St CAT 36"
+    ],
+    [
+     -31.95311222150491,
+     115.85191555570708,
+     "St Georges Tce Stand 1 - CAT 31"
+    ],
+    [
+     -31.953346110815648,
+     115.85263222209957,
+     "St Georges Tce Stand 2 - After Milligan St"
+    ],
+    [
+     -31.954527221937365,
+     115.85624666684284,
+     "St Georges Tce Stand 5 - Before William St"
+    ],
+    [
+     -31.951123888639486,
+     115.85201666748713,
+     "Milligan St After Murray St"
     ]
    ]
   },
@@ -667,41 +728,6 @@
      -31.95118,
      115.86004,
      "Perth Station"
-    ]
-   ]
-  },
-  {
-   "id": "25788",
-   "zones": [
-    "central",
-    "east"
-   ],
-   "mode": "train",
-   "sev": "high",
-   "title": "Armadale & Thornlie-Cockburn Lines - Nightly Closures (Perth-Cannington)",
-   "routes": "Armadale & Thornlie-Cockburn lines",
-   "start": "2026-11-29",
-   "end": "2026-12-03",
-   "ongoing": false,
-   "loc": "Perth, McIver and Claisebrook Stations",
-   "stops": "Perth, McIver and Claisebrook Stations (Armadale and Thornlie-Cockburn lines closed nightly Perth-Cannington)",
-   "impact": "Sun 29 Nov to Thu 3 Dec, nightly closure between Perth and Cannington; train replacement bus Route 907 runs Perth-Cannington; last full-line trains 9.11pm Sun, 10.11pm Mon-Thu from Perth to Byford",
-   "url": "https://www.transperth.wa.gov.au/Service-Updates/Service-Update-Details/25788",
-   "pts": [
-    [
-     -31.95118,
-     115.86004,
-     "Perth Station"
-    ],
-    [
-     -31.95176,
-     115.86648,
-     "McIver Station"
-    ],
-    [
-     -31.94956,
-     115.87224,
-     "Claisebrook Station"
     ]
    ]
   },
