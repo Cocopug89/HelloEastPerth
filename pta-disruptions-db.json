@@ -1,8 +1,8 @@
 {
  "meta": {
-  "db_version": 118,
+  "db_version": 119,
   "first_built": "2026-07-08",
-  "last_scrape": "2026-12-04",
+  "last_scrape": "2026-12-05",
   "source": "https://www.transperth.wa.gov.au/service-updates",
   "coordinate_source": "data.wa.gov.au PTA-001 (ArcGIS: https://public-services.slip.wa.gov.au/public/rest/services/SLIP_Public_Services/Transport/MapServer/14). Query by stopnumber (bus/CAT) or stopname LIKE (rail), outSR=4326. Exact stop/station coordinates, not approximations.",
   "scope": "City of Perth LGA only",
@@ -496,6 +496,35 @@
      -31.950204818768636,
      115.8465340413178,
      "Hay St Parliament House CAT 90"
+    ]
+   ]
+  },
+  {
+   "id": "26381",
+   "zones": [
+    "west"
+   ],
+   "mode": "bus",
+   "sev": "low",
+   "title": "Routes 950 & 995 - Mounts Bay Rd Crawley Stops Not in Use (Mon 7 Dec from 10pm)",
+   "routes": "Routes 950 and 995",
+   "start": "2026-12-07",
+   "end": "2026-12-07",
+   "ongoing": false,
+   "loc": "Mounts Bay Rd, Crawley",
+   "stops": "Mounts Bay Rd after Crawley Av (ID 10387); Mounts Bay Rd before Winthrop Av (ID 10388)",
+   "impact": "Mon 7 Dec from 10pm until last service, two Crawley stops not in use for road closures; alternatives are Hampden Road South CAT 128 (17393), Mounts Bay Rd before Wingfield Av (23000) and, for Route 995, Stirling Hwy after Fairway (10390); minor delays possible",
+   "url": "https://www.transperth.wa.gov.au/Service-Updates/Service-Update-Details/26381",
+   "pts": [
+    [
+     -31.975083022960245,
+     115.82255828197108,
+     "Mounts Bay Rd after Crawley Av"
+    ],
+    [
+     -31.975651111114097,
+     115.81871222223474,
+     "Mounts Bay Rd before Winthrop Av"
     ]
    ]
   },
@@ -1453,6 +1482,7 @@
   {
    "id": "26329",
    "reason": "Yellow CAT 2 Dec stops: dropped as ended 2 Dec and off the Transperth list."
-  }
+  },
+  "26381 added (Routes 950/995, Mounts Bay Rd Crawley, 7 Dec); 26390 Mandurah Line (Cockburn Central-Rockingham incident, 5 Dec), 26392-26396 Routes 541/543/544 (Kwinana/Parmelia/Bertram), 26377-26380, 26382-26389 (all affected stops outside the City), 26375 Routes 24/97 (Shenton Park/Subiaco; City stops are alternatives only) and 26298/26219 (Leach Hwy, Brentwood/Booragoon; Elizabeth Quay only a destination)"
  ]
 }
