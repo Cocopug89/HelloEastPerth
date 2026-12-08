@@ -1,9 +1,9 @@
 // Built by _build/build_map.py from the EPCG Business Directory. Public fields only. Do not hand-edit.
 window.EAT_DRINK_META = {
- generated: "2026-12-03 15:06"
+ generated: "2026-12-08 15:57"
 };
 window.EAT_DRINK = {
- "built": "2026-12-03",
+ "built": "2026-12-08",
  "count": 97,
  "venues": [
   {
@@ -18,7 +18,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked building",
    "lat": -31.951608,
-   "lng": 115.873269
+   "lng": 115.873269,
+   "photo": "",
+   "credit": ""
   },
   {
    "id": "B-0014",
@@ -41,7 +43,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked address",
    "lat": -31.959437,
-   "lng": 115.869241
+   "lng": 115.869241,
+   "photo": "",
+   "credit": ""
   },
   {
    "id": "B-0504",
@@ -55,7 +59,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked building",
    "lat": -31.954275,
-   "lng": 115.868368
+   "lng": 115.868368,
+   "photo": "vp-B-0504.webp",
+   "credit": "Allure Cafe Perth"
   },
   {
    "id": "B-0023",
@@ -69,7 +75,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked address",
    "lat": -31.960035,
-   "lng": 115.871496
+   "lng": 115.871496,
+   "photo": "vp-B-0023.webp",
+   "credit": "Balle Balle Indian Restaurant"
   },
   {
    "id": "B-0305",
@@ -92,7 +100,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked venue",
    "lat": -31.950792,
-   "lng": 115.871
+   "lng": 115.871,
+   "photo": "vp-B-0305.webp",
+   "credit": "Be Free"
   },
   {
    "id": "B-0190",
@@ -106,7 +116,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked venue",
    "lat": -31.958078,
-   "lng": 115.870321
+   "lng": 115.870321,
+   "photo": "",
+   "credit": ""
   },
   {
    "id": "B-0191",
@@ -125,7 +137,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked venue",
    "lat": -31.954309,
-   "lng": 115.873893
+   "lng": 115.873893,
+   "photo": "vp-B-0191.webp",
+   "credit": "Bistro Bellavista"
   },
   {
    "id": "B-N0042",
@@ -139,7 +153,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked building",
    "lat": -31.958466,
-   "lng": 115.872684
+   "lng": 115.872684,
+   "photo": "",
+   "credit": ""
   },
   {
    "id": "B-0313",
@@ -162,7 +178,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked building",
    "lat": -31.950718,
-   "lng": 115.875098
+   "lng": 115.875098,
+   "photo": "vp-B-0313.webp",
+   "credit": "Bright Tank Brewing Co"
   },
   {
    "id": "B-0193",
@@ -176,7 +194,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked building",
    "lat": -31.957691,
-   "lng": 115.870274
+   "lng": 115.870274,
+   "photo": "",
+   "credit": ""
   },
   {
    "id": "B-0029",
@@ -199,7 +219,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked building",
    "lat": -31.958743,
-   "lng": 115.869717
+   "lng": 115.869717,
+   "photo": "",
+   "credit": ""
   },
   {
    "id": "B-0276",
@@ -218,7 +240,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked building",
    "lat": -31.960583,
-   "lng": 115.876597
+   "lng": 115.876597,
+   "photo": "vp-B-0276.webp",
+   "credit": "Cafe Atti"
   },
   {
    "id": "B-0277",
@@ -241,7 +265,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked building",
    "lat": -31.964491,
-   "lng": 115.878346
+   "lng": 115.878346,
+   "photo": "",
+   "credit": ""
   },
   {
    "id": "B-0030",
@@ -255,7 +281,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked building",
    "lat": -31.959757,
-   "lng": 115.870325
+   "lng": 115.870325,
+   "photo": "vp-B-0030.webp",
+   "credit": "Cake Cloud"
   },
   {
    "id": "B-0197",
@@ -269,7 +297,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked building",
    "lat": -31.957935,
-   "lng": 115.871285
+   "lng": 115.871285,
+   "photo": "",
+   "credit": ""
   },
   {
    "id": "B-N0007",
@@ -288,7 +318,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked address",
    "lat": -31.956699,
-   "lng": 115.86615
+   "lng": 115.86615,
+   "photo": "vp-B-N0007.webp",
+   "credit": "Cheol's - East Perth"
   },
   {
    "id": "B-0200",
@@ -307,7 +339,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked building",
    "lat": -31.958826,
-   "lng": 115.872204
+   "lng": 115.872204,
+   "photo": "",
+   "credit": ""
   },
   {
    "id": "B-N0047",
@@ -321,7 +355,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked address",
    "lat": -31.958155,
-   "lng": 115.868965
+   "lng": 115.868965,
+   "photo": "",
+   "credit": ""
   },
   {
    "id": "B-0323",
@@ -344,7 +380,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked address",
    "lat": -31.952544,
-   "lng": 115.874037
+   "lng": 115.874037,
+   "photo": "vp-B-0323.webp",
+   "credit": "Cravings Cafe"
   },
   {
    "id": "B-0039",
@@ -367,7 +405,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked building",
    "lat": -31.961483,
-   "lng": 115.873482
+   "lng": 115.873482,
+   "photo": "",
+   "credit": ""
   },
   {
    "id": "B-0211",
@@ -381,7 +421,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked building",
    "lat": -31.959122,
-   "lng": 115.873257
+   "lng": 115.873257,
+   "photo": "vp-B-0211.webp",
+   "credit": "Daily Eats"
   },
   {
    "id": "B-0044",
@@ -395,7 +437,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked building",
    "lat": -31.959666,
-   "lng": 115.872429
+   "lng": 115.872429,
+   "photo": "vp-B-0044.webp",
+   "credit": "DinnThai79"
   },
   {
    "id": "B-0338",
@@ -414,7 +458,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked building",
    "lat": -31.952576,
-   "lng": 115.873309
+   "lng": 115.873309,
+   "photo": "vp-B-0338.webp",
+   "credit": "Do Canto Cafe"
   },
   {
    "id": "B-0278",
@@ -433,7 +479,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked building",
    "lat": -31.960583,
-   "lng": 115.876597
+   "lng": 115.876597,
+   "photo": "vp-B-0278.webp",
+   "credit": "Do Dough Pastry"
   },
   {
    "id": "B-0339",
@@ -447,7 +495,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked building",
    "lat": -31.9527,
-   "lng": 115.875045
+   "lng": 115.875045,
+   "photo": "",
+   "credit": ""
   },
   {
    "id": "B-0217",
@@ -461,7 +511,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked venue",
    "lat": -31.9576,
-   "lng": 115.868986
+   "lng": 115.868986,
+   "photo": "vp-B-0217.webp",
+   "credit": "Duotone Coffee"
   },
   {
    "id": "B-0340",
@@ -475,7 +527,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked building",
    "lat": -31.9527,
-   "lng": 115.875045
+   "lng": 115.875045,
+   "photo": "vp-B-0340.webp",
+   "credit": "East Burg"
   },
   {
    "id": "B-0053",
@@ -498,7 +552,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked building",
    "lat": -31.961076,
-   "lng": 115.87467
+   "lng": 115.87467,
+   "photo": "vp-B-0053.webp",
+   "credit": "Eastside Social Restaurant & Bar"
   },
   {
    "id": "B-0055",
@@ -521,7 +577,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked building",
    "lat": -31.959269,
-   "lng": 115.868786
+   "lng": 115.868786,
+   "photo": "vp-B-0055.webp",
+   "credit": "Egawa-An"
   },
   {
    "id": "B-0523",
@@ -540,7 +598,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked venue",
    "lat": -31.956002,
-   "lng": 115.873425
+   "lng": 115.873425,
+   "photo": "vp-B-0523.webp",
+   "credit": "Espresso Perk U Later"
   },
   {
    "id": "B-0059",
@@ -563,7 +623,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked venue",
    "lat": -31.958773,
-   "lng": 115.867862
+   "lng": 115.867862,
+   "photo": "vp-B-0059.webp",
+   "credit": "Fenians Irish Pub"
   },
   {
    "id": "B-0279",
@@ -582,7 +644,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked building",
    "lat": -31.960583,
-   "lng": 115.876597
+   "lng": 115.876597,
+   "photo": "",
+   "credit": ""
   },
   {
    "id": "B-0070",
@@ -605,7 +669,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked building",
    "lat": -31.961326,
-   "lng": 115.871532
+   "lng": 115.871532,
+   "photo": "",
+   "credit": ""
   },
   {
    "id": "B-0374",
@@ -624,7 +690,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked building",
    "lat": -31.953019,
-   "lng": 115.876781
+   "lng": 115.876781,
+   "photo": "vp-B-0374.webp",
+   "credit": "Hanoi Soulmates"
   },
   {
    "id": "B-0224",
@@ -638,7 +706,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked address",
    "lat": -31.958012,
-   "lng": 115.871516
+   "lng": 115.871516,
+   "photo": "",
+   "credit": ""
   },
   {
    "id": "B-0375",
@@ -652,7 +722,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked venue",
    "lat": -31.952569,
-   "lng": 115.870474
+   "lng": 115.870474,
+   "photo": "",
+   "credit": ""
   },
   {
    "id": "B-N0056",
@@ -666,7 +738,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked building",
    "lat": -31.957303,
-   "lng": 115.867533
+   "lng": 115.867533,
+   "photo": "",
+   "credit": ""
   },
   {
    "id": "B-0075",
@@ -689,7 +763,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked building",
    "lat": -31.959245,
-   "lng": 115.868393
+   "lng": 115.868393,
+   "photo": "vp-B-0075.webp",
+   "credit": "Hill Street Bar"
   },
   {
    "id": "B-N0016",
@@ -703,7 +779,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked building",
    "lat": -31.956906,
-   "lng": 115.865932
+   "lng": 115.865932,
+   "photo": "",
+   "credit": ""
   },
   {
    "id": "B-0228",
@@ -722,7 +800,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked venue",
    "lat": -31.95753,
-   "lng": 115.86878
+   "lng": 115.86878,
+   "photo": "vp-B-0228.webp",
+   "credit": "Jaws Sushi East Perth"
   },
   {
    "id": "B-0082",
@@ -741,7 +821,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked building",
    "lat": -31.961802,
-   "lng": 115.876017
+   "lng": 115.876017,
+   "photo": "vp-B-0082.webp",
+   "credit": "Kafič 1AT"
   },
   {
    "id": "B-0083",
@@ -764,7 +846,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked venue",
    "lat": -31.952955,
-   "lng": 115.879445
+   "lng": 115.879445,
+   "photo": "vp-B-0083.webp",
+   "credit": "Kinky Lizard Cafe"
   },
   {
    "id": "B-0085",
@@ -778,7 +862,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked venue",
    "lat": -31.958624,
-   "lng": 115.868665
+   "lng": 115.868665,
+   "photo": "vp-B-0085.webp",
+   "credit": "Kumo Sushi"
   },
   {
    "id": "M-0002",
@@ -792,7 +878,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-12-01",
    "pin": "checked building",
    "lat": -31.96101,
-   "lng": 115.876538
+   "lng": 115.876538,
+   "photo": "",
+   "credit": ""
   },
   {
    "id": "B-0392",
@@ -806,7 +894,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked building",
    "lat": -31.952962,
-   "lng": 115.87729
+   "lng": 115.87729,
+   "photo": "",
+   "credit": ""
   },
   {
    "id": "B-0281",
@@ -829,7 +919,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked address",
    "lat": -31.964614,
-   "lng": 115.878282
+   "lng": 115.878282,
+   "photo": "vp-B-0281.webp",
+   "credit": "Long Neck"
   },
   {
    "id": "B-0282",
@@ -843,7 +935,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked address",
    "lat": -31.964614,
-   "lng": 115.878282
+   "lng": 115.878282,
+   "photo": "vp-B-0282.webp",
+   "credit": "Luxus Lounge"
   },
   {
    "id": "B-N0020",
@@ -857,7 +951,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked building",
    "lat": -31.959801,
-   "lng": 115.867417
+   "lng": 115.867417,
+   "photo": "",
+   "credit": ""
   },
   {
    "id": "B-N0135",
@@ -871,7 +967,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked building",
    "lat": -31.944344,
-   "lng": 115.878184
+   "lng": 115.878184,
+   "photo": "",
+   "credit": ""
   },
   {
    "id": "B-0234",
@@ -894,7 +992,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked venue",
    "lat": -31.956693,
-   "lng": 115.8724
+   "lng": 115.8724,
+   "photo": "vp-B-0234.webp",
+   "credit": "Maruzzella Restaurant"
   },
   {
    "id": "B-0101",
@@ -917,7 +1017,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked address",
    "lat": -31.959179,
-   "lng": 115.86835
+   "lng": 115.86835,
+   "photo": "vp-B-0101.webp",
+   "credit": "Monty's"
   },
   {
    "id": "B-N0064",
@@ -931,7 +1033,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked address",
    "lat": -31.956723,
-   "lng": 115.866439
+   "lng": 115.866439,
+   "photo": "",
+   "credit": ""
   },
   {
    "id": "B-0102",
@@ -954,7 +1058,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked building",
    "lat": -31.959187,
-   "lng": 115.868316
+   "lng": 115.868316,
+   "photo": "vp-B-0102.webp",
+   "credit": "Más Vino"
   },
   {
    "id": "B-0242",
@@ -968,7 +1074,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked venue",
    "lat": -31.958236,
-   "lng": 115.871669
+   "lng": 115.871669,
+   "photo": "vp-B-0242.webp",
+   "credit": "Newroz Kebabs"
   },
   {
    "id": "B-0412",
@@ -987,7 +1095,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked building",
    "lat": -31.952873,
-   "lng": 115.878429
+   "lng": 115.878429,
+   "photo": "vp-B-0412.webp",
+   "credit": "Nico Japanese"
   },
   {
    "id": "B-0106",
@@ -1006,7 +1116,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked building",
    "lat": -31.961483,
-   "lng": 115.873482
+   "lng": 115.873482,
+   "photo": "",
+   "credit": ""
   },
   {
    "id": "B-0108",
@@ -1025,7 +1137,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked building",
    "lat": -31.961483,
-   "lng": 115.873482
+   "lng": 115.873482,
+   "photo": "",
+   "credit": ""
   },
   {
    "id": "B-0245",
@@ -1039,7 +1153,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked building",
    "lat": -31.958138,
-   "lng": 115.871688
+   "lng": 115.871688,
+   "photo": "",
+   "credit": ""
   },
   {
    "id": "B-0283",
@@ -1058,7 +1174,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked venue",
    "lat": -31.964497,
-   "lng": 115.878552
+   "lng": 115.878552,
+   "photo": "",
+   "credit": ""
   },
   {
    "id": "B-N0067",
@@ -1072,7 +1190,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked venue",
    "lat": -31.957178,
-   "lng": 115.867428
+   "lng": 115.867428,
+   "photo": "",
+   "credit": ""
   },
   {
    "id": "B-0249",
@@ -1086,7 +1206,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked building",
    "lat": -31.957739,
-   "lng": 115.87187
+   "lng": 115.87187,
+   "photo": "vp-B-0249.webp",
+   "credit": "Pizza On Bennett"
   },
   {
    "id": "B-0252",
@@ -1109,7 +1231,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked venue",
    "lat": -31.956699,
-   "lng": 115.872851
+   "lng": 115.872851,
+   "photo": "vp-B-0252.webp",
+   "credit": "Roberto's on Bennett"
   },
   {
    "id": "B-0443",
@@ -1123,7 +1247,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked venue",
    "lat": -31.95276,
-   "lng": 115.877029
+   "lng": 115.877029,
+   "photo": "",
+   "credit": ""
   },
   {
    "id": "B-0446",
@@ -1137,7 +1263,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked building",
    "lat": -31.952784,
-   "lng": 115.87677
+   "lng": 115.87677,
+   "photo": "vp-B-0446.webp",
+   "credit": "Sangria on Swan"
   },
   {
    "id": "B-0139",
@@ -1160,7 +1288,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked building",
    "lat": -31.958898,
-   "lng": 115.867721
+   "lng": 115.867721,
+   "photo": "vp-B-0139.webp",
+   "credit": "Sen5es Restaurant and Wine Bar"
   },
   {
    "id": "B-0257",
@@ -1179,7 +1309,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "address",
    "lat": -31.961395,
-   "lng": 115.874626
+   "lng": 115.874626,
+   "photo": "vp-B-0257.webp",
+   "credit": "Shu Japanese Restaurant"
   },
   {
    "id": "B-0284",
@@ -1198,7 +1330,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "building",
    "lat": -31.964489,
-   "lng": 115.878398
+   "lng": 115.878398,
+   "photo": "",
+   "credit": ""
   },
   {
    "id": "B-0146",
@@ -1217,7 +1351,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked building",
    "lat": -31.960218,
-   "lng": 115.872272
+   "lng": 115.872272,
+   "photo": "",
+   "credit": ""
   },
   {
    "id": "B-0457",
@@ -1231,7 +1367,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked building",
    "lat": -31.9527,
-   "lng": 115.875045
+   "lng": 115.875045,
+   "photo": "",
+   "credit": ""
   },
   {
    "id": "B-N0150",
@@ -1245,7 +1383,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked building",
    "lat": -31.950351,
-   "lng": 115.875103
+   "lng": 115.875103,
+   "photo": "",
+   "credit": ""
   },
   {
    "id": "B-0460",
@@ -1259,7 +1399,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked building",
    "lat": -31.952677,
-   "lng": 115.873593
+   "lng": 115.873593,
+   "photo": "vp-B-0460.webp",
+   "credit": "Sushi at Royal"
   },
   {
    "id": "B-N0026",
@@ -1273,7 +1415,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked building",
    "lat": -31.956906,
-   "lng": 115.865932
+   "lng": 115.865932,
+   "photo": "vp-B-N0026.webp",
+   "credit": "Tansawa Modern Japanese"
   },
   {
    "id": "B-0462",
@@ -1287,7 +1431,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked venue",
    "lat": -31.952528,
-   "lng": 115.873438
+   "lng": 115.873438,
+   "photo": "",
+   "credit": ""
   },
   {
    "id": "B-N0075",
@@ -1306,7 +1452,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked address",
    "lat": -31.957405,
-   "lng": 115.867468
+   "lng": 115.867468,
+   "photo": "",
+   "credit": ""
   },
   {
    "id": "B-0154",
@@ -1329,7 +1477,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked building",
    "lat": -31.960697,
-   "lng": 115.870021
+   "lng": 115.870021,
+   "photo": "vp-B-0154.webp",
+   "credit": "Tempayan Bay"
   },
   {
    "id": "B-0564",
@@ -1343,7 +1493,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked address",
    "lat": -31.953765,
-   "lng": 115.868408
+   "lng": 115.868408,
+   "photo": "",
+   "credit": ""
   },
   {
    "id": "B-0468",
@@ -1366,7 +1518,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked venue",
    "lat": -31.952633,
-   "lng": 115.876258
+   "lng": 115.876258,
+   "photo": "vp-B-0468.webp",
+   "credit": "The Claisebrook Bar"
   },
   {
    "id": "B-0156",
@@ -1389,7 +1543,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked venue",
    "lat": -31.958337,
-   "lng": 115.868021
+   "lng": 115.868021,
+   "photo": "",
+   "credit": ""
   },
   {
    "id": "B-0566",
@@ -1412,7 +1568,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked building",
    "lat": -31.953831,
-   "lng": 115.867967
+   "lng": 115.867967,
+   "photo": "",
+   "credit": ""
   },
   {
    "id": "B-0469",
@@ -1426,7 +1584,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked building",
    "lat": -31.953146,
-   "lng": 115.87498
+   "lng": 115.87498,
+   "photo": "",
+   "credit": ""
   },
   {
    "id": "B-H0105",
@@ -1440,7 +1600,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-12-01",
    "pin": "checked venue",
    "lat": -31.957548,
-   "lng": 115.868242
+   "lng": 115.868242,
+   "photo": "",
+   "credit": ""
   },
   {
    "id": "B-0157",
@@ -1454,7 +1616,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked building",
    "lat": -31.961483,
-   "lng": 115.873482
+   "lng": 115.873482,
+   "photo": "",
+   "credit": ""
   },
   {
    "id": "B-N0079",
@@ -1468,7 +1632,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked venue",
    "lat": -31.957202,
-   "lng": 115.868558
+   "lng": 115.868558,
+   "photo": "",
+   "credit": ""
   },
   {
    "id": "B-0472",
@@ -1491,7 +1657,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked address",
    "lat": -31.95285,
-   "lng": 115.878548
+   "lng": 115.878548,
+   "photo": "vp-B-0472.webp",
+   "credit": "The Partisan"
   },
   {
    "id": "B-0285",
@@ -1510,7 +1678,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked address",
    "lat": -31.964614,
-   "lng": 115.878282
+   "lng": 115.878282,
+   "photo": "vp-B-0285.webp",
+   "credit": "The Point Rooftop Bar & Restaurant"
   },
   {
    "id": "B-0158",
@@ -1524,7 +1694,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked building",
    "lat": -31.960052,
-   "lng": 115.87159
+   "lng": 115.87159,
+   "photo": "",
+   "credit": ""
   },
   {
    "id": "B-0473",
@@ -1547,7 +1719,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked venue",
    "lat": -31.952538,
-   "lng": 115.877849
+   "lng": 115.877849,
+   "photo": "vp-B-0473.webp",
+   "credit": "The Royal on the Waterfront"
   },
   {
    "id": "B-0266",
@@ -1561,7 +1735,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked venue",
    "lat": -31.957586,
-   "lng": 115.868938
+   "lng": 115.868938,
+   "photo": "vp-B-0266.webp",
+   "credit": "THE SANSRIVAL"
   },
   {
    "id": "B-0159",
@@ -1575,7 +1751,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked building",
    "lat": -31.961483,
-   "lng": 115.873482
+   "lng": 115.873482,
+   "photo": "vp-B-0159.webp",
+   "credit": "The Sushi Perth"
   },
   {
    "id": "B-0478",
@@ -1598,7 +1776,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked building",
    "lat": -31.952873,
-   "lng": 115.878429
+   "lng": 115.878429,
+   "photo": "vp-B-0478.webp",
+   "credit": "Toast Cafe"
   },
   {
    "id": "B-0163",
@@ -1621,7 +1801,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked building",
    "lat": -31.959245,
-   "lng": 115.868393
+   "lng": 115.868393,
+   "photo": "vp-B-0163.webp",
+   "credit": "UMA Restaurant"
   },
   {
    "id": "B-0487",
@@ -1640,7 +1822,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked building",
    "lat": -31.95333,
-   "lng": 115.877385
+   "lng": 115.877385,
+   "photo": "vp-B-0487.webp",
+   "credit": "Viet Royal Restaurant"
   },
   {
    "id": "B-0493",
@@ -1663,7 +1847,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked building",
    "lat": -31.950286,
-   "lng": 115.874646
+   "lng": 115.874646,
+   "photo": "vp-B-0493.webp",
+   "credit": "Whipper Snapper Distillery"
   },
   {
    "id": "M-0001",
@@ -1677,7 +1863,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-11-03",
    "pin": "checked building",
    "lat": -31.950308,
-   "lng": 115.876437
+   "lng": 115.876437,
+   "photo": "",
+   "credit": ""
   },
   {
    "id": "B-0271",
@@ -1696,7 +1884,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "checked address",
    "lat": -31.958109,
-   "lng": 115.871814
+   "lng": 115.871814,
+   "photo": "",
+   "credit": ""
   },
   {
    "id": "B-0272",
@@ -1710,7 +1900,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-12-01",
    "pin": "checked address",
    "lat": -31.95762,
-   "lng": 115.868863
+   "lng": 115.868863,
+   "photo": "",
+   "credit": ""
   },
   {
    "id": "B-0171",
@@ -1733,7 +1925,9 @@ window.EAT_DRINK = {
    "checked": "online 2026-10-04",
    "pin": "manual",
    "lat": -31.96164,
-   "lng": 115.873366
+   "lng": 115.873366,
+   "photo": "",
+   "credit": ""
   }
  ]
 };
