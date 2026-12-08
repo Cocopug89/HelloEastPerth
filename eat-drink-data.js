@@ -1,6 +1,6 @@
 // Built by _build/build_map.py from the EPCG Business Directory. Public fields only. Do not hand-edit.
 window.EAT_DRINK_META = {
- generated: "2026-12-08 15:57"
+ generated: "2026-12-08 16:22"
 };
 window.EAT_DRINK = {
  "built": "2026-12-08",
@@ -19,8 +19,8 @@ window.EAT_DRINK = {
    "pin": "checked building",
    "lat": -31.951608,
    "lng": 115.873269,
-   "photo": "",
-   "credit": ""
+   "photo": "vp-B-0289.webp",
+   "credit": "3 Quarters Topped Up Cafe"
   },
   {
    "id": "B-0014",
@@ -154,8 +154,8 @@ window.EAT_DRINK = {
    "pin": "checked building",
    "lat": -31.958466,
    "lng": 115.872684,
-   "photo": "",
-   "credit": ""
+   "photo": "vp-B-N0042.webp",
+   "credit": "Bluerock Kitchen & Bar"
   },
   {
    "id": "B-0313",
@@ -195,8 +195,8 @@ window.EAT_DRINK = {
    "pin": "checked building",
    "lat": -31.957691,
    "lng": 115.870274,
-   "photo": "",
-   "credit": ""
+   "photo": "vp-B-0193.webp",
+   "credit": "Bulgogi BBQ Restaurant"
   },
   {
    "id": "B-0029",
@@ -220,8 +220,8 @@ window.EAT_DRINK = {
    "pin": "checked building",
    "lat": -31.958743,
    "lng": 115.869717,
-   "photo": "",
-   "credit": ""
+   "photo": "vp-B-0029.webp",
+   "credit": "Cafe 196"
   },
   {
    "id": "B-0276",
@@ -298,8 +298,8 @@ window.EAT_DRINK = {
    "pin": "checked building",
    "lat": -31.957935,
    "lng": 115.871285,
-   "photo": "",
-   "credit": ""
+   "photo": "vp-B-0197.webp",
+   "credit": "Carlton Hotel"
   },
   {
    "id": "B-N0007",
@@ -406,8 +406,8 @@ window.EAT_DRINK = {
    "pin": "checked building",
    "lat": -31.961483,
    "lng": 115.873482,
-   "photo": "",
-   "credit": ""
+   "photo": "vp-B-0039.webp",
+   "credit": "Criniti's"
   },
   {
    "id": "B-0211",
@@ -496,8 +496,8 @@ window.EAT_DRINK = {
    "pin": "checked building",
    "lat": -31.9527,
    "lng": 115.875045,
-   "photo": "",
-   "credit": ""
+   "photo": "vp-B-0339.webp",
+   "credit": "Domino's"
   },
   {
    "id": "B-0217",
@@ -645,8 +645,8 @@ window.EAT_DRINK = {
    "pin": "checked building",
    "lat": -31.960583,
    "lng": 115.876597,
-   "photo": "",
-   "credit": ""
+   "photo": "vp-B-0279.webp",
+   "credit": "Formosa Garden"
   },
   {
    "id": "B-0070",
@@ -895,8 +895,8 @@ window.EAT_DRINK = {
    "pin": "checked building",
    "lat": -31.952962,
    "lng": 115.87729,
-   "photo": "",
-   "credit": ""
+   "photo": "vp-B-0392.webp",
+   "credit": "La-moon La Mai Thai Cuisine"
   },
   {
    "id": "B-0281",
@@ -952,8 +952,8 @@ window.EAT_DRINK = {
    "pin": "checked building",
    "lat": -31.959801,
    "lng": 115.867417,
-   "photo": "",
-   "credit": ""
+   "photo": "vp-B-N0020.webp",
+   "credit": "Maid Marion's Patisserie Coffee Food"
   },
   {
    "id": "B-N0135",
@@ -968,8 +968,8 @@ window.EAT_DRINK = {
    "pin": "checked building",
    "lat": -31.944344,
    "lng": 115.878184,
-   "photo": "",
-   "credit": ""
+   "photo": "vp-B-N0135.webp",
+   "credit": "Maison Saint-Honore - East Perth"
   },
   {
    "id": "B-0234",
@@ -1154,8 +1154,8 @@ window.EAT_DRINK = {
    "pin": "checked building",
    "lat": -31.958138,
    "lng": 115.871688,
-   "photo": "",
-   "credit": ""
+   "photo": "vp-B-0245.webp",
+   "credit": "Pastacup"
   },
   {
    "id": "B-0283",
@@ -1191,8 +1191,8 @@ window.EAT_DRINK = {
    "pin": "checked venue",
    "lat": -31.957178,
    "lng": 115.867428,
-   "photo": "",
-   "credit": ""
+   "photo": "vp-B-N0067.webp",
+   "credit": "People's Inn Dumpling House"
   },
   {
    "id": "B-0249",
@@ -1248,8 +1248,8 @@ window.EAT_DRINK = {
    "pin": "checked venue",
    "lat": -31.95276,
    "lng": 115.877029,
-   "photo": "",
-   "credit": ""
+   "photo": "vp-B-0443.webp",
+   "credit": "Royal Cambodia Restaurant"
   },
   {
    "id": "B-0446",
@@ -1352,8 +1352,8 @@ window.EAT_DRINK = {
    "pin": "checked building",
    "lat": -31.960218,
    "lng": 115.872272,
-   "photo": "",
-   "credit": ""
+   "photo": "vp-B-0146.webp",
+   "credit": "Stella Coffee House"
   },
   {
    "id": "B-0457",
@@ -1368,8 +1368,8 @@ window.EAT_DRINK = {
    "pin": "checked building",
    "lat": -31.9527,
    "lng": 115.875045,
-   "photo": "",
-   "credit": ""
+   "photo": "vp-B-0457.webp",
+   "credit": "Subway"
   },
   {
    "id": "B-N0150",
@@ -1432,8 +1432,8 @@ window.EAT_DRINK = {
    "pin": "checked venue",
    "lat": -31.952528,
    "lng": 115.873438,
-   "photo": "",
-   "credit": ""
+   "photo": "vp-B-0462.webp",
+   "credit": "Taprobana Espresso"
   },
   {
    "id": "B-N0075",
@@ -1453,8 +1453,8 @@ window.EAT_DRINK = {
    "pin": "checked address",
    "lat": -31.957405,
    "lng": 115.867468,
-   "photo": "",
-   "credit": ""
+   "photo": "vp-B-N0075.webp",
+   "credit": "Tea Woks Perth"
   },
   {
    "id": "B-0154",
@@ -1544,8 +1544,8 @@ window.EAT_DRINK = {
    "pin": "checked venue",
    "lat": -31.958337,
    "lng": 115.868021,
-   "photo": "",
-   "credit": ""
+   "photo": "vp-B-0156.webp",
+   "credit": "The Coffee Club"
   },
   {
    "id": "B-0566",
@@ -1601,8 +1601,8 @@ window.EAT_DRINK = {
    "pin": "checked venue",
    "lat": -31.957548,
    "lng": 115.868242,
-   "photo": "",
-   "credit": ""
+   "photo": "vp-B-H0105.webp",
+   "credit": "The Grosvenor Hotel"
   },
   {
    "id": "B-0157",
@@ -1885,8 +1885,8 @@ window.EAT_DRINK = {
    "pin": "checked address",
    "lat": -31.958109,
    "lng": 115.871814,
-   "photo": "",
-   "credit": ""
+   "photo": "vp-B-0271.webp",
+   "credit": "Wok & Ladle Thai Eatery"
   },
   {
    "id": "B-0272",
@@ -1901,8 +1901,8 @@ window.EAT_DRINK = {
    "pin": "checked address",
    "lat": -31.95762,
    "lng": 115.868863,
-   "photo": "",
-   "credit": ""
+   "photo": "vp-B-0272.webp",
+   "credit": "Woku"
   },
   {
    "id": "B-0171",
@@ -1926,8 +1926,8 @@ window.EAT_DRINK = {
    "pin": "manual",
    "lat": -31.96164,
    "lng": 115.873366,
-   "photo": "",
-   "credit": ""
+   "photo": "vp-B-0171.webp",
+   "credit": "Zambrero"
   }
  ]
 };
