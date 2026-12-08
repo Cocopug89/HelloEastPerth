@@ -62,6 +62,9 @@ html.embed .full{display:inline}
 .near{background:#fff;border:1px solid var(--chip-border);color:var(--petrol);border-radius:999px;padding:7px 13px;
   font-size:13.5px;font-weight:700;cursor:pointer;min-height:36px;display:inline-flex;gap:6px;align-items:center}
 .near[aria-pressed="true"]{background:var(--petrol);color:#fff;border-color:var(--petrol)}
+.order{font-weight:500;letter-spacing:0;text-transform:none}
+/* phones only: List or Map, list first (Jason, 8 Dec 2026) */
+.views{display:none}
 
 /* ---- body: list beside the map; on phones the map, then the list ---- */
 .main{flex:1;min-height:0;display:flex;gap:0;margin:0 24px;border:1px solid var(--border);border-radius:6px;overflow:hidden}
@@ -161,8 +164,13 @@ html.embed .full{display:inline}
   .search{flex:1 1 100%;width:auto}
   .area{flex:1;min-width:0}
   .main{margin:0;border-left:0;border-right:0;border-radius:0;flex-direction:column;overflow:visible}
-  .mapwrap{flex:none;height:62vh;min-height:340px;order:-1}
+  .mapwrap{flex:none;height:72vh;min-height:360px}
   .list{width:100%;flex:none;overflow:visible;border-right:0;border-top:1px solid var(--border)}
+  .views{display:flex;margin:0 16px 10px;border:1px solid var(--petrol);border-radius:999px;overflow:hidden}
+  .views button{flex:1;background:#fff;border:0;color:var(--petrol);font-size:14px;font-weight:700;min-height:38px;cursor:pointer}
+  .views button[aria-pressed="true"]{background:var(--petrol);color:#fff}
+  body.vmap .list{display:none}
+  body:not(.vmap) .mapwrap{display:none}
   .foot{padding:12px 16px 18px;font-size:11.5px}
 }
 </style>
@@ -195,6 +203,10 @@ html.embed .full{display:inline}
       <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v3M12 19v3M2 12h3M19 12h3" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="12" cy="12" r="6" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="12" cy="12" r="2" fill="currentColor"/></svg>
       Near me</button>
   </div>
+</div>
+<div class="views" role="group" aria-label="Show as">
+  <button data-view="list" aria-pressed="true">List</button>
+  <button data-view="map" aria-pressed="false">Map</button>
 </div>
 
 <main class="main" id="main">
@@ -274,13 +286,16 @@ html.embed .full{display:inline}
   // ---- filtering ----
   function words(s) { return s.toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, ''); }
   V.forEach(function (v) { v._t = words([v.name, v.cuisine, v.address, KIND[v.kind].label].join(' ')); });
+  // Order (Jason, 8 Dec 2026): nearest first when we know where you are; otherwise shuffled once per
+  // visit, so no venue is always first. A to Z put the same few names on top for everyone.
+  V.forEach(function (v) { v._r = Math.random(); });
   function shown() {
     var q = words(S.q.trim());
     var out = V.filter(function (v) {
       return (!S.kind || v.kind === S.kind) && (!S.area || v.precinct === S.area) &&
         (!q || q.split(/\s+/).every(function (w) { return v._t.indexOf(w) >= 0; }));
     });
-    if (S.near) out.sort(function (a, b) { return dist(a) - dist(b); });
+    out.sort(S.near ? function (a, b) { return dist(a) - dist(b); } : function (a, b) { return a._r - b._r; });
     return out;
   }
   function dist(v) {
@@ -299,7 +314,8 @@ html.embed .full{display:inline}
   }
   function what(v) { return v.cuisine || KIND[v.kind].label; }  function render() {
     var list = shown();
-    $('count').textContent = list.length === V.length ? 'All ' + list.length + ' venues' : list.length + ' of ' + V.length + ' venues';
+    $('count').innerHTML = (list.length === V.length ? 'All ' + list.length + ' venues' : list.length + ' of ' + V.length + ' venues') +
+      ' <span class="order">&middot; ' + (S.near ? 'nearest first' : 'shuffled each visit, so no one is always first') + '</span>';
     $('cards').innerHTML = list.length ? list.map(function (v) {
       return '<button class="card' + (S.sel === v.id ? ' on' : '') + '" data-id="' + v.id + '" style="--c:' + KIND[v.kind].c + '">' +
         (S.near ? '<span class="dist">' + fmt(dist(v)) + '</span>' : '') +
@@ -328,28 +344,51 @@ html.embed .full{display:inline}
   $('q').addEventListener('input', function () { clearTimeout(qt); qt = setTimeout(function () { S.q = $('q').value; render(); }, 120); });
   $('area').addEventListener('change', function () { S.area = $('area').value; render(); fit(); });
   var FRAMED = window.self !== window.top;
+  var NEAR_LABEL = $('near').innerHTML;
+  // auto: the attempt made on arrival. It fails quietly and leaves the shuffled order in place.
+  function locate(auto) {
+    var b = $('near');
+    if (!navigator.geolocation) return;
+    if (!auto) b.textContent = 'Finding you...';
+    navigator.geolocation.getCurrentPosition(function (p) {
+      S.near = [p.coords.latitude, p.coords.longitude];
+      b.innerHTML = NEAR_LABEL; b.setAttribute('aria-pressed', 'true');
+      render();
+      showMe();
+      $('list').scrollTop = 0;
+    }, function () {
+      b.innerHTML = NEAR_LABEL;
+      if (!auto) alert('We could not get your location. Check that location is allowed for this page.');
+    }, { enableHighAccuracy: true, timeout: 10000, maximumAge: 120000 });
+  }
+  function showMe() {
+    if (!map || !S.near) return;
+    if (!me) { var d = document.createElement('div'); d.className = 'me'; me = new maplibregl.Marker({ element: d }).setLngLat([S.near[1], S.near[0]]).addTo(map); }
+    else me.setLngLat([S.near[1], S.near[0]]);
+    map.flyTo({ center: [S.near[1], S.near[0]], zoom: 16 });
+  }
   $('near').addEventListener('click', function () {
     var b = this;
     if (S.near) { S.near = null; b.setAttribute('aria-pressed', 'false'); if (me) { me.remove(); me = null; } render(); return; }
     // Inside the website's frame the browser withholds location (Wix's "Embed a site" frame does not
     // grant it), so open the full page with Near me already on, where the browser can ask.
     if (FRAMED) { window.open(location.href.split('#')[0] + '#' + (location.hash.slice(1) ? location.hash.slice(1) + '&' : '') + 'near=1', '_blank', 'noopener'); return; }
-    if (!navigator.geolocation) return;
-    b.textContent = 'Finding you...';
-    navigator.geolocation.getCurrentPosition(function (p) {
-      S.near = [p.coords.latitude, p.coords.longitude];
-      b.innerHTML = 'Near me'; b.setAttribute('aria-pressed', 'true');
-      render();
-      if (map) {
-        if (!me) { var d = document.createElement('div'); d.className = 'me'; me = new maplibregl.Marker({ element: d }).setLngLat([S.near[1], S.near[0]]).addTo(map); }
-        else me.setLngLat([S.near[1], S.near[0]]);
-        map.flyTo({ center: [S.near[1], S.near[0]], zoom: 16 });
-      }
-      $('list').scrollTop = 0;
-    }, function () { b.innerHTML = 'Near me'; alert('We could not get your location. Check that location is allowed for this page.'); },
-    { enableHighAccuracy: true, timeout: 10000 });
+    locate(false);
   });
   function phone() { return window.matchMedia('(max-width:760px)').matches; }
+
+  // ---- phones: List or Map. The list comes first; the map is one tap away ----
+  function setView(v) {
+    document.body.classList.toggle('vmap', v === 'map');
+    document.querySelectorAll('.views button').forEach(function (x) { x.setAttribute('aria-pressed', String(x.getAttribute('data-view') === v)); });
+    if (v === 'map' && map) {
+      map.resize();
+      if (!S.sel) { if (S.near) map.jumpTo({ center: [S.near[1], S.near[0]], zoom: 16 }); else fit(); }
+    }
+  }
+  document.querySelectorAll('.views button').forEach(function (x) {
+    x.addEventListener('click', function () { setView(x.getAttribute('data-view')); });
+  });
 
   // ---- map ----
   var map = null, markers = [], me = null, popup = null;
@@ -455,8 +494,8 @@ html.embed .full{display:inline}
     }
     if (!map) return;
     if (from === 'list') {
+      if (phone()) { setView('map'); window.scrollTo(0, document.querySelector('.views').offsetTop - 8); }
       map.flyTo({ center: [v.lng, v.lat], zoom: Math.max(map.getZoom(), 16.5), speed: 1.4 });
-      if (phone()) document.querySelector('.mapwrap').scrollIntoView({ block: 'start', behavior: 'smooth' });
     }
     var vs = stack || shown().filter(function (x) { return x.lat.toFixed(4) === v.lat.toFixed(4) && x.lng.toFixed(4) === v.lng.toFixed(4); });
     if (popup) popup.remove();
@@ -475,7 +514,15 @@ html.embed .full{display:inline}
   }
 
   render();
-  if (S.nearOnLoad && !FRAMED) setTimeout(function () { $('near').click(); }, 400);
+  // On arrival, try for "near me" (Jason, 8 Dec 2026): straight away when Near me sent the visitor here
+  // or on a phone, where the browser asks; on a computer only if location is already allowed, so a
+  // desk visitor is not met by a prompt. In the website's frame the browser withholds it, so the
+  // shuffled order stands.
+  if (!FRAMED && navigator.geolocation) {
+    if (S.nearOnLoad || phone()) setTimeout(function () { locate(!S.nearOnLoad); }, 300);
+    else if (navigator.permissions) navigator.permissions.query({ name: 'geolocation' })
+      .then(function (p) { if (p.state === 'granted') locate(true); }).catch(function () {});
+  }
   if (!window.maplibregl || !webgl()) { noMap('<span><b>This device can\'t draw the map.</b><br>The list has every venue, with the same filters.</span>'); return; }
   fetch(window.EPCG_MAP_STYLE.STYLE_URL).then(function (r) { return r.json(); }).then(window.EPCG_MAP_STYLE.restyle).then(function (style) {
     map = new maplibregl.Map({
@@ -484,7 +531,7 @@ html.embed .full{display:inline}
     });
     map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-right');
     map.on('zoomend', function () { drawPins(); });      // clusters re-form at each zoom level
-    map.on('load', function () { drawPins(shown()); fit(); });
+    map.on('load', function () { drawPins(shown()); fit(); showMe(); });
     map.on('click', function () { if (popup) popup.remove(); });
   }).catch(function () { noMap('<span><b>The map didn\'t load.</b><br>The list has every venue. Try again in a minute.</span>'); });
 })();
