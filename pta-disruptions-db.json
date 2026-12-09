@@ -1,8 +1,8 @@
 {
  "meta": {
-  "db_version": 121,
+  "db_version": 122,
   "first_built": "2026-07-08",
-  "last_scrape": "2026-12-08",
+  "last_scrape": "2026-12-09",
   "source": "https://www.transperth.wa.gov.au/service-updates",
   "coordinate_source": "data.wa.gov.au PTA-001 (ArcGIS: https://public-services.slip.wa.gov.au/public/rest/services/SLIP_Public_Services/Transport/MapServer/14). Query by stopnumber (bus/CAT) or stopname LIKE (rail), outSR=4326. Exact stop/station coordinates, not approximations.",
   "scope": "City of Perth LGA only",
@@ -58,7 +58,8 @@
    "26350 Armadale & Thornlie-Cockburn Lines (Victoria Park to Byford/Cockburn Central, 5-7 Jan; no City station affected), 26335 Routes 19/360/960 (Alexander Dr, Menora/Mount Lawley), 26338 Route 19 (Holmfirth St, Menora), 26334 Routes 67/950 (Beaufort St, Inglewood), 26332 Route 999 (Centenary Av, Wilson/Waterford), 26333, 26336, 26339, 26341-26347 and 26283 (all affected stops outside the City); 26337 added (Adelaide Tce East Perth, 3 Dec), 26351/26352/26353 added (January 2027 Perth rail works); 1-november-service-changes (Hay St CAT stops) dropped as no longer on Transperth",
    "26337 Adelaide Tce East Perth (3 Dec) and 25788 Armadale/Thornlie-Cockburn nightly closures (29 Nov to 3 Dec) dropped as ended; 26375 Routes 24/97 (Nicholson Rd / Derby Rd, Shenton Park and Subiaco; Hospital Av CAT stops are alternatives only), 26365 Route 950 (Beaufort St, Bedford), 26360 Midland Line (Bayswater-Midland), 26359/26358 Fremantle Line (Claremont-Fremantle), 26357 Armadale Line (Cannington-Byford), 26355 Yanchep Line (Clarkson-Yanchep), 26372 Route 549 (Kwinana/Medina), 26373 Routes 355/356 (Beechboro/Bennett Springs), 26374 Route 443 (Padbury), 26371 Route 451 (Warwick), 26366, 26367, 26368, 26362, 26363, 26364, 26340, 26343, 26344 and 26338 (all affected stops outside the City); 26179 Christmas Pageant unchanged",
    "26370 Route 51 & Yellow CAT (ended 5 Dec), 26369 CBD and West Perth stops (ended 5 Dec) and 26179 Christmas Pageant (ended 5 Dec) dropped; 26377-26380, 26382-26389 and 26392-26396 (North Lake/Murdoch, Morley, Rockingham, Canning Vale, Mirrabooka, Willetton, Tapping, Stirling, Manning/Como, High Wycombe, Parmelia, Orelia, Bertram) and 26372-26375, 26366, 26350, 26357-26360 all affected stops outside the City",
-   "26381 Routes 950/995 Crawley (ended 7 Dec) dropped; 26397 Route 28/Yellow CAT (Watertown CAT 61, West Perth, Tue 8 Dec) and Elizabeth Quay Station lift (from 7 Dec) added; 26415 Route 996 (Selby St / Stubbs Tce, Shenton Park), 26413 Routes 82/85 (Cambridge St, Wembley), 26418 Route 32 (Mill Point Rd, South Perth; Elizabeth Quay only a destination), 26401 Route 73 (Willetton), 26383, 26385/26388 Route 30 (Ley St, Manning/Como), 26379 (South St, Murdoch), 26399/26384 Route 925 (Bull Creek/Willetton), 26389, 26411-26420, 26392-26396, 26377 and other bus items (all affected stops outside the City; Perth Busport and Elizabeth Quay only destinations), Route 996 service changes (no stop named), 26335 and 26360/26359/26358/26357/26355/26350 as listed (no City station affected)"
+   "26381 Routes 950/995 Crawley (ended 7 Dec) dropped; 26397 Route 28/Yellow CAT (Watertown CAT 61, West Perth, Tue 8 Dec) and Elizabeth Quay Station lift (from 7 Dec) added; 26415 Route 996 (Selby St / Stubbs Tce, Shenton Park), 26413 Routes 82/85 (Cambridge St, Wembley), 26418 Route 32 (Mill Point Rd, South Perth; Elizabeth Quay only a destination), 26401 Route 73 (Willetton), 26383, 26385/26388 Route 30 (Ley St, Manning/Como), 26379 (South St, Murdoch), 26399/26384 Route 925 (Bull Creek/Willetton), 26389, 26411-26420, 26392-26396, 26377 and other bus items (all affected stops outside the City; Perth Busport and Elizabeth Quay only destinations), Route 996 service changes (no stop named), 26335 and 26360/26359/26358/26357/26355/26350 as listed (no City station affected)",
+   "26397 Route 28/Yellow CAT Watertown (ended 8 Dec, no longer listed) dropped; 26425 Route 414, 26426 Route 232, 26427 Routes 550/551/555, 26419 Route 532, 26423 Route 553, 26424 Route 517, 26411 Route 592, 26412 Route 548, 26414 Routes 231/232, 26416/26420 Route 275, 26417 Route 202, 26398 Route 241, 26400 Route 470, 26387 Route 427, 26389 Routes 293/294 and 26382 (all outer-suburb routes, no City stop; none reach the CBD stop lists), 26413 Routes 82/85, 26415 Route 996, 26418 Route 32, 26379 and 26335 as listed"
   ]
  },
  "disruptions": [
@@ -83,30 +84,6 @@
      -31.95650944364326,
      115.8837900004289,
      "Matagarup Bridge CAT 79"
-    ]
-   ]
-  },
-  {
-   "id": "26397",
-   "zones": [
-    "west"
-   ],
-   "mode": "cat",
-   "sev": "low",
-   "title": "Route 28 & Yellow CAT - Watertown Stop Closed (Tue 8 Dec, 10am to 3pm)",
-   "routes": "Route 28 and Yellow CAT",
-   "start": "2026-12-08",
-   "end": "2026-12-08",
-   "ongoing": false,
-   "loc": "Wellington St, West Perth",
-   "stops": "Wellington St Watertown CAT 61 (ID 23086)",
-   "impact": "Tue 8 Dec 10am to 3pm, Route 28 and Yellow CAT disrupted by a bus stop closure; alternatives are Wellington St after George St (12927, Yellow CAT only for the duration) and Harold Boas Gardens CAT 41 (12928)",
-   "url": "https://www.transperth.wa.gov.au/Service-Updates/Service-Update-Details/26397",
-   "pts": [
-    [
-     -31.947651478372887,
-     115.84675915974773,
-     "Watertown CAT 61"
     ]
    ]
   },
