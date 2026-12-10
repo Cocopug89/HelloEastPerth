@@ -156,7 +156,7 @@ window.EPCG_EVENTS = [
     url:"https://www.visitperth.com/events/brass-on-the-grass/" }
   ,
   /* Added 3 Dec 2026 on Jason's instruction, from the State Buildings newsletter "December at State Buildings"
-     (jason.bo@gmail.com, 3 Dec 2026 10:00), checked against the venue's own pages the same day. Cathedral Square
+     (3 Dec 2026 10:00), checked against the venue's own pages the same day. Cathedral Square
      is in the CBD, not the East Perth precincts. One entry per Friday so each shows on its day. */
   { d:"2026-12-04", t:"Friday Lunchtime Acoustics: Trent Williams", type:"community", time:"12 to 1.30 pm",
     venue:"Cathedral Square lawn, St Georges Tce and Barrack St, Perth",
