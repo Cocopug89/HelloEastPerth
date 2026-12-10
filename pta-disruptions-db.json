@@ -1,8 +1,8 @@
 {
  "meta": {
-  "db_version": 122,
+  "db_version": 123,
   "first_built": "2026-07-08",
-  "last_scrape": "2026-12-09",
+  "last_scrape": "2026-12-10",
   "source": "https://www.transperth.wa.gov.au/service-updates",
   "coordinate_source": "data.wa.gov.au PTA-001 (ArcGIS: https://public-services.slip.wa.gov.au/public/rest/services/SLIP_Public_Services/Transport/MapServer/14). Query by stopnumber (bus/CAT) or stopname LIKE (rail), outSR=4326. Exact stop/station coordinates, not approximations.",
   "scope": "City of Perth LGA only",
@@ -88,6 +88,30 @@
    ]
   },
   {
+   "id": "26434",
+   "zones": [
+    "east"
+   ],
+   "mode": "cat",
+   "sev": "medium",
+   "title": "Red CAT - Trinity College Stop Not in Use (9 to 13 Dec)",
+   "routes": "Red CAT",
+   "start": "2026-12-09",
+   "end": "2026-12-13",
+   "ongoing": false,
+   "loc": "Trinity College, East Perth",
+   "stops": "Nelson Cr Trinity College CAT 148 (ID 29861)",
+   "impact": "Wed 9 to Sun 13 Dec, daily 8.45am to 7.15pm, Red CAT disrupted for road closures and the Trinity College CAT 148 stop is not in use; nearest alternative is Matagarup Bridge CAT 79 (27751), serviced for the duration only; minor delays possible",
+   "url": "https://www.transperth.wa.gov.au/Service-Updates/Service-Update-Details/26434",
+   "pts": [
+    [
+     -31.95906499926883,
+     115.88153722189719,
+     "Trinity College CAT 148"
+    ]
+   ]
+  },
+  {
    "id": "elizabeth-quay-station-lift-disruption-12",
    "zones": [
     "central"
@@ -132,6 +156,36 @@
      -31.95118,
      115.86004,
      "Perth Station"
+    ]
+   ]
+  },
+  {
+   "id": "26431",
+   "zones": [
+    "central",
+    "east"
+   ],
+   "mode": "train",
+   "sev": "medium",
+   "title": "Thornlie-Cockburn Line - Express Past McIver and Claisebrook (9 to 13 Dec)",
+   "routes": "Thornlie-Cockburn line",
+   "start": "2026-12-09",
+   "end": "2026-12-13",
+   "ongoing": false,
+   "loc": "McIver and Claisebrook Stations",
+   "stops": "McIver and Claisebrook Stations (also Burswood and Victoria Park); Thornlie-Cockburn services run express Carlisle, Perth Stadium, Perth and do not stop",
+   "impact": "Wed 9 to Fri 11 Dec 6.11am to 8.11pm, Sat 12 Dec first service to 7.11pm, Sun 13 Dec first service to 8.11pm, Thornlie-Cockburn services skip McIver and Claisebrook to facilitate Optus Stadium services; Armadale Line services are not disrupted and can be used",
+   "url": "https://www.transperth.wa.gov.au/Service-Updates/Service-Update-Details/26431",
+   "pts": [
+    [
+     -31.95176,
+     115.86648,
+     "McIver Station"
+    ],
+    [
+     -31.94956,
+     115.87224,
+     "Claisebrook Station"
     ]
    ]
   },
@@ -320,6 +374,30 @@
    ]
   },
   {
+   "id": "26442",
+   "zones": [
+    "central"
+   ],
+   "mode": "train",
+   "sev": "low",
+   "title": "Airport & Fremantle Lines - Platform Change to Perth Underground (17 Jan)",
+   "routes": "Airport & Fremantle lines",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "ongoing": false,
+   "loc": "Perth Underground Station",
+   "stops": "Perth Underground Station (Airport and Fremantle lines run from here to facilitate works)",
+   "impact": "Sun 17 Jan, Airport and Fremantle lines run from Perth Underground to facilitate works on the Airport, Ellenbrook and Midland lines",
+   "url": "https://www.transperth.wa.gov.au/Service-Updates/Service-Update-Details/26442",
+   "pts": [
+    [
+     -31.951569,
+     115.858099,
+     "Perth Underground Station"
+    ]
+   ]
+  },
+  {
    "id": "perth-station-escalators-works",
    "zones": [
     "central"
@@ -340,6 +418,45 @@
      -31.95118,
      115.86004,
      "Perth Station"
+    ]
+   ]
+  },
+  {
+   "id": "26436",
+   "zones": [
+    "central"
+   ],
+   "mode": "bus",
+   "sev": "medium",
+   "title": "Routes 40, 41 and 42 - Lord St Stops Not in Use (Fri 11 Dec)",
+   "routes": "Routes 40, 41, 42 and 43",
+   "start": "2026-12-11",
+   "end": "2026-12-11",
+   "ongoing": false,
+   "loc": "Lord St, Perth",
+   "stops": "Lord St before Brewer St (11316), Lord St before Murchison Tce (11317), Lord St after Coolgardie Tce (11656), Lord St after Brewer St (11657)",
+   "impact": "Fri 11 Dec, 8.00pm to 10.00pm, four Lord St stops closed; alternatives are Lord St after Bulwer St (11318), Newcastle St before Lord St (24376), Lord St after Windsor St (11655) and Newcastle St after Lord St (12883)",
+   "url": "https://www.transperth.wa.gov.au/Service-Updates/Service-Update-Details/26436",
+   "pts": [
+    [
+     -31.947568888909075,
+     115.87051277882172,
+     "Lord St before Brewer St"
+    ],
+    [
+     -31.945858889138435,
+     115.8718933332736,
+     "Lord St before Murchison Tce"
+    ],
+    [
+     -31.946238278756688,
+     115.87178580487051,
+     "Lord St after Coolgardie Tce"
+    ],
+    [
+     -31.94773373973338,
+     115.87058431082082,
+     "Lord St after Brewer St"
     ]
    ]
   },
@@ -1066,6 +1183,7 @@
    "id": "26329",
    "reason": "Yellow CAT 2 Dec stops: dropped as ended 2 Dec and off the Transperth list."
   },
-  "26381 added (Routes 950/995, Mounts Bay Rd Crawley, 7 Dec); 26390 Mandurah Line (Cockburn Central-Rockingham incident, 5 Dec), 26392-26396 Routes 541/543/544 (Kwinana/Parmelia/Bertram), 26377-26380, 26382-26389 (all affected stops outside the City), 26375 Routes 24/97 (Shenton Park/Subiaco; City stops are alternatives only) and 26298/26219 (Leach Hwy, Brentwood/Booragoon; Elizabeth Quay only a destination)"
+  "26381 added (Routes 950/995, Mounts Bay Rd Crawley, 7 Dec); 26390 Mandurah Line (Cockburn Central-Rockingham incident, 5 Dec), 26392-26396 Routes 541/543/544 (Kwinana/Parmelia/Bertram), 26377-26380, 26382-26389 (all affected stops outside the City), 26375 Routes 24/97 (Shenton Park/Subiaco; City stops are alternatives only) and 26298/26219 (Leach Hwy, Brentwood/Booragoon; Elizabeth Quay only a destination)",
+  "2026-12-10: 26429/26430 Route 990/410 and Surf CAT (Scarborough, Princess Rd to Herbert St - outside the City); 26418 Route 32 (Mill Point Rd, South Perth - outside the City); 26413 Routes 82/85 (Cambridge St, Wembley); 26415 Route 996 (Shenton Park); other new bus items (26425-26441) all outer suburbs"
  ]
 }
