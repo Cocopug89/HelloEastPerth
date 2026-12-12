@@ -2,7 +2,7 @@
  "meta": {
   "db_version": 2,
   "first_built": "2026-07-05",
-  "last_scrape": "2026-12-11",
+  "last_scrape": "2026-12-12",
   "source": "https://perth.wa.gov.au/public-notices/all-public-notices",
   "note": "Assessed record of City of Perth public notices. On each weekly scrape, only refs NOT already present here are fetched/assessed; open/closed status is recomputed from stored close dates. Items no longer on the City list are marked archived rather than deleted."
  },
@@ -689,7 +689,7 @@
    "closes": "2026-12-17",
    "assessed": true,
    "firstSeen": "2026-11-18",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "onCityList": true,
    "archived": false
   },
@@ -704,7 +704,7 @@
    "closes": "2027-01-14",
    "assessed": true,
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "onCityList": true,
    "archived": false
   },
@@ -719,7 +719,37 @@
    "closes": "2027-01-19",
    "assessed": true,
    "firstSeen": "2026-11-28",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
+   "onCityList": true,
+   "archived": false
+  },
+  {
+   "ref": "RFT000311",
+   "title": "Assessment of existing systems and future solutions for asset management",
+   "zone": "city",
+   "slug": "assessment-of-existing-systems-and-future-solutions-for-asset-management---tender-no-rft000311",
+   "url": "https://perth.wa.gov.au/public-notices/assessment-of-existing-systems-and-future-solutions-for-asset-management---tender-no-rft000311",
+   "published": "2026-12-11",
+   "closes": "2027-01-12",
+   "kind": "consultation",
+   "assessed": true,
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "onCityList": true,
+   "archived": false
+  },
+  {
+   "ref": "RFT000312",
+   "title": "His Majesty's car park painting renewal",
+   "zone": "central",
+   "slug": "his-majestys-car-park-painting-renewal---tender-no-rft000312",
+   "url": "https://perth.wa.gov.au/public-notices/his-majestys-car-park-painting-renewal---tender-no-rft000312",
+   "published": "2026-12-11",
+   "closes": "2027-01-21",
+   "kind": "consultation",
+   "assessed": true,
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
    "onCityList": true,
    "archived": false
   }
@@ -736,7 +766,7 @@
    "closes": "2026-09-25",
    "assessed": true,
    "firstSeen": "2026-07-08",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "onCityList": true,
    "archived": false
   },
@@ -751,7 +781,7 @@
    "closes": "2026-09-25",
    "assessed": true,
    "firstSeen": "2026-07-08",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "onCityList": true,
    "archived": false
   },
@@ -766,7 +796,7 @@
    "closes": "2026-07-15",
    "assessed": true,
    "firstSeen": "2026-07-05",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "onCityList": true,
    "archived": false
   },
@@ -781,7 +811,7 @@
    "closes": "2026-06-18",
    "assessed": true,
    "firstSeen": "2026-07-05",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "onCityList": true,
    "archived": false
   },
@@ -796,7 +826,7 @@
    "closes": "2026-02-18",
    "assessed": true,
    "firstSeen": "2026-07-05",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "onCityList": true,
    "archived": false
   },
@@ -811,7 +841,7 @@
    "closes": "2026-01-17",
    "assessed": true,
    "firstSeen": "2026-07-05",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "onCityList": true,
    "archived": false
   },
@@ -826,7 +856,7 @@
    "closes": "2026-01-17",
    "assessed": true,
    "firstSeen": "2026-07-05",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "onCityList": true,
    "archived": false
   },
@@ -871,7 +901,7 @@
    "closes": "",
    "assessed": true,
    "firstSeen": "2026-07-05",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "onCityList": true,
    "archived": false
   },
@@ -887,7 +917,7 @@
    "zone": "city",
    "assessed": true,
    "firstSeen": "2026-07-14",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "onCityList": true,
    "archived": false
   },
@@ -903,7 +933,7 @@
    "zone": "city",
    "assessed": true,
    "firstSeen": "2026-07-14",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "onCityList": true,
    "archived": false
   },
@@ -919,7 +949,7 @@
    "zone": "city",
    "assessed": true,
    "firstSeen": "2026-07-14",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "onCityList": true,
    "archived": false
   },
@@ -935,7 +965,7 @@
    "zone": "city",
    "assessed": true,
    "firstSeen": "2026-07-14",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "onCityList": true,
    "archived": false
   },
@@ -951,7 +981,7 @@
    "zone": "city",
    "assessed": true,
    "firstSeen": "2026-07-14",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "onCityList": true,
    "archived": false
   },
@@ -967,7 +997,7 @@
    "zone": "city",
    "assessed": true,
    "firstSeen": "2026-07-14",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "onCityList": true,
    "archived": false
   },
@@ -983,7 +1013,7 @@
    "zone": "city",
    "assessed": true,
    "firstSeen": "2026-07-14",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "onCityList": true,
    "archived": false
   },
@@ -999,7 +1029,7 @@
    "zone": "city",
    "assessed": true,
    "firstSeen": "2026-07-14",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "onCityList": true,
    "archived": false
   },
@@ -1015,7 +1045,7 @@
    "zone": "city",
    "assessed": true,
    "firstSeen": "2026-07-14",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "onCityList": true,
    "archived": false
   },
@@ -1031,7 +1061,7 @@
    "zone": "city",
    "assessed": true,
    "firstSeen": "2026-07-14",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "onCityList": true,
    "archived": false
   },
@@ -1048,8 +1078,8 @@
    "assessed": true,
    "firstSeen": "2026-07-14",
    "lastSeen": "2026-12-11",
-   "onCityList": true,
-   "archived": false
+   "onCityList": false,
+   "archived": true
   },
   {
    "typ": "Governance",
@@ -1064,8 +1094,8 @@
    "assessed": true,
    "firstSeen": "2026-07-14",
    "lastSeen": "2026-12-11",
-   "onCityList": true,
-   "archived": false
+   "onCityList": false,
+   "archived": true
   },
   {
    "typ": "Governance",
@@ -1155,7 +1185,7 @@
    "closes": "2026-09-17",
    "assessed": true,
    "firstSeen": "2026-09-03",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "onCityList": true,
    "archived": false
   },
@@ -1186,7 +1216,7 @@
    "closes": "",
    "assessed": true,
    "firstSeen": "2026-10-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "onCityList": true,
    "archived": false
   }

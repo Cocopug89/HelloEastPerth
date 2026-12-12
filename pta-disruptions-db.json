@@ -1,8 +1,8 @@
 {
  "meta": {
-  "db_version": 124,
+  "db_version": 125,
   "first_built": "2026-07-08",
-  "last_scrape": "2026-12-11",
+  "last_scrape": "2026-12-12",
   "source": "https://www.transperth.wa.gov.au/service-updates",
   "coordinate_source": "data.wa.gov.au PTA-001 (ArcGIS: https://public-services.slip.wa.gov.au/public/rest/services/SLIP_Public_Services/Transport/MapServer/14). Query by stopnumber (bus/CAT) or stopname LIKE (rail), outSR=4326. Exact stop/station coordinates, not approximations.",
   "scope": "City of Perth LGA only",
@@ -60,7 +60,8 @@
    "26370 Route 51 & Yellow CAT (ended 5 Dec), 26369 CBD and West Perth stops (ended 5 Dec) and 26179 Christmas Pageant (ended 5 Dec) dropped; 26377-26380, 26382-26389 and 26392-26396 (North Lake/Murdoch, Morley, Rockingham, Canning Vale, Mirrabooka, Willetton, Tapping, Stirling, Manning/Como, High Wycombe, Parmelia, Orelia, Bertram) and 26372-26375, 26366, 26350, 26357-26360 all affected stops outside the City",
    "26381 Routes 950/995 Crawley (ended 7 Dec) dropped; 26397 Route 28/Yellow CAT (Watertown CAT 61, West Perth, Tue 8 Dec) and Elizabeth Quay Station lift (from 7 Dec) added; 26415 Route 996 (Selby St / Stubbs Tce, Shenton Park), 26413 Routes 82/85 (Cambridge St, Wembley), 26418 Route 32 (Mill Point Rd, South Perth; Elizabeth Quay only a destination), 26401 Route 73 (Willetton), 26383, 26385/26388 Route 30 (Ley St, Manning/Como), 26379 (South St, Murdoch), 26399/26384 Route 925 (Bull Creek/Willetton), 26389, 26411-26420, 26392-26396, 26377 and other bus items (all affected stops outside the City; Perth Busport and Elizabeth Quay only destinations), Route 996 service changes (no stop named), 26335 and 26360/26359/26358/26357/26355/26350 as listed (no City station affected)",
    "26397 Route 28/Yellow CAT Watertown (ended 8 Dec, no longer listed) dropped; 26425 Route 414, 26426 Route 232, 26427 Routes 550/551/555, 26419 Route 532, 26423 Route 553, 26424 Route 517, 26411 Route 592, 26412 Route 548, 26414 Routes 231/232, 26416/26420 Route 275, 26417 Route 202, 26398 Route 241, 26400 Route 470, 26387 Route 427, 26389 Routes 293/294 and 26382 (all outer-suburb routes, no City stop; none reach the CBD stop lists), 26413 Routes 82/85, 26415 Route 996, 26418 Route 32, 26379 and 26335 as listed",
-   "26071 Airport & Fremantle Lines nightly closures (ended 10 Dec) dropped; 26451 all-lines delays (11 Dec, technical issue, no City station or stop named), 26446/26444 Route 290 and Route 901 (East St / James St, Guildford), 26437 Route 19 (Blythe Av, Yokine), 26438 Routes 361/975 (Morley), 26433 Routes 160/999 (South St, Hilton), 26435 Routes 276/307 (Gooseberry Hill), 26439 Routes 202/999 (Willetton), 26449 Routes 310/340-348 (Ellenbrook), 26441 Routes 279/283 (Lesmurdie), 26428 Routes 219-244 (Kelmscott), 26440 Routes 520-549 (Hamilton Hill), 26429/26430 Route 990 and Surf CAT (Scarborough/Doubleview CAT stops), 26399 Route 925 (Bull Creek) and other bus items (all affected stops outside the City); 26447, 26448 and 26445 added (Sat 12 Dec)"
+   "26071 Airport & Fremantle Lines nightly closures (ended 10 Dec) dropped; 26451 all-lines delays (11 Dec, technical issue, no City station or stop named), 26446/26444 Route 290 and Route 901 (East St / James St, Guildford), 26437 Route 19 (Blythe Av, Yokine), 26438 Routes 361/975 (Morley), 26433 Routes 160/999 (South St, Hilton), 26435 Routes 276/307 (Gooseberry Hill), 26439 Routes 202/999 (Willetton), 26449 Routes 310/340-348 (Ellenbrook), 26441 Routes 279/283 (Lesmurdie), 26428 Routes 219-244 (Kelmscott), 26440 Routes 520-549 (Hamilton Hill), 26429/26430 Route 990 and Surf CAT (Scarborough/Doubleview CAT stops), 26399 Route 925 (Bull Creek) and other bus items (all affected stops outside the City); 26447, 26448 and 26445 added (Sat 12 Dec)",
+   "26436 Lord St Perth (Fri 11 Dec, ended) and perth-station-escalators-works (ended 11 Dec) dropped; 26470 (McIver/Claisebrook, 20 Dec), 26459 (St Georges Tce Stand 29, 14-18 Dec) and 26456 (Purple CAT, Hampden Rd Crawley, 14-17 Dec) added; 26452 Route 40 (Crimea St, Morley), 26460 Route 910 (Canning Hwy, Palmyra), 26457 Routes 111/148/158/910 (Canning Hwy, Applecross), 26453 Routes 276/307 (Gooseberry Hill), 26454 Routes 443/444 (Duncraig), 26385/26388 Route 30 (Ley St, Manning/Como), 26464-26468, 26472, 26473, 26450, 26455, 26458, 26461-26463 and other bus items (all affected stops outside the City; Elizabeth Quay and Perth Busport only destinations)"
   ]
  },
  "disruptions": [
@@ -375,69 +376,6 @@
    ]
   },
   {
-   "id": "perth-station-escalators-works",
-   "zones": [
-    "central"
-   ],
-   "mode": "train",
-   "sev": "medium",
-   "title": "Perth Station - Platform 8 and 9 Escalator Works",
-   "routes": "Airport, Ellenbrook, Fremantle & Midland lines",
-   "start": "2026-11-02",
-   "end": "2026-12-11",
-   "ongoing": false,
-   "loc": "Perth Station",
-   "stops": "Perth Station (escalators serving platforms 8 and 9)",
-   "impact": "Mon 2 Nov to Fri 11 Dec, daily 6am to 4pm, escalators to platforms 8 and 9 out for maintenance; use the stairs or lifts",
-   "url": "https://www.transperth.wa.gov.au/Service-Updates/Service-Update-Details/perth-station-escalators-works",
-   "pts": [
-    [
-     -31.95118,
-     115.86004,
-     "Perth Station"
-    ]
-   ]
-  },
-  {
-   "id": "26436",
-   "zones": [
-    "central"
-   ],
-   "mode": "bus",
-   "sev": "medium",
-   "title": "Routes 40, 41 and 42 - Lord St Stops Not in Use (Fri 11 Dec)",
-   "routes": "Routes 40, 41, 42 and 43",
-   "start": "2026-12-11",
-   "end": "2026-12-11",
-   "ongoing": false,
-   "loc": "Lord St, Perth",
-   "stops": "Lord St before Brewer St (11316), Lord St before Murchison Tce (11317), Lord St after Coolgardie Tce (11656), Lord St after Brewer St (11657)",
-   "impact": "Fri 11 Dec, 8.00pm to 10.00pm, four Lord St stops closed; alternatives are Lord St after Bulwer St (11318), Newcastle St before Lord St (24376), Lord St after Windsor St (11655) and Newcastle St after Lord St (12883)",
-   "url": "https://www.transperth.wa.gov.au/Service-Updates/Service-Update-Details/26436",
-   "pts": [
-    [
-     -31.947568888909075,
-     115.87051277882172,
-     "Lord St before Brewer St"
-    ],
-    [
-     -31.945858889138435,
-     115.8718933332736,
-     "Lord St before Murchison Tce"
-    ],
-    [
-     -31.946238278756688,
-     115.87178580487051,
-     "Lord St after Coolgardie Tce"
-    ],
-    [
-     -31.94773373973338,
-     115.87058431082082,
-     "Lord St after Brewer St"
-    ]
-   ]
-  },
-  {
    "id": "26448",
    "zones": [
     "central"
@@ -576,6 +514,84 @@
      -31.939547,
      115.848781,
      "Cleaver St after Carr St"
+    ]
+   ]
+  },
+  {
+   "id": "26470",
+   "zones": [
+    "central",
+    "east"
+   ],
+   "mode": "train",
+   "sev": "medium",
+   "title": "Airport, Armadale, Ellenbrook, Midland & Thornlie-Cockburn Lines - McIver and Claisebrook Disruption (Sun 20 Dec)",
+   "routes": "Airport, Armadale, Ellenbrook, Midland & Thornlie-Cockburn lines",
+   "start": "2026-12-20",
+   "end": "2026-12-20",
+   "ongoing": false,
+   "loc": "McIver and Claisebrook Stations",
+   "stops": "McIver and Claisebrook Stations (also Burswood and Victoria Park); Perth Scorchers v Hobart Hurricanes at Optus Stadium",
+   "impact": "Sun 20 Dec, McIver Station closed about 6.38pm to 9.02pm (timetabled bus from Wellington St); Platform 3 to Perth at Claisebrook and McIver closed about 2.07pm to 4.00pm (use Armadale Line Platform 1); Platform 1 to Perth at Claisebrook closed about 6.37pm to 9.05pm; Thornlie-Cockburn services skip McIver, Claisebrook, Burswood and Victoria Park from about 1.12pm to 11.35pm; no Airport Line trains Perth-Claremont (about 6.57pm to 9.07pm) or Perth-Bayswater (about 6.27pm to 9.01pm)",
+   "url": "https://www.transperth.wa.gov.au/Service-Updates/Service-Update-Details/26470",
+   "pts": [
+    [
+     -31.95176,
+     115.86648,
+     "McIver Station"
+    ],
+    [
+     -31.94956,
+     115.87224,
+     "Claisebrook Station"
+    ]
+   ]
+  },
+  {
+   "id": "26459",
+   "zones": [
+    "central"
+   ],
+   "mode": "bus",
+   "sev": "medium",
+   "title": "Routes 39, 270 and 940 - St Georges Tce Stand 29 Not in Use (14 to 18 Dec)",
+   "routes": "Routes 39, 270 and 940",
+   "start": "2026-12-14",
+   "end": "2026-12-18",
+   "ongoing": false,
+   "loc": "St Georges Tce, Perth",
+   "stops": "St Georges Tce Stand 29 before William St (10088)",
+   "impact": "Mon 14 to Fri 18 Dec, nightly from 9.00pm until last service, single Perth stop not in use for a bus stop closure; alternatives are St Georges Tce Stand 25 before Barrack St (10082) and Elizabeth Quay Bus Station Stands E1 (12200, Route 39), E2 (12199, Route 270) and E3 (12198, Route 940)",
+   "url": "https://www.transperth.wa.gov.au/Service-Updates/Service-Update-Details/26459",
+   "pts": [
+    [
+     -31.95492111057261,
+     115.85692166653966,
+     "St Georges Tce Stand 29 before William St"
+    ]
+   ]
+  },
+  {
+   "id": "26456",
+   "zones": [
+    "west"
+   ],
+   "mode": "cat",
+   "sev": "low",
+   "title": "Purple CAT and Routes 24, 96, 97, 103, 950 - Hampden Rd South CAT 120 Stop Closed (14 to 17 Dec)",
+   "routes": "Routes 24, 96, 97, 103, 950, Purple CAT and School Special 703",
+   "start": "2026-12-14",
+   "end": "2026-12-17",
+   "ongoing": false,
+   "loc": "Hampden Rd, Crawley",
+   "stops": "Hampden Rd Hampden Road South CAT 120 (ID 17392)",
+   "impact": "Mon 14 to Thu 17 Dec, single Crawley stop not in use for a bus stop closure; a temporary stop 45 metres towards Gordon St is served for the duration only",
+   "url": "https://www.transperth.wa.gov.au/Service-Updates/Service-Update-Details/26456",
+   "pts": [
+    [
+     -31.976577777192947,
+     115.81381388815272,
+     "Hampden Rd South CAT 120"
     ]
    ]
   }
