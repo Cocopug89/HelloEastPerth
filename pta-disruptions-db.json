@@ -1,8 +1,8 @@
 {
  "meta": {
-  "db_version": 126,
+  "db_version": 127,
   "first_built": "2026-07-08",
-  "last_scrape": "2026-12-13",
+  "last_scrape": "2026-12-14",
   "source": "https://www.transperth.wa.gov.au/service-updates",
   "coordinate_source": "data.wa.gov.au PTA-001 (ArcGIS: https://public-services.slip.wa.gov.au/public/rest/services/SLIP_Public_Services/Transport/MapServer/14). Query by stopnumber (bus/CAT) or stopname LIKE (rail), outSR=4326. Exact stop/station coordinates, not approximations.",
   "scope": "City of Perth LGA only",
@@ -91,30 +91,6 @@
    ]
   },
   {
-   "id": "26434",
-   "zones": [
-    "east"
-   ],
-   "mode": "cat",
-   "sev": "medium",
-   "title": "Red CAT - Trinity College Stop Not in Use (9 to 13 Dec)",
-   "routes": "Red CAT",
-   "start": "2026-12-09",
-   "end": "2026-12-13",
-   "ongoing": false,
-   "loc": "Trinity College, East Perth",
-   "stops": "Nelson Cr Trinity College CAT 148 (ID 29861)",
-   "impact": "Wed 9 to Sun 13 Dec, daily 8.45am to 7.15pm, Red CAT disrupted for road closures and the Trinity College CAT 148 stop is not in use; nearest alternative is Matagarup Bridge CAT 79 (27751), serviced for the duration only; minor delays possible",
-   "url": "https://www.transperth.wa.gov.au/Service-Updates/Service-Update-Details/26434",
-   "pts": [
-    [
-     -31.95906499926883,
-     115.88153722189719,
-     "Trinity College CAT 148"
-    ]
-   ]
-  },
-  {
    "id": "elizabeth-quay-station-lift-disruption-12",
    "zones": [
     "central"
@@ -135,36 +111,6 @@
      -31.956723888750616,
      115.85537111068497,
      "Elizabeth Quay Station"
-    ]
-   ]
-  },
-  {
-   "id": "26431",
-   "zones": [
-    "central",
-    "east"
-   ],
-   "mode": "train",
-   "sev": "medium",
-   "title": "Thornlie-Cockburn Line - Express Past McIver and Claisebrook (9 to 13 Dec)",
-   "routes": "Thornlie-Cockburn line",
-   "start": "2026-12-09",
-   "end": "2026-12-13",
-   "ongoing": false,
-   "loc": "McIver and Claisebrook Stations",
-   "stops": "McIver and Claisebrook Stations (also Burswood and Victoria Park); Thornlie-Cockburn services run express Carlisle, Perth Stadium, Perth and do not stop",
-   "impact": "Wed 9 to Fri 11 Dec 6.11am to 8.11pm, Sat 12 Dec first service to 7.11pm, Sun 13 Dec first service to 8.11pm, Thornlie-Cockburn services skip McIver and Claisebrook to facilitate Optus Stadium services; Armadale Line services are not disrupted and can be used",
-   "url": "https://www.transperth.wa.gov.au/Service-Updates/Service-Update-Details/26431",
-   "pts": [
-    [
-     -31.95176,
-     115.86648,
-     "McIver Station"
-    ],
-    [
-     -31.94956,
-     115.87224,
-     "Claisebrook Station"
     ]
    ]
   },
@@ -1178,6 +1124,11 @@
    "reason": "Yellow CAT 2 Dec stops: dropped as ended 2 Dec and off the Transperth list."
   },
   "26381 added (Routes 950/995, Mounts Bay Rd Crawley, 7 Dec); 26390 Mandurah Line (Cockburn Central-Rockingham incident, 5 Dec), 26392-26396 Routes 541/543/544 (Kwinana/Parmelia/Bertram), 26377-26380, 26382-26389 (all affected stops outside the City), 26375 Routes 24/97 (Shenton Park/Subiaco; City stops are alternatives only) and 26298/26219 (Leach Hwy, Brentwood/Booragoon; Elizabeth Quay only a destination)",
-  "2026-12-10: 26429/26430 Route 990/410 and Surf CAT (Scarborough, Princess Rd to Herbert St - outside the City); 26418 Route 32 (Mill Point Rd, South Perth - outside the City); 26413 Routes 82/85 (Cambridge St, Wembley); 26415 Route 996 (Shenton Park); other new bus items (26425-26441) all outer suburbs"
+  "2026-12-10: 26429/26430 Route 990/410 and Surf CAT (Scarborough, Princess Rd to Herbert St - outside the City); 26418 Route 32 (Mill Point Rd, South Perth - outside the City); 26413 Routes 82/85 (Cambridge St, Wembley); 26415 Route 996 (Shenton Park); other new bus items (26425-26441) all outer suburbs",
+  {
+   "id": "26434/26431",
+   "reason": "Red CAT Trinity College (9-13 Dec) and Thornlie-Cockburn express past McIver/Claisebrook (9-13 Dec): dropped as ended 13 Dec and off the Transperth list."
+  },
+  "2026-12-14: new bus items 26419, 26427, 26428, 26441, 26444, 26453-26458, 26460-26468, 26472 (stops in Yangebup, Rockingham, Kelmscott, Guildford, Gooseberry Hill, Duncraig, Bull Creek, Applecross, Melville, Palmyra, Parkerville, Ellenbrook, Mundaring, Coolbellup, Kardinya, South Fremantle, Yokine, Girrawheen, Haynes, South Lake - all outside the City); 25870 has no stops named; Perth Station Escalators Works ended 11 Dec."
  ]
 }
