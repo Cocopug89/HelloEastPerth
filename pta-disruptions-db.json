@@ -1,8 +1,8 @@
 {
  "meta": {
-  "db_version": 127,
+  "db_version": 128,
   "first_built": "2026-07-08",
-  "last_scrape": "2026-12-14",
+  "last_scrape": "2026-12-15",
   "source": "https://www.transperth.wa.gov.au/service-updates",
   "coordinate_source": "data.wa.gov.au PTA-001 (ArcGIS: https://public-services.slip.wa.gov.au/public/rest/services/SLIP_Public_Services/Transport/MapServer/14). Query by stopnumber (bus/CAT) or stopname LIKE (rail), outSR=4326. Exact stop/station coordinates, not approximations.",
   "scope": "City of Perth LGA only",
@@ -62,7 +62,8 @@
    "26397 Route 28/Yellow CAT Watertown (ended 8 Dec, no longer listed) dropped; 26425 Route 414, 26426 Route 232, 26427 Routes 550/551/555, 26419 Route 532, 26423 Route 553, 26424 Route 517, 26411 Route 592, 26412 Route 548, 26414 Routes 231/232, 26416/26420 Route 275, 26417 Route 202, 26398 Route 241, 26400 Route 470, 26387 Route 427, 26389 Routes 293/294 and 26382 (all outer-suburb routes, no City stop; none reach the CBD stop lists), 26413 Routes 82/85, 26415 Route 996, 26418 Route 32, 26379 and 26335 as listed",
    "26071 Airport & Fremantle Lines nightly closures (ended 10 Dec) dropped; 26451 all-lines delays (11 Dec, technical issue, no City station or stop named), 26446/26444 Route 290 and Route 901 (East St / James St, Guildford), 26437 Route 19 (Blythe Av, Yokine), 26438 Routes 361/975 (Morley), 26433 Routes 160/999 (South St, Hilton), 26435 Routes 276/307 (Gooseberry Hill), 26439 Routes 202/999 (Willetton), 26449 Routes 310/340-348 (Ellenbrook), 26441 Routes 279/283 (Lesmurdie), 26428 Routes 219-244 (Kelmscott), 26440 Routes 520-549 (Hamilton Hill), 26429/26430 Route 990 and Surf CAT (Scarborough/Doubleview CAT stops), 26399 Route 925 (Bull Creek) and other bus items (all affected stops outside the City); 26447, 26448 and 26445 added (Sat 12 Dec)",
    "26436 Lord St Perth (Fri 11 Dec, ended) and perth-station-escalators-works (ended 11 Dec) dropped; 26470 (McIver/Claisebrook, 20 Dec), 26459 (St Georges Tce Stand 29, 14-18 Dec) and 26456 (Purple CAT, Hampden Rd Crawley, 14-17 Dec) added; 26452 Route 40 (Crimea St, Morley), 26460 Route 910 (Canning Hwy, Palmyra), 26457 Routes 111/148/158/910 (Canning Hwy, Applecross), 26453 Routes 276/307 (Gooseberry Hill), 26454 Routes 443/444 (Duncraig), 26385/26388 Route 30 (Ley St, Manning/Como), 26464-26468, 26472, 26473, 26450, 26455, 26458, 26461-26463 and other bus items (all affected stops outside the City; Elizabeth Quay and Perth Busport only destinations)",
-   "2026-12-13: 26445 Route 27 Terrace Rd, 26447 and 26448 (CBD, West Perth and Lord St stops, Sat 12 Dec) dropped as ended 12 Dec; Perth Station Escalators Works (ended 11 Dec) still listed but past; 26462 School Special 759 (Ellenbrook), 26465 (South Fremantle), 26466 Routes 371/970 (Yokine), 26467 Routes 374/386 (Girrawheen), 26394 Route 540 (Orelia), 26395 Route 543 (Parmelia), 23219 Routes 209/517-519 (Murdoch), and station car park/staircase/power items at Cockburn, Gosnells, Cottesloe, Edgewater and Glendalough (all affected stops outside the City)"
+   "2026-12-13: 26445 Route 27 Terrace Rd, 26447 and 26448 (CBD, West Perth and Lord St stops, Sat 12 Dec) dropped as ended 12 Dec; Perth Station Escalators Works (ended 11 Dec) still listed but past; 26462 School Special 759 (Ellenbrook), 26465 (South Fremantle), 26466 Routes 371/970 (Yokine), 26467 Routes 374/386 (Girrawheen), 26394 Route 540 (Orelia), 26395 Route 543 (Parmelia), 23219 Routes 209/517-519 (Murdoch), and station car park/staircase/power items at Cockburn, Gosnells, Cottesloe, Edgewater and Glendalough (all affected stops outside the City)",
+   "26457 Routes 111/148/158/910 (Canning Hwy, Applecross), 26464 Routes 115/513 (Coolbellup/Kardinya), 26466 Routes 371/970 (Flinders St, Yokine), 26385/26388 Route 30 (Ley St, Como/Manning), 26298 (Leach Hwy, Brentwood/Bateman) (all affected stops outside the City; Perth Busport/Elizabeth Quay only destinations); perth-station-escalators-works dropped as ended 11 Dec"
   ]
  },
  "disruptions": [
@@ -87,6 +88,30 @@
      -31.95650944364326,
      115.8837900004289,
      "Matagarup Bridge CAT 79"
+    ]
+   ]
+  },
+  {
+   "id": "26478",
+   "zones": [
+    "east"
+   ],
+   "mode": "cat",
+   "sev": "low",
+   "title": "Red CAT - WACA Stop Closed (Wed 16 Dec)",
+   "routes": "Red CAT",
+   "start": "2026-12-16",
+   "end": "2026-12-16",
+   "ongoing": false,
+   "loc": "Hale St (WACA), East Perth",
+   "stops": "Hale St WACA CAT 105 (ID 28508)",
+   "impact": "Wed 16 Dec 9am to 2pm, Red CAT disrupted for a bus stop closure and the WACA CAT 105 stop is not in use; the Red CAT services Hale St after Hay St, East Perth (22973) for the duration only",
+   "url": "https://www.transperth.wa.gov.au/Service-Updates/Service-Update-Details/26478",
+   "pts": [
+    [
+     -31.959197778670504,
+     115.87821000007794,
+     "WACA CAT 105"
     ]
    ]
   },
@@ -1129,6 +1154,7 @@
    "id": "26434/26431",
    "reason": "Red CAT Trinity College (9-13 Dec) and Thornlie-Cockburn express past McIver/Claisebrook (9-13 Dec): dropped as ended 13 Dec and off the Transperth list."
   },
-  "2026-12-14: new bus items 26419, 26427, 26428, 26441, 26444, 26453-26458, 26460-26468, 26472 (stops in Yangebup, Rockingham, Kelmscott, Guildford, Gooseberry Hill, Duncraig, Bull Creek, Applecross, Melville, Palmyra, Parkerville, Ellenbrook, Mundaring, Coolbellup, Kardinya, South Fremantle, Yokine, Girrawheen, Haynes, South Lake - all outside the City); 25870 has no stops named; Perth Station Escalators Works ended 11 Dec."
+  "2026-12-14: new bus items 26419, 26427, 26428, 26441, 26444, 26453-26458, 26460-26468, 26472 (stops in Yangebup, Rockingham, Kelmscott, Guildford, Gooseberry Hill, Duncraig, Bull Creek, Applecross, Melville, Palmyra, Parkerville, Ellenbrook, Mundaring, Coolbellup, Kardinya, South Fremantle, Yokine, Girrawheen, Haynes, South Lake - all outside the City); 25870 has no stops named; Perth Station Escalators Works ended 11 Dec.",
+  "26457 Routes 111/148/158/910 (Canning Hwy, Applecross), 26464 Routes 115/513 (Coolbellup/Kardinya), 26466 Routes 371/970 (Flinders St, Yokine), 26385/26388 Route 30 (Ley St, Como/Manning), 26298 (Leach Hwy, Brentwood/Bateman) (all affected stops outside the City; Perth Busport/Elizabeth Quay only destinations); perth-station-escalators-works dropped as ended 11 Dec"
  ]
 }
