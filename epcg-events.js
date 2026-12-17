@@ -221,4 +221,12 @@ window.EPCG_EVENTS = [
   { d:"2026-12-10", t:"Meet the City's Teams in Murray Street Mall", type:"community", time:"9 am to 2 pm",
     venue:"iCity Kiosk, Murray Street Mall, Perth",
     note:"A relaxed catch-up with the City of Perth's Community Safety, Safe City Rangers, Waste and Cleaning, and Parks teams. Bring a question, an idea or something you'd like to raise. No formalities." }
+  ,
+  /* Added 16 Dec 2026 on Jason's instruction ("this event is now live and going ahead"). EPCG's own event, RSVPs
+     on the EPCG Wix Events page (published 16 Dec, no cap). City approval SG-2026/96. Weather call-off rules stay
+     internal and are never published here (Jason, 16 Dec 2026). */
+  { d:"2026-12-27", t:"Chalk the Walk", type:"epcg", time:"9 to 11 am",
+    venue:"Recess Garden, next to Do Canto Cafe, Hopscotch Walk (Royal St end), East Perth",
+    note:"Our little path between Wittenoom St and Royal St has a new name, Hopscotch Walk, so come and help us fill it with hopscotch grids and chalk drawings. Bring the whole family, we'll bring the chalk. Free, and please RSVP so we know how many to expect.",
+    url:"https://www.eastperthcommunity.org.au/event-details/chalk-the-walk" }
 ];
