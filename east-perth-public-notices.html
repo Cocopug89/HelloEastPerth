@@ -523,7 +523,7 @@ html.embed .hubcredit a.hc-bug{color:#fff;border-bottom-color:rgba(255,255,255,.
 </section>
 
 <section class="tab" id="tab-bins">
-  <div class="note">City of Perth 3-bin kerbside collection, April to December 2026. FOGO goes out every week; recycling and general waste alternate on fortnightly weeks. Dates are computed from the standard fortnightly cycle - check the City's official calendar for public-holiday changes (especially late December).</div>
+  <div class="note">City of Perth 3-bin kerbside collection, April to December 2026. FOGO goes out every week; recycling and general waste alternate on fortnightly weeks. Dates are computed from the standard fortnightly cycle. Public-holiday changes show above the list once the City announces them.</div>
   <div class="controls">
     <button class="chipbtn on" data-day="3">Wed - East Perth, Northbridge, West Perth</button>
     <button class="chipbtn" data-day="5">Fri - Nedlands, Crawley</button>
@@ -567,6 +567,7 @@ html.embed .hubcredit a.hc-bug{color:#fff;border-bottom-color:rgba(255,255,255,.
 <script src="epcg-manual.js"></script>
 <script src="epcg-events.js"></script>
 <script src="bulk-collection.js"></script>
+<script src="bin-holidays.js"></script>
 <script src="fireworks-data.js"></script>
 <script src="precincts.js"></script>
 <script src="consultations.js"></script>
@@ -749,6 +750,35 @@ function renderBins(){
       +'<div class="m" style="margin-top:6px">A City of Perth service, checked '+fd(B.checked,{day:"numeric",month:"short",year:"numeric"})+' &middot; <a href="'+B.source+'" target="_blank" rel="noopener">details and the full list on the City\'s site</a></div>'
       +'</div>';
   }
+  /* PUBLIC-HOLIDAY CHANGES, added 17 Dec 2026. Data is `bin-holidays.js`, curated by hand from the
+     City's own holiday notice; same pattern as bulkHtml(). The card shows between show_from and
+     show_until of any listed change, and a holiday date in "Your next collections" carries its note. */
+  var LIDNM={fogo:"FOGO (lime lid)",recy:"recycling (yellow lid)",gen:"general waste (red lid)"};
+  function isoOf(d){return d.getFullYear()+"-"+("0"+(d.getMonth()+1)).slice(-2)+"-"+("0"+d.getDate()).slice(-2);}
+  function hfd(s){return new Date(s+"T00:00:00").toLocaleDateString("en-AU",{weekday:"short",day:"numeric",month:"short"});}
+  function holNote(c){
+    var mv=c.moves||{}, ks=["fogo","recy","gen"], moved=ks.filter(function(k){return mv[k];}), stay=ks.filter(function(k){return !mv[k];});
+    if(!moved.length) return "collected as normal";
+    var to=mv[moved[0]], same=moved.every(function(k){return mv[k]===to;});
+    if(stay.length===0&&same) return "all bins collected <b>"+hfd(to)+"</b> instead";
+    var s=moved.map(function(k){return LIDNM[k]+" collected <b>"+hfd(mv[k])+"</b>";}).join(", ");
+    return s+" instead; "+stay.map(function(k){return LIDNM[k];}).join(" and ")+" as normal";
+  }
+  function holFor(d){var H=window.BIN_HOLIDAYS;if(!H||!H.changes)return null;var s=isoOf(d);
+    for(var i=0;i<H.changes.length;i++){var c=H.changes[i];if(c.date===s&&c.day===day)return c;}return null;}
+  function holHtml(){
+    var H=window.BIN_HOLIDAYS; if(!H||!H.changes||!H.changes.length) return "";
+    var t=new Date(); t.setHours(0,0,0,0);
+    var live=H.changes.filter(function(c){return new Date(c.show_from+"T00:00:00")<=t && new Date(c.show_until+"T23:59:59")>=t;});
+    if(!live.length) return "";
+    var DN=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+    var h='<div class="card" style="margin:0 0 14px;border-left:4px solid #E0645E"><div class="t">Public holiday bin changes</div>';
+    live.forEach(function(c){h+='<div class="d" style="margin-top:6px"><b>'+c.holiday+', '+hfd(c.date)+'</b> ('+DN[c.day]+' collections): '+holNote(c)+'.</div>';});
+    var hit={}; live.forEach(function(c){hit[c.day]=1;});
+    if(!hit[3]) h+='<div class="m" style="margin-top:8px">Wednesday collections (East Perth, Northbridge, West Perth) are not affected.</div>';
+    h+='<div class="m" style="margin-top:6px">From the City of Perth, checked '+new Date(H.checked+"T00:00:00").toLocaleDateString("en-AU",{day:"numeric",month:"short",year:"numeric"})+'.</div></div>';
+    return h;
+  }
   function draw(){
     var today=new Date();today.setHours(0,0,0,0);
     var up=[];for(var d=new Date(START);d<=END;d.setDate(d.getDate()+1)){if(d.getDay()===day&&d>=today)up.push(new Date(d));}
@@ -756,8 +786,8 @@ function renderBins(){
     var nx='<div class="t" style="margin:6px 0 8px">Your next collections</div>';
     if(!up.length){nx+='<div class="m">No more scheduled collections in this period.</div>';}
     up.forEach(function(d){var a=altOf(d);
-      nx+='<div class="row" style="cursor:default"><span class="dates" style="min-width:150px">'+d.toLocaleDateString("en-AU",{weekday:"short",day:"numeric",month:"short"})+'</span>'+pill("fogo")+pill(a)+'</div>';});
-    document.getElementById("binNext").innerHTML=bulkHtml()+nx;
+      nx+='<div class="row" style="cursor:default"><span class="dates" style="min-width:150px">'+d.toLocaleDateString("en-AU",{weekday:"short",day:"numeric",month:"short"})+'</span>'+pill("fogo")+pill(a)+(holFor(d)?'<span class="m" style="margin-left:4px">'+holFor(d).holiday+': '+holNote(holFor(d))+'</span>':'')+'</div>';});
+    document.getElementById("binNext").innerHTML=holHtml()+bulkHtml()+nx;
     var leg='<div style="display:flex;gap:16px;flex-wrap:wrap;font-size:12px;color:#cfe8f5;margin:16px 0 8px">';
     ["fogo","recy","gen"].forEach(function(k){leg+='<span><i style="display:inline-block;width:12px;height:12px;border-radius:3px;background:'+C[k]+';margin-right:5px;vertical-align:-2px"></i>'+(k==="fogo"?"FOGO (every week)":NAME[k]+" week")+'</span>';});
     leg+='</div>';

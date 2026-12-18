@@ -1,8 +1,8 @@
 {
  "meta": {
-  "db_version": 129,
+  "db_version": 130,
   "first_built": "2026-07-08",
-  "last_scrape": "2026-12-17",
+  "last_scrape": "2026-12-18",
   "source": "https://www.transperth.wa.gov.au/service-updates",
   "coordinate_source": "data.wa.gov.au PTA-001 (ArcGIS: https://public-services.slip.wa.gov.au/public/rest/services/SLIP_Public_Services/Transport/MapServer/14). Query by stopnumber (bus/CAT) or stopname LIKE (rail), outSR=4326. Exact stop/station coordinates, not approximations.",
   "scope": "City of Perth LGA only",
@@ -63,7 +63,8 @@
    "26071 Airport & Fremantle Lines nightly closures (ended 10 Dec) dropped; 26451 all-lines delays (11 Dec, technical issue, no City station or stop named), 26446/26444 Route 290 and Route 901 (East St / James St, Guildford), 26437 Route 19 (Blythe Av, Yokine), 26438 Routes 361/975 (Morley), 26433 Routes 160/999 (South St, Hilton), 26435 Routes 276/307 (Gooseberry Hill), 26439 Routes 202/999 (Willetton), 26449 Routes 310/340-348 (Ellenbrook), 26441 Routes 279/283 (Lesmurdie), 26428 Routes 219-244 (Kelmscott), 26440 Routes 520-549 (Hamilton Hill), 26429/26430 Route 990 and Surf CAT (Scarborough/Doubleview CAT stops), 26399 Route 925 (Bull Creek) and other bus items (all affected stops outside the City); 26447, 26448 and 26445 added (Sat 12 Dec)",
    "26436 Lord St Perth (Fri 11 Dec, ended) and perth-station-escalators-works (ended 11 Dec) dropped; 26470 (McIver/Claisebrook, 20 Dec), 26459 (St Georges Tce Stand 29, 14-18 Dec) and 26456 (Purple CAT, Hampden Rd Crawley, 14-17 Dec) added; 26452 Route 40 (Crimea St, Morley), 26460 Route 910 (Canning Hwy, Palmyra), 26457 Routes 111/148/158/910 (Canning Hwy, Applecross), 26453 Routes 276/307 (Gooseberry Hill), 26454 Routes 443/444 (Duncraig), 26385/26388 Route 30 (Ley St, Manning/Como), 26464-26468, 26472, 26473, 26450, 26455, 26458, 26461-26463 and other bus items (all affected stops outside the City; Elizabeth Quay and Perth Busport only destinations)",
    "2026-12-13: 26445 Route 27 Terrace Rd, 26447 and 26448 (CBD, West Perth and Lord St stops, Sat 12 Dec) dropped as ended 12 Dec; Perth Station Escalators Works (ended 11 Dec) still listed but past; 26462 School Special 759 (Ellenbrook), 26465 (South Fremantle), 26466 Routes 371/970 (Yokine), 26467 Routes 374/386 (Girrawheen), 26394 Route 540 (Orelia), 26395 Route 543 (Parmelia), 23219 Routes 209/517-519 (Murdoch), and station car park/staircase/power items at Cockburn, Gosnells, Cottesloe, Edgewater and Glendalough (all affected stops outside the City)",
-   "26457 Routes 111/148/158/910 (Canning Hwy, Applecross), 26464 Routes 115/513 (Coolbellup/Kardinya), 26466 Routes 371/970 (Flinders St, Yokine), 26385/26388 Route 30 (Ley St, Como/Manning), 26298 (Leach Hwy, Brentwood/Bateman) (all affected stops outside the City; Perth Busport/Elizabeth Quay only destinations); perth-station-escalators-works dropped as ended 11 Dec"
+   "26457 Routes 111/148/158/910 (Canning Hwy, Applecross), 26464 Routes 115/513 (Coolbellup/Kardinya), 26466 Routes 371/970 (Flinders St, Yokine), 26385/26388 Route 30 (Ley St, Como/Manning), 26298 (Leach Hwy, Brentwood/Bateman) (all affected stops outside the City; Perth Busport/Elizabeth Quay only destinations); perth-station-escalators-works dropped as ended 11 Dec",
+   "2026-12-18: 26456 Purple CAT Hampden Rd Crawley (ended 17 Dec, no longer listed) dropped; 26499 (McIver/Claisebrook, 26 Dec) and 26490 (NYE, CBD and Kings Park stops, 31 Dec) added; 26494 Route 32 (Thelma St, Como), 26489 Route 290 (James St, Guildford), 26427 Routes 550/551/555 (Rockingham), 26495 Routes 423/441 (Duncraig), 26496 Route 532 (South Fremantle), 26480, 26488, 26428, 26379, 26382 and 24934 Routes 81-85 (Cambridge St, West Leederville/Wembley) (all affected stops outside the City; Elizabeth Quay and Perth Busport only destinations); Labouchere Rd stops (South Perth) under 26490 not plotted"
   ]
  },
  "disruptions": [
@@ -378,6 +379,36 @@
    ]
   },
   {
+   "id": "26499",
+   "zones": [
+    "central",
+    "east"
+   ],
+   "mode": "train",
+   "sev": "medium",
+   "title": "Airport, Armadale, Ellenbrook, Midland & Thornlie-Cockburn Lines - McIver and Claisebrook Disruption (Sat 26 Dec)",
+   "routes": "Airport, Armadale, Ellenbrook, Midland & Thornlie-Cockburn lines",
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "ongoing": false,
+   "loc": "McIver and Claisebrook Stations",
+   "stops": "McIver and Claisebrook Stations (also Burswood and Victoria Park); Perth Scorchers v Melbourne Stars at Optus Stadium",
+   "impact": "Sat 26 Dec, McIver Station closed about 8.36pm to 11.03pm (timetabled bus from Wellington St); Platform 3 to Perth at Claisebrook and McIver closed about 4.07pm to 6.03pm (use Armadale Line Platform 1); Platform 1 to Perth at Claisebrook closed about 8.35pm to 10.20pm; Thornlie-Cockburn services skip McIver, Claisebrook, Burswood and Victoria Park from about 2.50pm to 12.35am; no Airport Line trains Perth-Claremont (about 7.57pm to 12.08am) or Perth-Bayswater (about 8.26pm to 11.42pm)",
+   "url": "https://www.transperth.wa.gov.au/Service-Updates/Service-Update-Details/26499",
+   "pts": [
+    [
+     -31.95176,
+     115.86648,
+     "McIver Station"
+    ],
+    [
+     -31.94956,
+     115.87224,
+     "Claisebrook Station"
+    ]
+   ]
+  },
+  {
    "id": "26459",
    "zones": [
     "central"
@@ -398,30 +429,6 @@
      -31.95492111057261,
      115.85692166653966,
      "St Georges Tce Stand 29 before William St"
-    ]
-   ]
-  },
-  {
-   "id": "26456",
-   "zones": [
-    "west"
-   ],
-   "mode": "cat",
-   "sev": "low",
-   "title": "Purple CAT and Routes 24, 96, 97, 103, 950 - Hampden Rd South CAT 120 Stop Closed (14 to 17 Dec)",
-   "routes": "Routes 24, 96, 97, 103, 950, Purple CAT and School Special 703",
-   "start": "2026-12-14",
-   "end": "2026-12-17",
-   "ongoing": false,
-   "loc": "Hampden Rd, Crawley",
-   "stops": "Hampden Rd Hampden Road South CAT 120 (ID 17392)",
-   "impact": "Mon 14 to Thu 17 Dec, single Crawley stop not in use for a bus stop closure; a temporary stop 45 metres towards Gordon St is served for the duration only",
-   "url": "https://www.transperth.wa.gov.au/Service-Updates/Service-Update-Details/26456",
-   "pts": [
-    [
-     -31.976577777192947,
-     115.81381388815272,
-     "Hampden Rd South CAT 120"
     ]
    ]
   },
@@ -1279,6 +1286,136 @@
      -31.956327222042997,
      115.85411666742706,
      "Elizabeth Quay Bus Station Stand C5 CAT 1"
+    ]
+   ]
+  },
+  {
+   "id": "26490",
+   "zones": [
+    "central",
+    "west"
+   ],
+   "mode": "bus",
+   "sev": "medium",
+   "title": "CBD and Kings Park Bus and Blue CAT Stops Not in Use - City of Perth New Year's Eve Event (Thu 31 Dec)",
+   "routes": "Routes 30, 31, 34, 35, 40, 41, 42, 43, 935, 950, 980, 950X and Blue CAT",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "ongoing": false,
+   "loc": "William St, St Georges Tce, Barrack St, Fraser Av and Kings Park, Perth",
+   "stops": "22 City stops (Perth, West Perth and Kings Park): William St Stands 1-7, Barrack St Hay St Mall CAT 20, Barrack Square CAT 2, St Georges Tce Stands 1 and 32 and Mount St CATs, Malcolm St Harvest Tce CATs 23/29, Fraser Av CATs 24/25/27/28, Wadjuk Way Kings Park CAT 26 and War Memorial; Kings Park Rd Dumas House CAT 44 is the temporary Route 935 terminus",
+   "impact": "Thu 31 Dec for the 2026 City of Perth New Year's Eve Event: Blue CAT stops not in use from 1.45pm until last service; Route 935 Kings Park stops closed from 4.00pm (trips terminate at Dumas House CAT 44); William St stands not in use from 5.00pm for Routes 34, 40, 41, 42, 43, 950, 950X and 980 (use Wellington St stands or Elizabeth Quay Bus Station); Route 35 does not operate from 5.00pm; Routes 30 and 31 also lose Labouchere Rd stops in South Perth",
+   "url": "https://www.transperth.wa.gov.au/Service-Updates/Service-Update-Details/26490",
+   "pts": [
+    [
+     -31.95328722144085,
+     115.85719555587816,
+     "William St Stand 1"
+    ],
+    [
+     -31.953881111828135,
+     115.85693388856403,
+     "William St Stand 2, Perth"
+    ],
+    [
+     -31.95433496046869,
+     115.85674668937388,
+     "William St Stand 3, Perth"
+    ],
+    [
+     -31.952743212460152,
+     115.85728115027075,
+     "William St Stand 4, Perth"
+    ],
+    [
+     -31.952896111312807,
+     115.85720166713095,
+     "William St Stand 5"
+    ],
+    [
+     -31.9530677782682,
+     115.85714055512929,
+     "William St Stand 6"
+    ],
+    [
+     -31.953244443288398,
+     115.8570049997135,
+     "William St Stand 7, Perth"
+    ],
+    [
+     -31.954076111470318,
+     115.86059666704077,
+     "Barrack St Hay St Mall CAT 20"
+    ],
+    [
+     -31.95958397813097,
+     115.85787136078143,
+     "Barrack Square CAT 2"
+    ],
+    [
+     -31.953420000511684,
+     115.85221777785313,
+     "St Georges Tce Stand 32 - CAT 21"
+    ],
+    [
+     -31.952718333253852,
+     115.85003888864419,
+     "St Georges Tce Mount Street CAT 22"
+    ],
+    [
+     -31.953021111270957,
+     115.84749277764142,
+     "Malcolm St Harvest Terrace CAT 23"
+    ],
+    [
+     -31.954666110554502,
+     115.84439666644846,
+     "Fraser Ave CAT 24"
+    ],
+    [
+     -31.9583449994233,
+     115.84410611118335,
+     "Fraser Old Tea Pavillion CAT 25"
+    ],
+    [
+     -31.95978555656261,
+     115.84228444405336,
+     "Wadjuk Way Kings Park CAT 26"
+    ],
+    [
+     -31.95311222150491,
+     115.85191555570708,
+     "St Georges Tce Stand 1 - CAT 31"
+    ],
+    [
+     -31.952426626709602,
+     115.84981738118954,
+     "St Georges Tce Mount Street CAT 30"
+    ],
+    [
+     -31.952802221728394,
+     115.84747000024662,
+     "Malcolm St Harvest Terrace CAT 29"
+    ],
+    [
+     -31.954746666667006,
+     115.84425499984293,
+     "Fraser Avenue CAT 28"
+    ],
+    [
+     -31.95747944418419,
+     115.84406055583065,
+     "Fraser Ave Old Tea Pavilion CAT 27"
+    ],
+    [
+     -31.959721170078446,
+     115.8412503805467,
+     "Wadjuk Way - Kings Park War Memorial, Kings Park"
+    ],
+    [
+     -31.953573333323824,
+     115.84319388953094,
+     "Kings Park Rd Dumas House CAT 44"
     ]
    ]
   },
