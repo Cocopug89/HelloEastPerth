@@ -1,10 +1,10 @@
 // Built by _build/build_map.py from the EPCG Business Directory. Public fields only. Do not hand-edit.
 window.EAT_DRINK_META = {
- generated: "2026-12-08 16:22"
+ generated: "2026-12-19 08:48"
 };
 window.EAT_DRINK = {
- "built": "2026-12-08",
- "count": 97,
+ "built": "2026-12-19",
+ "count": 98,
  "venues": [
   {
    "id": "B-0289",
@@ -844,11 +844,36 @@ window.EAT_DRINK = {
     }
    ],
    "checked": "online 2026-10-04",
+   "pin": "venue",
+   "lat": -31.960448,
+   "lng": 115.872792,
+   "photo": "vp-B-0083.webp",
+   "credit": "Kinky Lizard Cafe"
+  },
+  {
+   "id": "B-0390",
+   "name": "Kinky Lizard Cafe Espresso Bar",
+   "kind": "cafe",
+   "cuisine": "",
+   "address": "Unit 78a/20 Royal St, East Perth WA 6004",
+   "precinct": "Royal St and Claisebrook Cove",
+   "website": "http://www.kinkylizard.com.au/",
+   "socials": [
+    {
+     "k": "Instagram",
+     "u": "https://www.instagram.com/kinkylizard"
+    },
+    {
+     "k": "Facebook",
+     "u": "https://www.facebook.com/kinkylizardespressobar"
+    }
+   ],
+   "checked": "online 2026-10-04",
    "pin": "checked venue",
    "lat": -31.952955,
    "lng": 115.879445,
-   "photo": "vp-B-0083.webp",
-   "credit": "Kinky Lizard Cafe"
+   "photo": "",
+   "credit": ""
   },
   {
    "id": "B-0085",

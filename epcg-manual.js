@@ -25,7 +25,7 @@
  * THREE OPERATIONS
  *   overrides  patch named fields on a record that already exists, matched by id
  *   replace    remove a record by id and substitute one or more records
- *   seed       add records no scrape can produce (target: disruptions | notices)
+ *   seed       add records no scrape can produce (target: disruptions | events | notices)
  *
  * Anything with an `end` (disruptions) in the past is dropped automatically, so a finished event
  * cannot rot on the board. Notices are left to the board's own close-date logic, which already
@@ -155,6 +155,30 @@
           impact: "Weeknight fixture on the East Perth boundary. Expect congestion and parking pressure on Lord St, Bulwer St and Pier St, and on-street parking taken up by event traffic in the Claisebrook/Royal St residential streets." }
       ],
 
+      /* SOURCE GAP: What's On events whose source page carries no schema.org Event, so no puller can
+         read them. Same fields as a pulled record; `last` (ISO) drops it once it has ended, and a pulled
+         record with the same href wins. Karla Bidi: Perth Festival's page has dates and sites as text only
+         (checked 19 Dec 2026: 5 to 28 Feb, 7.30 to 10.30pm, free; sites include Mardalup Park, Brown St /
+         Jewell Ln, East Perth, and Matagarup Bridge, Nile St, East Perth, plus McCallum Park and the coast). */
+      events: [
+        { title: "Karla Bidi", href: "https://www.perthfestival.com.au/program/season-2027/karla-bidi",
+          date: "05 Feb - 28 Feb", venue: "Mardalup Park and Matagarup Bridge, East Perth", zone: "east",
+          cat: "Art & Exhibitions", dres: 1, src: "pf", free: true, last: "2027-02-28" },
+        /* Meditative Poetry Writing Circle, Melissa Domiati. Small series below the Eventbrite listing pages'
+           first screen, so the puller never sees it. Organiser's post (Jason, 19 Dec 2026): moved from 16 Jan
+           to 9 and 23 Jan, 10 to 11.30am, community room. Event page read 19 Dec: Kinky Lizard Espresso Bar,
+           78a/20 Royal St, East Perth, $33, next session 9 Jan 2027. `key` is the Eventbrite id, so a pulled
+           copy of the series wins whatever its url form. */
+        { title: "Meditative Poetry Writing Circle", key: "1244302605589",
+          href: "https://www.eventbrite.com.au/e/meditative-poetry-writing-circle-tickets-1244302605589",
+          date: "09 Jan", venue: "Kinky Lizard Espresso Bar, Royal St, East Perth", zone: "east",
+          cat: "Workshops & Talks", dres: 1, last: "2027-01-09" },
+        { title: "Meditative Poetry Writing Circle", key: "1244302605589",
+          href: "https://www.eventbrite.com.au/e/meditative-poetry-writing-circle-tickets-1244302605589",
+          date: "23 Jan", venue: "Kinky Lizard Espresso Bar, Royal St, East Perth", zone: "east",
+          cat: "Workshops & Talks", dres: 1, last: "2027-01-23" }
+      ],
+
       /* SOURCE GAP: HUB.notices carries CITY OF PERTH statutory notices only, and consultations.js
          (the usual home for outside items) is GENERATED WEEKLY by epcg-consultations-weekly and must
          not be hand-edited. A Commonwealth notice is neither, so it has nowhere else to live.
@@ -215,6 +239,18 @@
     (M.seed.disruptions || []).forEach(function (rec) {
       if (past(rec.end)) return;
       if (findIdx(H.disruptions, rec.id) < 0) H.disruptions.push(rec);
+    });
+
+    /* seed - events (dropped the day after `last`; skipped when a PULLED record has the same href, or its href
+       carries `key`. Checked against the pulled list only, so two sessions of one series can share a link) */
+    H.events = H.events || [];
+    var pulled = H.events.slice();
+    (M.seed.events || []).forEach(function (rec) {
+      if (rec.last && new Date(rec.last + "T23:59:59") < new Date()) return;
+      var dup = pulled.some(function (e) {
+        return e && e.href && (e.href === rec.href || (rec.key && e.href.indexOf(rec.key) >= 0));
+      });
+      if (!dup) H.events.push(rec);
     });
 
     /* seed - notices (deduped on title; notices have no id) */

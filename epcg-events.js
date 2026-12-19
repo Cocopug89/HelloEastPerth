@@ -229,4 +229,20 @@ window.EPCG_EVENTS = [
     venue:"Recess Garden, next to Do Canto Cafe, Hopscotch Walk (Royal St end), East Perth",
     note:"Our little path between Wittenoom St and Royal St has a new name, Hopscotch Walk, so come and help us fill it with hopscotch grids and chalk drawings. Bring the whole family, we'll bring the chalk. Free, and please RSVP so we know how many to expect.",
     url:"https://www.eastperthcommunity.org.au/event-details/chalk-the-walk" }
+  ,
+  /* Added by EPCG Secretary 2026-12-19 from a venue newsletter: WA Museum, 18 Dec 2026, "Your January itinerary is
+     here". Checked against https://visit.museum.wa.gov.au/boolabardip/dinosaurs-uncovered-relaxed-mornings, which
+     lists 16 Jan and 22 Apr 2027 (the newsletter named 16 Jan only). */
+  { d:"2027-01-16", t:"Dinosaurs Uncovered: Relaxed Mornings", type:"community", time:"8.30 to 11 am",
+    venue:"WA Museum Boola Bardip, Perth Cultural Centre, Perth",
+    note:"A sensory-friendly morning in the Dinosaurs Uncovered exhibition, with less noise, softer lighting and early quiet access from 8.30 am. For anyone who prefers a calmer visit. Ticketed; book through the museum.",
+    url:"https://visit.museum.wa.gov.au/boolabardip/dinosaurs-uncovered-relaxed-mornings" }
+  ,
+  /* Added by EPCG Secretary 2026-12-19 from a venue newsletter: WA Museum, 18 Dec 2026, "Your January itinerary is
+     here". Checked against https://visit.museum.wa.gov.au/boolabardip/dinosaurs-uncovered-relaxed-mornings (second
+     of its two dates). */
+  { d:"2027-04-22", t:"Dinosaurs Uncovered: Relaxed Mornings", type:"community", time:"8.30 to 11 am",
+    venue:"WA Museum Boola Bardip, Perth Cultural Centre, Perth",
+    note:"A sensory-friendly morning in the Dinosaurs Uncovered exhibition, with less noise, softer lighting and early quiet access from 8.30 am. For anyone who prefers a calmer visit. Ticketed; book through the museum.",
+    url:"https://visit.museum.wa.gov.au/boolabardip/dinosaurs-uncovered-relaxed-mornings" }
 ];
