@@ -230,6 +230,16 @@ window.EPCG_EVENTS = [
     note:"Our little path between Wittenoom St and Royal St has a new name, Hopscotch Walk, so come and help us fill it with hopscotch grids and chalk drawings. Bring the whole family, we'll bring the chalk. Free, and please RSVP so we know how many to expect.",
     url:"https://www.eastperthcommunity.org.au/event-details/chalk-the-walk" }
   ,
+  /* Added 21 Dec 2026 from the December 2026 newsletter ("2027 Fairlanes - save the dates!"). EPCG's concerts,
+     supported by the City of Perth. The newsletter gives dates and venue only: no times, no event page yet. */
+  { d:"2027-02-12", t:"Fairlanes concert", type:"epcg",
+    venue:"Fairlanes Apartments, 181 Adelaide Terrace, East Perth",
+    note:"Our well-loved Fairlanes concerts are back for late summer, the first of two sessions in 2027 (the second is Friday 12 March). Supported by the City of Perth." }
+  ,
+  { d:"2027-03-12", t:"Fairlanes concert", type:"epcg",
+    venue:"Fairlanes Apartments, 181 Adelaide Terrace, East Perth",
+    note:"The second of our two Fairlanes concerts for 2027, in early autumn. Supported by the City of Perth." }
+  ,
   /* Added by EPCG Secretary 2026-12-19 from a venue newsletter: WA Museum, 18 Dec 2026, "Your January itinerary is
      here". Checked against https://visit.museum.wa.gov.au/boolabardip/dinosaurs-uncovered-relaxed-mornings, which
      lists 16 Jan and 22 Apr 2027 (the newsletter named 16 Jan only). */
