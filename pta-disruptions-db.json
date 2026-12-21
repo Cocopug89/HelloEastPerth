@@ -1,8 +1,8 @@
 {
  "meta": {
-  "db_version": 132,
+  "db_version": 133,
   "first_built": "2026-07-08",
-  "last_scrape": "2026-12-20",
+  "last_scrape": "2026-12-21",
   "source": "https://www.transperth.wa.gov.au/service-updates",
   "coordinate_source": "data.wa.gov.au PTA-001 (ArcGIS: https://public-services.slip.wa.gov.au/public/rest/services/SLIP_Public_Services/Transport/MapServer/14). Query by stopnumber (bus/CAT) or stopname LIKE (rail), outSR=4326. Exact stop/station coordinates, not approximations.",
   "scope": "City of Perth LGA only",
@@ -66,7 +66,8 @@
    "26457 Routes 111/148/158/910 (Canning Hwy, Applecross), 26464 Routes 115/513 (Coolbellup/Kardinya), 26466 Routes 371/970 (Flinders St, Yokine), 26385/26388 Route 30 (Ley St, Como/Manning), 26298 (Leach Hwy, Brentwood/Bateman) (all affected stops outside the City; Perth Busport/Elizabeth Quay only destinations); perth-station-escalators-works dropped as ended 11 Dec",
    "2026-12-18: 26456 Purple CAT Hampden Rd Crawley (ended 17 Dec, no longer listed) dropped; 26499 (McIver/Claisebrook, 26 Dec) and 26490 (NYE, CBD and Kings Park stops, 31 Dec) added; 26494 Route 32 (Thelma St, Como), 26489 Route 290 (James St, Guildford), 26427 Routes 550/551/555 (Rockingham), 26495 Routes 423/441 (Duncraig), 26496 Route 532 (South Fremantle), 26480, 26488, 26428, 26379, 26382 and 24934 Routes 81-85 (Cambridge St, West Leederville/Wembley) (all affected stops outside the City; Elizabeth Quay and Perth Busport only destinations); Labouchere Rd stops (South Perth) under 26490 not plotted",
    "2026-12-19: 26459 St Georges Tce Stand 29 (ended 18 Dec) dropped; 26507 Route 549 (Dixon Rd, Rockingham), 26494 Route 32, 26495 Routes 423/441, 26496 Route 532, 26457, 26427, 26399, 26301, 26298, 26379, 26388, 26317 and the Jan 2027 Midland, Fremantle, Yanchep and Armadale line closures (all affected stops outside the City; Elizabeth Quay and Perth Busport only destinations)",
-   "2026-12-20: 26016 Red CAT Matagarup Bridge (ended 19 Dec) and 26493 Adelaide Tce (19 Dec, off the list) dropped; no new City items. Checked and excluded: 26507 Route 549 (Rockingham), 26494/26388 (Como), 26457/26317 (Applecross), 26495/26496/26360/26359/26358/26357/26355/26350 (rail/bus sections outside the City)"
+   "2026-12-20: 26016 Red CAT Matagarup Bridge (ended 19 Dec) and 26493 Adelaide Tce (19 Dec, off the list) dropped; no new City items. Checked and excluded: 26507 Route 549 (Rockingham), 26494/26388 (Como), 26457/26317 (Applecross), 26495/26496/26360/26359/26358/26357/26355/26350 (rail/bus sections outside the City)",
+   "2026-12-21: 26470 McIver/Claisebrook (20 Dec) dropped as ended; no new City items. Checked and excluded: 26507 Route 549 (Rockingham), 26494 Route 32 (Como), 26495 Routes 423/441 (Duncraig), 26496 Route 532 (South Fremantle), 26427 Routes 550/551/555 (Rockingham), 26457/26317 (Applecross), 26399 Route 925, 26379/26388, 24934 Routes 81-85 (Cambridge St), 25870 (no service named), Routes 351/363/449 and 996 service changes (all affected stops outside the City)"
   ]
  },
  "disruptions": [
@@ -323,36 +324,6 @@
      -31.939547,
      115.848781,
      "Cleaver St after Carr St"
-    ]
-   ]
-  },
-  {
-   "id": "26470",
-   "zones": [
-    "central",
-    "east"
-   ],
-   "mode": "train",
-   "sev": "medium",
-   "title": "Airport, Armadale, Ellenbrook, Midland & Thornlie-Cockburn Lines - McIver and Claisebrook Disruption (Sun 20 Dec)",
-   "routes": "Airport, Armadale, Ellenbrook, Midland & Thornlie-Cockburn lines",
-   "start": "2026-12-20",
-   "end": "2026-12-20",
-   "ongoing": false,
-   "loc": "McIver and Claisebrook Stations",
-   "stops": "McIver and Claisebrook Stations (also Burswood and Victoria Park); Perth Scorchers v Hobart Hurricanes at Optus Stadium",
-   "impact": "Sun 20 Dec, McIver Station closed about 6.38pm to 9.02pm (timetabled bus from Wellington St); Platform 3 to Perth at Claisebrook and McIver closed about 2.07pm to 4.00pm (use Armadale Line Platform 1); Platform 1 to Perth at Claisebrook closed about 6.37pm to 9.05pm; Thornlie-Cockburn services skip McIver, Claisebrook, Burswood and Victoria Park from about 1.12pm to 11.35pm; no Airport Line trains Perth-Claremont (about 6.57pm to 9.07pm) or Perth-Bayswater (about 6.27pm to 9.01pm)",
-   "url": "https://www.transperth.wa.gov.au/Service-Updates/Service-Update-Details/26470",
-   "pts": [
-    [
-     -31.95176,
-     115.86648,
-     "McIver Station"
-    ],
-    [
-     -31.94956,
-     115.87224,
-     "Claisebrook Station"
     ]
    ]
   },
