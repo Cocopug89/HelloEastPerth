@@ -112,7 +112,10 @@
         why: "Intellect Systems Staff Family Christmas Picnic. One-off research pass 4 Nov 2026 (manual, so the weekday run carries no backlog). Not public: City list describes it as a work function. Not searched further." },
       { id: "EV-2026/232",
         set: {"public": true, "checked": "2026-11-04", "org_url": "https://thecourt.com.au/pride-street-party/", "price": "paid", "about": "Ticketed 18+ Pride after party at The Court taking over James Street, with Blusher, Joanne and local drag acts.", "org_note": "The Court Hotel"},
-        why: "Court Hotel Pride Street Party 2026. One-off research pass 4 Nov 2026 (manual, so the weekday run carries no backlog). Public: https://thecourt.com.au/pride-street-party/ shows 'Pride Street Party 2026', general admission tickets via Oztix, strictly 18+. Date not on the page; search snippets of the Oztix listing give Saturday 28 Nov 2026, 7pm. T" }
+        why: "Court Hotel Pride Street Party 2026. One-off research pass 4 Nov 2026 (manual, so the weekday run carries no backlog). Public: https://thecourt.com.au/pride-street-party/ shows 'Pride Street Party 2026', general admission tickets via Oztix, strictly 18+. Date not on the page; search snippets of the Oztix listing give Saturday 28 Nov 2026, 7pm. T" },
+      { id: "EV-2025/257",
+        set: {"impact": "Approx. 25,000 attendees. Set-up on the park from Sun 27 Dec. Events: Mon 28 Dec (RADAR Festival, 2pm-11pm) and Fri 1 Jan (No One But Us, from 2pm).", "sched": "Events 28/12/2026 and 01/01/2027; set-up from 27/12/2026"},
+        why: "Live on Langley 2026/27. The permit runs from 27 Dec because set-up starts that Sunday; the first event is the next day (Jason, 22 Dec 2026), so start and end stay as the permit has them. RADAR: radarfestival.au/perth (Mon 28 Dec, gates 2pm, music finishes 11pm). No One But Us: Fri 1 Jan 2027 (perthisok.com festival guide; 2pm from Tixel). The City's 22 Dec list reads 27/12 & 1/1." },
     ],
 
     /* ---- replace: one scraped record that is actually several ---- */
