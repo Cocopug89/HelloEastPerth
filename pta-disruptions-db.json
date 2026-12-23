@@ -1,8 +1,8 @@
 {
  "meta": {
-  "db_version": 133,
+  "db_version": 134,
   "first_built": "2026-07-08",
-  "last_scrape": "2026-12-21",
+  "last_scrape": "2026-12-23",
   "source": "https://www.transperth.wa.gov.au/service-updates",
   "coordinate_source": "data.wa.gov.au PTA-001 (ArcGIS: https://public-services.slip.wa.gov.au/public/rest/services/SLIP_Public_Services/Transport/MapServer/14). Query by stopnumber (bus/CAT) or stopname LIKE (rail), outSR=4326. Exact stop/station coordinates, not approximations.",
   "scope": "City of Perth LGA only",
@@ -344,6 +344,36 @@
    "stops": "McIver and Claisebrook Stations (also Burswood and Victoria Park); Perth Scorchers v Melbourne Stars at Optus Stadium",
    "impact": "Sat 26 Dec, McIver Station closed about 8.36pm to 11.03pm (timetabled bus from Wellington St); Platform 3 to Perth at Claisebrook and McIver closed about 4.07pm to 6.03pm (use Armadale Line Platform 1); Platform 1 to Perth at Claisebrook closed about 8.35pm to 10.20pm; Thornlie-Cockburn services skip McIver, Claisebrook, Burswood and Victoria Park from about 2.50pm to 12.35am; no Airport Line trains Perth-Claremont (about 7.57pm to 12.08am) or Perth-Bayswater (about 8.26pm to 11.42pm)",
    "url": "https://www.transperth.wa.gov.au/Service-Updates/Service-Update-Details/26499",
+   "pts": [
+    [
+     -31.95176,
+     115.86648,
+     "McIver Station"
+    ],
+    [
+     -31.94956,
+     115.87224,
+     "Claisebrook Station"
+    ]
+   ]
+  },
+  {
+   "id": "26514",
+   "zones": [
+    "central",
+    "east"
+   ],
+   "mode": "train",
+   "sev": "medium",
+   "title": "Airport, Armadale, Ellenbrook, Midland & Thornlie-Cockburn Lines - McIver and Claisebrook Disruption (Wed 30 Dec)",
+   "routes": "Airport, Armadale, Ellenbrook, Midland & Thornlie-Cockburn lines",
+   "start": "2026-12-30",
+   "end": "2026-12-30",
+   "ongoing": false,
+   "loc": "McIver and Claisebrook Stations",
+   "stops": "McIver and Claisebrook Stations (also Burswood and Victoria Park); Perth Scorchers v Sydney Thunder at Optus Stadium",
+   "impact": "Wed 30 Dec, McIver Station closed about 6.36pm to 8.50pm (timetabled bus from Wellington St); Platform 3 to Perth at Claisebrook and McIver closed about 2.42pm to 4.36pm (use Armadale Line Platform 1); Platform 1 to Perth at Claisebrook closed about 6.35pm to 8.45pm (use Platform 3); Thornlie-Cockburn services skip McIver, Claisebrook, Burswood and Victoria Park from about 2.05pm to 12.35am",
+   "url": "https://www.transperth.wa.gov.au/Service-Updates/Service-Update-Details/26514",
    "pts": [
     [
      -31.95176,
@@ -2051,6 +2081,7 @@
   },
   "2026-12-14: new bus items 26419, 26427, 26428, 26441, 26444, 26453-26458, 26460-26468, 26472 (stops in Yangebup, Rockingham, Kelmscott, Guildford, Gooseberry Hill, Duncraig, Bull Creek, Applecross, Melville, Palmyra, Parkerville, Ellenbrook, Mundaring, Coolbellup, Kardinya, South Fremantle, Yokine, Girrawheen, Haynes, South Lake - all outside the City); 25870 has no stops named; Perth Station Escalators Works ended 11 Dec.",
   "26457 Routes 111/148/158/910 (Canning Hwy, Applecross), 26464 Routes 115/513 (Coolbellup/Kardinya), 26466 Routes 371/970 (Flinders St, Yokine), 26385/26388 Route 30 (Ley St, Como/Manning), 26298 (Leach Hwy, Brentwood/Bateman) (all affected stops outside the City; Perth Busport/Elizabeth Quay only destinations); perth-station-escalators-works dropped as ended 11 Dec",
-  "2026-12-17: 26478 Red CAT WACA stop (ended 16 Dec) dropped; 26497 (Sat 9 Jan), 26498 (Sun 10 Jan) CBD/CAT Westbridge Funds Road National Championships and 26493 (Adelaide Tce, 19 Dec) added; 26494 Route 32 (Thelma St, Como), 26489 Route 290 (James St, Guildford), 26487 Train Replacement 907/908 (Mint St, East Victoria Park), 26491 Route 935 (Belvidere St, Belmont), 26477 Route 102 (Cottesloe), 26480 Route 518 (Piara Waters), 26488 Routes 202/203 (Willetton), 26495 Routes 423/441 (Duncraig), 26496 Route 532 (South Fremantle), 26485 Route 990/Surf CAT (Scarborough), 26486 Route 443 (Duncraig) and 26427 Routes 550/551/555 (Rockingham) all affected stops outside the City"
+  "2026-12-17: 26478 Red CAT WACA stop (ended 16 Dec) dropped; 26497 (Sat 9 Jan), 26498 (Sun 10 Jan) CBD/CAT Westbridge Funds Road National Championships and 26493 (Adelaide Tce, 19 Dec) added; 26494 Route 32 (Thelma St, Como), 26489 Route 290 (James St, Guildford), 26487 Train Replacement 907/908 (Mint St, East Victoria Park), 26491 Route 935 (Belvidere St, Belmont), 26477 Route 102 (Cottesloe), 26480 Route 518 (Piara Waters), 26488 Routes 202/203 (Willetton), 26495 Routes 423/441 (Duncraig), 26496 Route 532 (South Fremantle), 26485 Route 990/Surf CAT (Scarborough), 26486 Route 443 (Duncraig) and 26427 Routes 550/551/555 (Rockingham) all affected stops outside the City",
+  "2026-12-23: 26507 Route 549 (Dixon Rd, Rockingham; outside the City)"
  ]
 }
