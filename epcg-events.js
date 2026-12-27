@@ -255,4 +255,13 @@ window.EPCG_EVENTS = [
     venue:"WA Museum Boola Bardip, Perth Cultural Centre, Perth",
     note:"A sensory-friendly morning in the Dinosaurs Uncovered exhibition, with less noise, softer lighting and early quiet access from 8.30 am. For anyone who prefers a calmer visit. Ticketed; book through the museum.",
     url:"https://visit.museum.wa.gov.au/boolabardip/dinosaurs-uncovered-relaxed-mornings" }
+  ,
+  /* Added by EPCG Secretary 2026-12-27 on the Communications Officer's ask of 26 Dec (ask-20261226-01, bulletin
+     lookahead for the week of 28 Dec). The City's own event; not a dates.yaml row. Checked against
+     https://www.visitperth.com/events/new-years-eve/ on 27 Dec 2026. Overlaps the scraped Visit Perth listing and
+     permit EVI-2026/181 in hub-data.js. */
+  { d:"2026-12-31", t:"New Year's Eve in the City", type:"community", time:"5 pm to midnight, fireworks 8.30 pm and midnight",
+    venue:"Langley Park, Supreme Court Gardens and Elizabeth Quay, Perth",
+    note:"The City's free New Year's Eve. Free rides and amusements in the family fun zone on Langley Park, with fireworks at 8.30 pm and midnight. An alcohol-free community event. Riverside Drive and Barrack Street are closed from 2 pm.",
+    url:"https://www.visitperth.com/events/new-years-eve/" }
 ];
