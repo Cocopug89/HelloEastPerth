@@ -317,15 +317,36 @@
   };
 
 
+  /* WACA GROUND MUSEUM AND WIRIN, the December 2026 newsletter's Business Spotlight. Live 28 Dec 2026 on the EAST board
+     (Jason: "wirin and waca museum should now take spotlight"), ahead of EASTSIDE's own end date. Not paid, so the
+     default ribbon. Should have gone up when the newsletter landed on 21 Dec.
+     SOURCE: the newsletter text as sent; hours, prices and closures from wacaground.com.au, read 19 Dec 2026.
+     ARTWORK: waca-museum-2026.jpg, Jason's own photo of Darren (who asked to be the face of the museum), by
+     `11 EPCG/East Perth Community Group/Communications/_build/build_hub_card_waca_museum.py`.
+     The holiday closure note drops out after 1 Jan. `until` is only a backstop: the next newsletter's spotlight
+     replaces this card. After it, east falls back to WIRIN. */
+  var MUSEUM = {
+    img:   "waca-museum-2026.jpg",
+    alt:   "Darren smiling behind the front desk of the WACA Ground Museum",
+    name:  "WACA Ground Museum and Wirin",
+    blurb: "Say hello to Darren at the brand-new <b>WACA Ground Museum</b>. See the infamous 1981 underarm ball, take on the pitch in the Howzat?! zone, then grab a coffee at <b>Wirin</b> next door.",
+    meta:  "📍 Gate 1, WACA Ground, East Perth &nbsp;&middot;&nbsp; 🎟 $10 adults, $5 children, under-3s free &nbsp;&middot;&nbsp; ⏱ Museum 10am to 3pm, Tue to Sun",
+    thumbpos:"50% 14%",  /* phone strip crop: Darren's face */
+    until: "2027-01-31",
+    ctas:  [{label:"Visit the museum", href:"https://wacaground.com.au/visitors/waca-ground-tour-and-museum/", style:"b1"},
+            {label:"See Wirin's menu", href:"https://wacaground.com.au/visitors/wirin/", style:"b2"}]
+  };
+
+
   /* Perth has no daylight saving, so UTC+8 all year gives today's Perth date. */
   var TODAY = new Date(Date.now() + 8*3600*1000).toISOString().slice(0,10);
   function live(c){ return (c && (!c.until || TODAY <= c.until)) ? c : null; }
+  if (TODAY <= "2027-01-01") MUSEUM.meta += " (closed 31 Dec and 1 Jan)";
 
   /* A zone whose card has passed its `until` resolves to null and the boards fall back to
      FALLBACK. Expired cards can stay in the file; they no longer render. */
   window.SPOTLIGHT = {
-    /* BRASS leads all three boards to 6 Dec 2026, then each zone returns to what it had. */
-    east:    live(BRASS) || live(EASTSIDE),  /* EASTSIDE 8 Nov to 31 Dec 2026, then falls back to WIRIN */
+    east:    live(MUSEUM),    /* December newsletter spotlight, from 28 Dec 2026; then falls back to WIRIN */
     central: live(BRASS) || live(HUMANLIB),  /* HUMANLIB expired 21 Nov 2026, falls back */
     west:    live(BRASS) || live(MOON),      /* MOON expired 28 Sep 2026, falls back */
     FALLBACK: WIRIN           /* undated. Swap for an "advertise here" card once selling */
