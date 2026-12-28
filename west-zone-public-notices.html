@@ -387,7 +387,7 @@ html.embed .hubcredit a.hc-bug{color:#fff;border-bottom-color:rgba(255,255,255,.
 <button class="backtop" aria-label="Back to top" onclick="var e=document.scrollingElement||document.documentElement;try{e.scrollTo({top:0,behavior:'smooth'});}catch(x){e.scrollTop=0;}try{window.scrollTo({top:0,behavior:'smooth'});}catch(x){}">&#8593; Back to top</button>
 <nav class="mnav">
   <a href="index.html"><span class="mi">&#127968;</span>Home</a>
-  <a href="#disruptions"><span class="mi">&#128506;</span>Map</a>
+  <a href="#disruptions"><span class="mi">&#128506;</span>Roads &amp; Rail</a>
   <a href="#events"><span class="mi">&#127881;</span>What's On</a>
   <a href="#notices"><span class="mi">&#128196;</span>Notices</a>
   <a href="#tenders"><span class="mi">&#128188;</span>Tenders</a>
@@ -407,7 +407,7 @@ html.embed .hubcredit a.hc-bug{color:#fff;border-bottom-color:rgba(255,255,255,.
       <button class="dburger" aria-label="Open menu" onclick="document.getElementById('dmenu').classList.toggle('open');event.stopPropagation();">&#9776;</button>
       <div id="dmenu" class="dmenu">
         <a href="#" onclick="activateTab('home');document.getElementById('dmenu').classList.remove('open');return false;"><span class="mi">&#8962;</span>Home</a>
-        <a href="#" onclick="activateTab('disruptions');document.getElementById('dmenu').classList.remove('open');return false;"><span class="mi">&#128506;</span>Map</a>
+        <a href="#" onclick="activateTab('disruptions');document.getElementById('dmenu').classList.remove('open');return false;"><span class="mi">&#128506;</span>Roads &amp; Rail</a>
         <a href="#" onclick="activateTab('events');document.getElementById('dmenu').classList.remove('open');return false;"><span class="mi">&#127881;</span>What's On</a>
         <a href="#" onclick="activateTab('bins');document.getElementById('dmenu').classList.remove('open');return false;"><span class="mi">&#128465;</span>Bins</a>
         <a href="#" onclick="activateTab('notices');document.getElementById('dmenu').classList.remove('open');return false;"><span class="mi">&#128196;</span>Notices</a>
@@ -435,7 +435,7 @@ html.embed .hubcredit a.hc-bug{color:#fff;border-bottom-color:rgba(255,255,255,.
 </div>
 <div id="tabs">
   <button data-tab="home">&#8962; Home</button>
-  <button data-tab="disruptions">Map <span class="badge" id="bDis"></span></button>
+  <button data-tab="disruptions">Roads &amp; Rail <span class="badge" id="bDis"></span></button>
   <!-- transport and fireworks open the Map tab (3 Nov 2026); their buttons stay hidden so #transport and #fireworks links still route -->
   <button data-tab="transport" hidden>Transport <span class="badge" id="bPta"></span></button>
   <button data-tab="tenders">Open Tenders <span class="badge" id="bTen"></span></button>
@@ -484,7 +484,7 @@ html.embed .hubcredit a.hc-bug{color:#fff;border-bottom-color:rgba(255,255,255,.
     </div>
   </main>
   <nav class="navbar">
-    <a onclick="activateTab('disruptions');return false;" href="#"><span class="i">&#128506;</span>Map<span class="n" id="nMap">&middot;</span></a>
+    <a onclick="activateTab('disruptions');return false;" href="#"><span class="i">&#128506;</span>Roads &amp; Rail<span class="n" id="nMap">&middot;</span></a>
     <a onclick="activateTab('events');return false;" href="#"><span class="i">&#127881;</span>What's On<span class="n" id="nEv">&middot;</span></a>
     <a onclick="activateTab('notices');return false;" href="#"><span class="i">&#128196;</span>Notices<span class="n" id="nNot">&middot;</span></a>
     <a onclick="activateTab('tenders');return false;" href="#"><span class="i">&#128188;</span>Tenders<span class="n" id="nTen">&middot;</span></a>

@@ -303,7 +303,7 @@
   }
   function byId(id){ var r=records(); for(var i=0;i<r.length;i++) if(r[i].id===id) return r[i]; return null; }
 
-  var S={when:"today", what:{roads:1,construction:1,events:1,fireworks:1,transport:1}, modes:{train:1,bus:1,cat:1}, area:"east", block:false, q:"", near:null};
+  var S={when:"week", what:{roads:1,construction:1,events:1,fireworks:1,transport:1}, modes:{train:1,bus:1,cat:1}, area:"east", block:false, q:"", near:null};
   function metres(a,b){ var R=6371000, r=Math.PI/180, dl=(b[0]-a[0])*r, dn=(b[1]-a[1])*r; var x=Math.sin(dl/2)*Math.sin(dl/2)+Math.cos(a[0]*r)*Math.cos(b[0]*r)*Math.sin(dn/2)*Math.sin(dn/2); return 2*R*Math.asin(Math.sqrt(x)); }
   function distOf(r){ if(!S.near) return null; var best=Infinity; r.pts.forEach(function(p){ var d=metres([S.near.lat,S.near.lng],[p[0],p[1]]); if(d<best) best=d; }); return best; }
   function distLabel(m){ return m<1000?("about "+Math.max(50,Math.round(m/50)*50)+" m"):("about "+(m/1000).toFixed(1)+" km"); }
@@ -492,8 +492,8 @@
     ready=true; syncUI(); apply(); zoneUI();
     if(window.MutationObserver) new MutationObserver(zoneUI).observe(sec,{attributes:true, attributeFilter:["class"]});
     var bp=$("bPta"); if(bp) bp.textContent=records().filter(function(r){ return r.src==="pta"&&!past(r)&&r.zones.indexOf(zoneOfBoard())>=0; }).length;
-    /* The home Map tile: everything on today in this board's zone. */
-    var nm=$("nMap"); if(nm) nm.textContent=records().filter(function(r){ return !past(r)&&onDay(r,mid())&&(r.zones.indexOf(zoneOfBoard())>=0||r.zones.indexOf("city")>=0); }).length;
+    /* The home Roads & Rail tile: everything on this week in this board's zone, matching what the tab opens on. */
+    var nm=$("nMap"); if(nm) nm.textContent=records().filter(function(r){ return !past(r)&&inWeek(r)&&(r.zones.indexOf(zoneOfBoard())>=0||r.zones.indexOf("city")>=0); }).length;
   }
   if(document.readyState==="loading") document.addEventListener("DOMContentLoaded",init); else setTimeout(init,0);
 
@@ -504,7 +504,7 @@
       if(skipPreset){ skipPreset=false; return; }
       if(name==="fireworks"){ S.what={fireworks:1}; S.when="all"; if(!S.near) S.area="all"; fwView=true; }
       else {
-        if(fwView){ S.when="today"; fwView=false; } /* leaving the fireworks view: back to today */
+        if(fwView){ S.when="week"; fwView=false; } /* leaving the fireworks view: back to this week */
         if(name==="transport"){ S.what={transport:1}; S.modes={train:1,bus:1,cat:1}; }
         else S.what={roads:1,construction:1,events:1,fireworks:1,transport:1};
         if(S.area==="all"&&!S.near) S.area=zoneOfBoard();
