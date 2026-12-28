@@ -116,6 +116,14 @@
       { id: "EV-2025/257",
         set: {"impact": "Approx. 25,000 attendees. Set-up on the park from Sun 27 Dec. Events: Mon 28 Dec (RADAR Festival, 2pm-11pm) and Fri 1 Jan (No One But Us, from 2pm).", "sched": "Events 28/12/2026 and 01/01/2027; set-up from 27/12/2026"},
         why: "Live on Langley 2026/27. The permit runs from 27 Dec because set-up starts that Sunday; the first event is the next day (Jason, 22 Dec 2026), so start and end stay as the permit has them. RADAR: radarfestival.au/perth (Mon 28 Dec, gates 2pm, music finishes 11pm). No One But Us: Fri 1 Jan 2027 (perthisok.com festival guide; 2pm from Tixel). The City's 22 Dec list reads 27/12 & 1/1." },
+      { id: "RC-2026-NYE-31DEC",
+        set: { lat: -31.9612, lng: 115.8655,
+               url: "https://perth.wa.gov.au/public-notices/road-closure---event---new-years-eve-celebration---31-december-2026",
+               impact: "2pm-2am: Riverside Dr to Plain St, Barrack Sq, Barrack St, Governors Ave, Victoria Ave south of Terrace Rd. 3pm-2am: Geoffrey Bolton Ave, Enchantress Way, Duchess Way. 5pm-2am: William St, Birdiya Dr, Freeway south off ramp to Birdiya Dr. 7pm-1am: William St, The Esplanade, Howard St, Sherwood Ct, Barrack St, Mounts Bay Rd. Elizabeth Quay footbridge closed 12pm-2am. City enquiries: 08 9461 3333 (24/7)." },
+        why: "New Year's Eve closures. The auto pin was Elizabeth Quay (zone central), so the East board and phone home never showed it, though Riverside Dr is closed to Plain St. Pinned on Riverside Dr beside Langley Park: zone stays central and precincts.js claims it for the East pages, so it shows on both. Times from the City notice of 14 Dec 2026." },
+      { id: "EVI-2026/181",
+        set: { url: "https://www.visitperth.com/events/new-years-eve/", org_url: "https://www.visitperth.com/events/new-years-eve/", "public": true, checked: "2026-12-28" },
+        why: "New Years Eve 2026. No url on the record, so its map card fell back to the City's general road closures page (Jason, 28 Dec 2026). Visit Perth's page is the City's own page for the event: programme, fireworks times, closures map." },
     ],
 
     /* ---- replace: one scraped record that is actually several ---- */
