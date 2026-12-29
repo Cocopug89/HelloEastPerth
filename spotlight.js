@@ -346,6 +346,9 @@
   /* A zone whose card has passed its `until` resolves to null and the boards fall back to
      FALLBACK. Expired cards can stay in the file; they no longer render. */
   window.SPOTLIGHT = {
+    /* The newsletter these cards were last matched to. Set it to the new issue's date when a newsletter lands, even if
+       the card does not change: Tools/spotlight_check.py compares it with newsletters.html every morning at 11. */
+    NEWSLETTER: "2026-12-21",
     east:    live(MUSEUM),    /* December newsletter spotlight, from 28 Dec 2026; then falls back to WIRIN */
     central: live(BRASS) || live(HUMANLIB),  /* HUMANLIB expired 21 Nov 2026, falls back */
     west:    live(BRASS) || live(MOON),      /* MOON expired 28 Sep 2026, falls back */
