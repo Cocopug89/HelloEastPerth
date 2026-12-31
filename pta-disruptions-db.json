@@ -1,8 +1,8 @@
 {
  "meta": {
-  "db_version": 137,
+  "db_version": 138,
   "first_built": "2026-07-08",
-  "last_scrape": "2026-12-28",
+  "last_scrape": "2026-12-31",
   "source": "https://www.transperth.wa.gov.au/service-updates",
   "coordinate_source": "data.wa.gov.au PTA-001 (ArcGIS: https://public-services.slip.wa.gov.au/public/rest/services/SLIP_Public_Services/Transport/MapServer/14). Query by stopnumber (bus/CAT) or stopname LIKE (rail), outSR=4326. Exact stop/station coordinates, not approximations.",
   "scope": "City of Perth LGA only",
@@ -69,7 +69,9 @@
    "2026-12-20: 26016 Red CAT Matagarup Bridge (ended 19 Dec) and 26493 Adelaide Tce (19 Dec, off the list) dropped; no new City items. Checked and excluded: 26507 Route 549 (Rockingham), 26494/26388 (Como), 26457/26317 (Applecross), 26495/26496/26360/26359/26358/26357/26355/26350 (rail/bus sections outside the City)",
    "2026-12-21: 26470 McIver/Claisebrook (20 Dec) dropped as ended; no new City items. Checked and excluded: 26507 Route 549 (Rockingham), 26494 Route 32 (Como), 26495 Routes 423/441 (Duncraig), 26496 Route 532 (South Fremantle), 26427 Routes 550/551/555 (Rockingham), 26457/26317 (Applecross), 26399 Route 925, 26379/26388, 24934 Routes 81-85 (Cambridge St), 25870 (no service named), Routes 351/363/449 and 996 service changes (all affected stops outside the City)",
    "2026-12-27: 26499 McIver/Claisebrook (26 Dec) dropped as ended; 26356 Yanchep Line nightly closures (Joondalup-Yanchep, 20-21 Jan, no City station), 26512 Route 15 (Oxford St / Newcastle St, Leederville; West Perth stops are alternatives only), 26511 Routes 588/589 (Mandurah), 26515 Routes 464/465, 26516 Routes 390/391/471/473 and 26517 Route 461 (Joondalup, 2 Jan), 26427 Routes 550/551/555, 26457/26317 (Applecross), 26399, 26379, 26327, 26286, 24934 and 29 November, 351/363/449 and 996 service changes (all affected stops outside the City)",
-   "2026-12-28: 26072/26073/26074 Perth night closures and platform change (27 Dec) dropped as ended; no new City items. Checked and excluded: 26356 Yanchep Line nightly closures (Joondalup-Yanchep, 20-21 Jan; Perth Underground named only for last-service times), 26515 Routes 464/465, 26516 Routes 390/391/471/473 and 26517 Route 461 (Joondalup, 2 Jan), 25741 Routes 271/280 (High Wycombe), 24613 Routes 270/280/281 (Forrestfield; Elizabeth Quay only a destination), 24965 Route 423 (North Beach), 24665 Routes 254/255 (Byford), 23219 Routes 209/517-519 (Murdoch), 26427, 26457, 26317, 26399, 26327, 26286, 26511, 26512 and 29 November, 351/363/449 and 996 service changes (all affected stops outside the City)"
+   "2026-12-28: 26072/26073/26074 Perth night closures and platform change (27 Dec) dropped as ended; no new City items. Checked and excluded: 26356 Yanchep Line nightly closures (Joondalup-Yanchep, 20-21 Jan; Perth Underground named only for last-service times), 26515 Routes 464/465, 26516 Routes 390/391/471/473 and 26517 Route 461 (Joondalup, 2 Jan), 25741 Routes 271/280 (High Wycombe), 24613 Routes 270/280/281 (Forrestfield; Elizabeth Quay only a destination), 24965 Route 423 (North Beach), 24665 Routes 254/255 (Byford), 23219 Routes 209/517-519 (Murdoch), 26427, 26457, 26317, 26399, 26327, 26286, 26511, 26512 and 29 November, 351/363/449 and 996 service changes (all affected stops outside the City)",
+   "26534 and 26512 Route 15 (closed stops all Leederville; only West Perth alternatives), 26529, 26545, 26546, 26547, 26457, 26317 (Palmyra, Bicton, Attadale, Applecross, East Victoria Park), 26399 (Bull Creek), 26427, 26511 (Rockingham, Mandurah), 26210, 26286, 24934, 23219 (all affected stops outside the City)",
+   "26350, 26355, 26356, 26357, 26358, 26359, 26360 train closures (Victoria Park-Byford, Joondalup/Clarkson-Yanchep, Cannington-Byford, Claremont-Fremantle, Bayswater-Midland: no City station affected)"
   ]
  },
  "disruptions": [
@@ -234,22 +236,22 @@
    ]
   },
   {
-   "id": "26514",
+   "id": "26548",
    "zones": [
     "central",
     "east"
    ],
    "mode": "train",
    "sev": "medium",
-   "title": "Airport, Armadale, Ellenbrook, Midland & Thornlie-Cockburn Lines - McIver and Claisebrook Disruption (Wed 30 Dec)",
+   "title": "Airport, Armadale, Ellenbrook, Midland & Thornlie-Cockburn Lines - McIver and Claisebrook Disruption (Mon 4 Jan)",
    "routes": "Airport, Armadale, Ellenbrook, Midland & Thornlie-Cockburn lines",
-   "start": "2026-12-30",
-   "end": "2026-12-30",
+   "start": "2027-01-04",
+   "end": "2027-01-04",
    "ongoing": false,
    "loc": "McIver and Claisebrook Stations",
-   "stops": "McIver and Claisebrook Stations (also Burswood and Victoria Park); Perth Scorchers v Sydney Thunder at Optus Stadium",
-   "impact": "Wed 30 Dec, McIver Station closed about 6.36pm to 8.50pm (timetabled bus from Wellington St); Platform 3 to Perth at Claisebrook and McIver closed about 2.42pm to 4.36pm (use Armadale Line Platform 1); Platform 1 to Perth at Claisebrook closed about 6.35pm to 8.45pm (use Platform 3); Thornlie-Cockburn services skip McIver, Claisebrook, Burswood and Victoria Park from about 2.05pm to 12.35am",
-   "url": "https://www.transperth.wa.gov.au/Service-Updates/Service-Update-Details/26514",
+   "stops": "McIver and Claisebrook Stations (also Burswood and Victoria Park); Perth Scorchers v Brisbane Heat at Optus Stadium",
+   "impact": "Mon 4 Jan, McIver Station closed about 9.13pm to 11.03pm (timetabled bus from Wellington St); Platform 3 to Perth at Claisebrook and McIver closed from about 3.58pm and 6.11pm (use Armadale Line Platform 1); Platform 1 to Perth at Claisebrook closed about 9.12pm to 11.02pm (use Platform 3); Airport Line trains not running Perth to Claremont about 7.57pm to 11.32pm (use Fremantle Line) and Perth to Bayswater about 8.27pm to 11.30pm (use Midland or Ellenbrook lines); Thornlie-Cockburn services skip McIver, Claisebrook, Burswood and Victoria Park from about 2.27pm to 3.35pm until last service",
+   "url": "https://www.transperth.wa.gov.au/Service-Updates/Service-Update-Details/26548",
    "pts": [
     [
      -31.95176,
@@ -1963,6 +1965,8 @@
    "id": "elizabeth-quay-station-lift-disruption-12",
    "reason": "Elizabeth Quay Station lift (from 7 Dec): dropped as the Transperth page is gone and it is off the service-updates list (25 Dec)."
   },
-  "2026-12-25: 26511 Routes 588/589 (Mandurah NYE); 26512 Route 15 (Oxford St/Newcastle St, Leederville; the West Perth stops are alternatives only); 26457, 26317, 26379, 26399, 26340, 26327, 26286, 26210, 26148, 26133, 26082 and the other long-running bus items (all affected stops outside the City)"
+  "2026-12-25: 26511 Routes 588/589 (Mandurah NYE); 26512 Route 15 (Oxford St/Newcastle St, Leederville; the West Perth stops are alternatives only); 26457, 26317, 26379, 26399, 26340, 26327, 26286, 26210, 26148, 26133, 26082 and the other long-running bus items (all affected stops outside the City)",
+  "26534 and 26512 Route 15 (closed stops all Leederville; only West Perth alternatives), 26529, 26545, 26546, 26547, 26457, 26317 (Palmyra, Bicton, Attadale, Applecross, East Victoria Park), 26399 (Bull Creek), 26427, 26511 (Rockingham, Mandurah), 26210, 26286, 24934, 23219 (all affected stops outside the City)",
+  "26350, 26355, 26356, 26357, 26358, 26359, 26360 train closures (Victoria Park-Byford, Joondalup/Clarkson-Yanchep, Cannington-Byford, Claremont-Fremantle, Bayswater-Midland: no City station affected)"
  ]
 }
