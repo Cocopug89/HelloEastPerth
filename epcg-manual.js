@@ -124,6 +124,11 @@
       { id: "EVI-2026/181",
         set: { url: "https://www.visitperth.com/events/new-years-eve/", org_url: "https://www.visitperth.com/events/new-years-eve/", "public": true, checked: "2026-12-28" },
         why: "New Years Eve 2026. No url on the record, so its map card fell back to the City's general road closures page (Jason, 28 Dec 2026). Visit Perth's page is the City's own page for the event: programme, fireworks times, closures map." },
+      { id: "RC-2027-BIGBASH-04JAN",
+        set: { sched: "04/01/2027 16:30-22:00",
+               url: "https://perth.wa.gov.au/public-notices/road-closure---optus-stadium-big-bash-league---4-january",
+               impact: "4:30pm-10pm in East Perth: Trafalgar Rd, Nile St, Sailani Ave and part of Waterloo Cres. Burswood side: Camfield Dr, one section 12:45pm-10:15pm and the other 4:30pm-10:15pm." },
+        why: "Scorchers v Brisbane Heat, 4 January. The record had no streets or times. Streets and times read from the City notice on 1 Jan 2027." },
     ],
 
     /* ---- replace: one scraped record that is actually several ---- */
