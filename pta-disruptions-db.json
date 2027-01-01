@@ -1,8 +1,8 @@
 {
  "meta": {
-  "db_version": 138,
+  "db_version": 139,
   "first_built": "2026-07-08",
-  "last_scrape": "2026-12-31",
+  "last_scrape": "2027-01-01",
   "source": "https://www.transperth.wa.gov.au/service-updates",
   "coordinate_source": "data.wa.gov.au PTA-001 (ArcGIS: https://public-services.slip.wa.gov.au/public/rest/services/SLIP_Public_Services/Transport/MapServer/14). Query by stopnumber (bus/CAT) or stopname LIKE (rail), outSR=4326. Exact stop/station coordinates, not approximations.",
   "scope": "City of Perth LGA only",
@@ -71,7 +71,8 @@
    "2026-12-27: 26499 McIver/Claisebrook (26 Dec) dropped as ended; 26356 Yanchep Line nightly closures (Joondalup-Yanchep, 20-21 Jan, no City station), 26512 Route 15 (Oxford St / Newcastle St, Leederville; West Perth stops are alternatives only), 26511 Routes 588/589 (Mandurah), 26515 Routes 464/465, 26516 Routes 390/391/471/473 and 26517 Route 461 (Joondalup, 2 Jan), 26427 Routes 550/551/555, 26457/26317 (Applecross), 26399, 26379, 26327, 26286, 24934 and 29 November, 351/363/449 and 996 service changes (all affected stops outside the City)",
    "2026-12-28: 26072/26073/26074 Perth night closures and platform change (27 Dec) dropped as ended; no new City items. Checked and excluded: 26356 Yanchep Line nightly closures (Joondalup-Yanchep, 20-21 Jan; Perth Underground named only for last-service times), 26515 Routes 464/465, 26516 Routes 390/391/471/473 and 26517 Route 461 (Joondalup, 2 Jan), 25741 Routes 271/280 (High Wycombe), 24613 Routes 270/280/281 (Forrestfield; Elizabeth Quay only a destination), 24965 Route 423 (North Beach), 24665 Routes 254/255 (Byford), 23219 Routes 209/517-519 (Murdoch), 26427, 26457, 26317, 26399, 26327, 26286, 26511, 26512 and 29 November, 351/363/449 and 996 service changes (all affected stops outside the City)",
    "26534 and 26512 Route 15 (closed stops all Leederville; only West Perth alternatives), 26529, 26545, 26546, 26547, 26457, 26317 (Palmyra, Bicton, Attadale, Applecross, East Victoria Park), 26399 (Bull Creek), 26427, 26511 (Rockingham, Mandurah), 26210, 26286, 24934, 23219 (all affected stops outside the City)",
-   "26350, 26355, 26356, 26357, 26358, 26359, 26360 train closures (Victoria Park-Byford, Joondalup/Clarkson-Yanchep, Cannington-Byford, Claremont-Fremantle, Bayswater-Midland: no City station affected)"
+   "26350, 26355, 26356, 26357, 26358, 26359, 26360 train closures (Victoria Park-Byford, Joondalup/Clarkson-Yanchep, Cannington-Byford, Claremont-Fremantle, Bayswater-Midland: no City station affected)",
+   "2027-01-01: 26490 NYE CBD and Kings Park stops (ended 31 Dec) dropped; 26562 Route 935 and 26563 Blue CAT (8 Jan) added. Checked and excluded: 26549 Route 28 (Floreat/Mount Claremont), 26555 Route 31 (Salter Point), 26556 Route 41 (Maylands), 26534 Route 15 (Leederville; West Perth stops are alternatives only), 26526, 26527, 26529-26532, 26535-26542, 26545-26547, 26550-26554, 26557-26561, 26515-26517 (all affected stops outside the City), 26350 and 26355-26360 train closures (no City station affected)"
   ]
  },
  "disruptions": [
@@ -89,7 +90,7 @@
    "ongoing": false,
    "loc": "Perth Underground and Elizabeth Quay Stations",
    "stops": "Perth Underground and Elizabeth Quay Stations (Mandurah line disrupted Perth Underground-Aubin Grove)",
-   "impact": "Sun 10 Jan to Thu 14 Jan 2027, Mandurah line disrupted between Perth Underground and Aubin Grove",
+   "impact": "Nightly Sun 10 to Tue 12 Jan and Thu 14 Jan 2027, Mandurah line disrupted between Perth Underground and Aubin Grove; last full line services leave Perth Underground 8.47pm Sunday and 9.47pm Mon, Tue and Thu; replacement buses 909 and 949",
    "url": "https://www.transperth.wa.gov.au/Service-Updates/Service-Update-Details/26351",
    "pts": [
     [
@@ -118,7 +119,7 @@
    "ongoing": false,
    "loc": "Perth Station",
    "stops": "Perth Station (Yanchep line runs from here to facilitate Mandurah line works)",
-   "impact": "Sun 10 Jan to Thu 14 Jan 2027, Yanchep line runs from Perth Station to facilitate works on the Mandurah line",
+   "impact": "Nightly Sun 10 to Tue 12 Jan and Thu 14 Jan 2027, Yanchep line runs from Perth Station Platform 9 to facilitate works on the Mandurah line",
    "url": "https://www.transperth.wa.gov.au/Service-Updates/Service-Update-Details/26352",
    "pts": [
     [
@@ -170,14 +171,14 @@
    ],
    "mode": "train",
    "sev": "medium",
-   "title": "Airport, Ellenbrook & Midland Lines - Day Closure (Perth-High Wycombe, Perth-Ellenbrook, Perth-Midland)",
+   "title": "Airport, Ellenbrook & Midland Lines - Day Closure (Claremont-High Wycombe, Perth-Ellenbrook, Perth-Midland)",
    "routes": "Airport, Ellenbrook & Midland lines",
    "start": "2027-01-17",
    "end": "2027-01-17",
    "ongoing": false,
    "loc": "Perth Station",
-   "stops": "Perth Station (lines disrupted Perth-High Wycombe, Perth-Ellenbrook, Perth-Midland)",
-   "impact": "Sun 17 Jan 2027, day closure, Airport, Ellenbrook and Midland lines disrupted from Perth to High Wycombe, Ellenbrook and Midland",
+   "stops": "Perth Station (lines disrupted Claremont-High Wycombe, Perth-Ellenbrook, Perth-Midland)",
+   "impact": "Sun 17 Jan 2027, first to last service, Airport line closed Claremont to High Wycombe (Perth Underground to Claremont trains resume at night), Ellenbrook and Midland lines closed from Perth; replacement buses 901, 902 and 903 from Perth Busport Zone B",
    "url": "https://www.transperth.wa.gov.au/Service-Updates/Service-Update-Details/26354",
    "pts": [
     [
@@ -1123,73 +1124,23 @@
    ]
   },
   {
-   "id": "26490",
+   "id": "26562",
    "zones": [
     "central",
     "west"
    ],
    "mode": "bus",
    "sev": "medium",
-   "title": "CBD and Kings Park Bus and Blue CAT Stops Not in Use - City of Perth New Year's Eve Event (Thu 31 Dec)",
-   "routes": "Routes 30, 31, 34, 35, 40, 41, 42, 43, 935, 950, 980, 950X and Blue CAT",
-   "start": "2026-12-31",
-   "end": "2026-12-31",
+   "title": "Route 935 - Kings Park Stops Not in Use (Fri 8 Jan night)",
+   "routes": "Route 935",
+   "start": "2027-01-08",
+   "end": "2027-01-08",
    "ongoing": false,
-   "loc": "William St, St Georges Tce, Barrack St, Fraser Av and Kings Park, Perth",
-   "stops": "22 City stops (Perth, West Perth and Kings Park): William St Stands 1-7, Barrack St Hay St Mall CAT 20, Barrack Square CAT 2, St Georges Tce Stands 1 and 32 and Mount St CATs, Malcolm St Harvest Tce CATs 23/29, Fraser Av CATs 24/25/27/28, Wadjuk Way Kings Park CAT 26 and War Memorial; Kings Park Rd Dumas House CAT 44 is the temporary Route 935 terminus",
-   "impact": "Thu 31 Dec for the 2026 City of Perth New Year's Eve Event: Blue CAT stops not in use from 1.45pm until last service; Route 935 Kings Park stops closed from 4.00pm (trips terminate at Dumas House CAT 44); William St stands not in use from 5.00pm for Routes 34, 40, 41, 42, 43, 950, 950X and 980 (use Wellington St stands or Elizabeth Quay Bus Station); Route 35 does not operate from 5.00pm; Routes 30 and 31 also lose Labouchere Rd stops in South Perth",
-   "url": "https://www.transperth.wa.gov.au/Service-Updates/Service-Update-Details/26490",
+   "loc": "Kings Park, Mount St and Harvest Tce",
+   "stops": "7 stops: St Georges Tce Mount St CAT 22, Malcolm St Harvest Tce CAT 23, Wadjuk Way War Memorial, Fraser Av CATs 24, 25, 27 and 28",
+   "impact": "Fri 8 Jan 2027 from 10pm until last service, Route 935 stops not in use for road closures; use St Georges Tce Stand 32 CAT 21, Dumas House CAT 44 or Harvest Terrace CAT 29; minor delays possible",
+   "url": "https://www.transperth.wa.gov.au/Service-Updates/Service-Update-Details/26562",
    "pts": [
-    [
-     -31.95328722144085,
-     115.85719555587816,
-     "William St Stand 1"
-    ],
-    [
-     -31.953881111828135,
-     115.85693388856403,
-     "William St Stand 2, Perth"
-    ],
-    [
-     -31.95433496046869,
-     115.85674668937388,
-     "William St Stand 3, Perth"
-    ],
-    [
-     -31.952743212460152,
-     115.85728115027075,
-     "William St Stand 4, Perth"
-    ],
-    [
-     -31.952896111312807,
-     115.85720166713095,
-     "William St Stand 5"
-    ],
-    [
-     -31.9530677782682,
-     115.85714055512929,
-     "William St Stand 6"
-    ],
-    [
-     -31.953244443288398,
-     115.8570049997135,
-     "William St Stand 7, Perth"
-    ],
-    [
-     -31.954076111470318,
-     115.86059666704077,
-     "Barrack St Hay St Mall CAT 20"
-    ],
-    [
-     -31.95958397813097,
-     115.85787136078143,
-     "Barrack Square CAT 2"
-    ],
-    [
-     -31.953420000511684,
-     115.85221777785313,
-     "St Georges Tce Stand 32 - CAT 21"
-    ],
     [
      -31.952718333253852,
      115.85003888864419,
@@ -1199,6 +1150,11 @@
      -31.953021111270957,
      115.84749277764142,
      "Malcolm St Harvest Terrace CAT 23"
+    ],
+    [
+     -31.959721170078446,
+     115.8412503805467,
+     "Wadjuk Way - Kings Park War Memorial, Kings Park"
     ],
     [
      -31.954666110554502,
@@ -1211,44 +1167,83 @@
      "Fraser Old Tea Pavillion CAT 25"
     ],
     [
-     -31.95978555656261,
-     115.84228444405336,
-     "Wadjuk Way Kings Park CAT 26"
-    ],
-    [
-     -31.95311222150491,
-     115.85191555570708,
-     "St Georges Tce Stand 1 - CAT 31"
-    ],
-    [
-     -31.952426626709602,
-     115.84981738118954,
-     "St Georges Tce Mount Street CAT 30"
-    ],
-    [
-     -31.952802221728394,
-     115.84747000024662,
-     "Malcolm St Harvest Terrace CAT 29"
-    ],
-    [
-     -31.954746666667006,
-     115.84425499984293,
-     "Fraser Avenue CAT 28"
-    ],
-    [
      -31.95747944418419,
      115.84406055583065,
      "Fraser Ave Old Tea Pavilion CAT 27"
     ],
     [
-     -31.959721170078446,
-     115.8412503805467,
-     "Wadjuk Way - Kings Park War Memorial, Kings Park"
+     -31.954746666667006,
+     115.84425499984293,
+     "Fraser Avenue CAT 28"
+    ]
+   ]
+  },
+  {
+   "id": "26563",
+   "zones": [
+    "central"
+   ],
+   "mode": "cat",
+   "sev": "medium",
+   "title": "Blue CAT - Aberdeen St Stops Not in Use (Fri 8 Jan)",
+   "routes": "Blue CAT",
+   "start": "2027-01-08",
+   "end": "2027-01-08",
+   "ongoing": false,
+   "loc": "Aberdeen St, Northbridge and Perth",
+   "stops": "10 stops, both directions: TAFE East and West, Aberdeen Street, Aberdeen Street Car Park and Russell Square (CAT 6 to 10 and 14 to 18)",
+   "impact": "Fri 8 Jan 2027 (no times given), Blue CAT stops on Aberdeen St not in use for road closures; use WA Museum Boola Bardip CAT 5 or 19, or Fitzgerald Street CAT 11 or 13; minor delays possible",
+   "url": "https://www.transperth.wa.gov.au/Service-Updates/Service-Update-Details/26563",
+   "pts": [
+    [
+     -31.948350763078142,
+     115.86275728160237,
+     "TAFE East CAT 6"
     ],
     [
-     -31.953573333323824,
-     115.84319388953094,
-     "Kings Park Rd Dumas House CAT 44"
+     -31.947508894623287,
+     115.86092720005556,
+     "TAFE West CAT 7"
+    ],
+    [
+     -31.946621435839667,
+     115.8590299875435,
+     "Aberdeen Street CAT 8"
+    ],
+    [
+     -31.945842598227806,
+     115.85732797014971,
+     "Aberdeen Street Car Park CAT 9"
+    ],
+    [
+     -31.945041111518663,
+     115.8556144434755,
+     "Russell Square CAT 10"
+    ],
+    [
+     -31.94823388833065,
+     115.86281555608876,
+     "TAFE East CAT 18"
+    ],
+    [
+     -31.947540000172555,
+     115.86131166668623,
+     "TAFE West CAT 17"
+    ],
+    [
+     -31.946586667128415,
+     115.85918277823991,
+     "Aberdeen Street CAT 16"
+    ],
+    [
+     -31.945833686728047,
+     115.85756135365774,
+     "Aberdeen Street Car Park CAT 15"
+    ],
+    [
+     -31.944860079874044,
+     115.85545046749293,
+     "Russell Square CAT 14"
     ]
    ]
   }
@@ -1967,6 +1962,7 @@
   },
   "2026-12-25: 26511 Routes 588/589 (Mandurah NYE); 26512 Route 15 (Oxford St/Newcastle St, Leederville; the West Perth stops are alternatives only); 26457, 26317, 26379, 26399, 26340, 26327, 26286, 26210, 26148, 26133, 26082 and the other long-running bus items (all affected stops outside the City)",
   "26534 and 26512 Route 15 (closed stops all Leederville; only West Perth alternatives), 26529, 26545, 26546, 26547, 26457, 26317 (Palmyra, Bicton, Attadale, Applecross, East Victoria Park), 26399 (Bull Creek), 26427, 26511 (Rockingham, Mandurah), 26210, 26286, 24934, 23219 (all affected stops outside the City)",
-  "26350, 26355, 26356, 26357, 26358, 26359, 26360 train closures (Victoria Park-Byford, Joondalup/Clarkson-Yanchep, Cannington-Byford, Claremont-Fremantle, Bayswater-Midland: no City station affected)"
+  "26350, 26355, 26356, 26357, 26358, 26359, 26360 train closures (Victoria Park-Byford, Joondalup/Clarkson-Yanchep, Cannington-Byford, Claremont-Fremantle, Bayswater-Midland: no City station affected)",
+  "2027-01-01: 26490 NYE CBD and Kings Park stops (ended 31 Dec) dropped; 26562 Route 935 and 26563 Blue CAT (8 Jan) added. Checked and excluded: 26549 Route 28 (Floreat/Mount Claremont), 26555 Route 31 (Salter Point), 26556 Route 41 (Maylands), 26534 Route 15 (Leederville; West Perth stops are alternatives only), 26526, 26527, 26529-26532, 26535-26542, 26545-26547, 26550-26554, 26557-26561, 26515-26517 (all affected stops outside the City), 26350 and 26355-26360 train closures (no City station affected)"
  ]
 }
