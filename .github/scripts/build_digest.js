@@ -142,7 +142,7 @@ const INK = "#12303F", PETROL = "#004F71", GREY = "#5E7986";
 const link = it => it.url ? `<a href="${esc(it.url)}" target="_blank"><span style="color:${PETROL};text-decoration:underline;">${esc(it.t)}</span></a>` : esc(it.t);
 // h1, not h2: the frame above has no text, so this is the page's only main heading (SEO, 28 Nov 2026).
 let html = `<h1 class="font_2" style="${F}font-size:28px;line-height:1.3em;"><span style="color:${PETROL};${F}font-weight:700;">East Perth this week</span></h1>`;
-html += `<p class="font_8" style="${F}font-size:15px;line-height:1.6em;"><span style="color:${GREY};${F}">Updated ${esc(asOf)}, from City of Perth public notices and local event listings.${esc(pulledNote)} The Hub above has the map and every detail.</span></p>`;
+html += `<p class="font_8" style="${F}font-size:15px;line-height:1.6em;"><span style="color:${GREY};${F}">Updated ${esc(asOf)}, from City of Perth public notices and local event listings.${pulledNote ? " " + esc(pulledNote) : ""} The Hub above has the map and every detail.</span></p>`;
 for (const s of sections) {
   html += `<h3 class="font_5" style="${F}font-size:20px;line-height:1.4em;"><span style="color:${PETROL};${F}font-weight:700;">${esc(s.h)}</span></h3><ul class="font_8">`;
   for (const it of s.items) html += `<li style="${F}font-size:16px;line-height:1.6em;"><p class="font_8" style="${F}font-size:16px;line-height:1.6em;"><span style="color:${INK};${F}"><span style="font-weight:700;">${link(it)}</span>. ${esc(it.d)}</span></p></li>`;
