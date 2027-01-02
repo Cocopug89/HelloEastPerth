@@ -132,8 +132,8 @@
       { id: "EV-2026/184",
         set: { url: "https://roadnationals.org.au/the-event/road-closures",
                desc: "Sporting event over consecutive days at different venues: Fri 8 Jan criterium in Northbridge; Sat 9 Jan road race, Kings Park and CBD; Sun 10 Jan Gran Fondo and road race.",
-               impact: "Approx. 50,000 attendees across the three days. Road closures: Fri 8 Jan, Francis, Lake, James, Aberdeen and William St in Northbridge, the first from 3am and most until 10pm. Sat 9 Jan, St Georges Tce (Barrack St to Malcolm St) and William St (Hay St to Birdiya Dr) 5am-5:30pm, Kings Park Rd (Colin St to Malcolm St), Malcolm St and St Georges Tce from Milligan St to Malcolm St 4am-5:30pm. Sun 10 Jan, the same streets from the same times until 7:30pm, plus The Esplanade (Barrack St to William St) 6am-10:30am. More streets on the organiser's page. No East Perth street is on that list, but some East Perth bus stops close on both weekend days." },
-        why: "2027 Road Nationals. The record had no road closures and still said dates tentative. Main streets and times from the organiser's road closures page, and East Perth stops from Transperth updates 26497 and 26498, read 2 Jan 2027." },
+               impact: "Approx. 50,000 attendees across the three days. Road closures each day: see the separate closure entries." },
+        why: "2027 Road Nationals. The record had no road closures and still said dates tentative. Link is the organiser's road closures page, read 2 Jan 2027. Streets and times are in the two RC-2027-ROADNATS seeds below." },
     ],
 
     /* ---- replace: one scraped record that is actually several ---- */
@@ -156,6 +156,21 @@
          own event pages, 31 Jul 2026. Road CLOSURES are deliberately not claimed: Main Roads has
          not been checked, so these describe congestion, parking pressure and pedestrian volume. */
       disruptions: [
+        /* 2027 Road Nationals. The City notices list had no closure notice for it on 2 Jan 2027. Streets and times
+           from the organiser's road closures page, read 2 Jan 2027. Pins reused: Lake St from RC-2027-LAKEST-17JAN,
+           St Georges Tce from the Stand 31 stop in pta-data.js. */
+        { id: "RC-2027-ROADNATS-08JAN", cat: "roadclosure", sev: "high", zone: "central",
+          title: "Road Nationals: Northbridge road closures (Fri 8 Jan)",
+          loc: "Lake, Francis, James, Aberdeen and William St, Northbridge",
+          start: "08/01/2027", end: "08/01/2027", lat: -31.94746, lng: 115.85707, url: "https://roadnationals.org.au/the-event/road-closures",
+          desc: "Road closures for the criterium, 2027 Road National Championships.",
+          impact: "Closed until about 10pm: from 3am, Lake St (James St to Newcastle St) and Francis St (Parker St to William St); from 7am, Aberdeen St (Palmerston St to William St), James St (Melbourne St to William St), Lake St (Roe St to James St). William St (James St to Newcastle St) also closes, from 8:45am. More streets on the organiser's page." },
+        { id: "RC-2027-ROADNATS-09JAN", cat: "roadclosure", sev: "high", zone: "central",
+          title: "Road Nationals: CBD and Kings Park road closures (Sat 9 and Sun 10 Jan)",
+          loc: "St Georges Tce, William St, Malcolm St, Kings Park Rd and Mounts Bay Rd, Perth",
+          start: "09/01/2027", end: "10/01/2027", lat: -31.95416, lng: 115.85452, url: "https://roadnationals.org.au/the-event/road-closures",
+          desc: "Road closures for the road races, 2027 Road National Championships. No East Perth street is on the organiser's list, but some East Perth bus stops close on both days.",
+          impact: "From 5am both days: St Georges Tce (Barrack St to Malcolm St), William St (Hay St to Birdiya Dr), Mounts Bay Rd eastbound (Stirling Hwy to Birdiya Dr). From 4am: Kings Park Rd (Colin St to Malcolm St), Malcolm St, and St Georges Tce from Milligan St to Malcolm St. Reopening about 5:30pm Saturday and 7:30pm Sunday. Sunday only: The Esplanade (Barrack St to William St) 6am-10:30am. More streets on the organiser's page." },
         { id: "OB-2026/STADIUM-20260805", cat: "obstruction", sev: "medium", zone: "east",
           title: "Optus Stadium: AC Milan v Inter (Milan Derby) - East Perth access impacts",
           loc: "Nelson Ave / Plain St / Riverside Dr, East Perth WA 6004",
