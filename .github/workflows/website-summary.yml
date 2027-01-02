@@ -1,0 +1,55 @@
+name: Website summary
+
+# Rebuilds digest.json, the "East Perth this week" text on the EPCG website, from the Hub's own data files.
+# A plain script: no AI, no outside sites. Runs after any data change and just after midnight Perth time.
+# Writes digest.json and nothing else. If the script fails or the result looks wrong, the last good one stays.
+on:
+  push:
+    branches: [main]
+    paths: [hub-data.js, epcg-manual.js, consultations.js, digest.json, ".github/scripts/build_digest.js", ".github/workflows/website-summary.yml"]
+  schedule:
+    - cron: "17 16 * * *"     # 12:17am Perth
+    - cron: "43 22 * * *"     # 6:43am Perth, in case the first is skipped
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: website-summary
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      TZ: Australia/Perth
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Build, check and save
+        run: |
+          set -euo pipefail
+          for try in 1 2 3; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            node .github/scripts/build_digest.js . 2> /tmp/warn || { cat /tmp/warn; exit 1; }
+            if [ -s /tmp/warn ]; then cat /tmp/warn; echo "Manual corrections did not apply. Keeping the last summary."; exit 1; fi
+            node -e '
+              const d = JSON.parse(require("fs").readFileSync("digest.json", "utf8"));
+              const today = new Date().toLocaleDateString("en-CA");
+              const items = d.sections.reduce((n, s) => n + s.items.length, 0);
+              if (d.generated !== today || items < 3 || !d.html.includes("East Perth this week")) {
+                console.error("Summary looks wrong", d.generated, today, items); process.exit(1); }
+              console.log(d.summary);'
+            if git diff --quiet -- digest.json; then echo "No change."; exit 0; fi
+            git -c user.name="Website summary (GitHub)" -c user.email="noreply@github.com" commit -qm "Website summary: $(date +%F)" -- digest.json
+            if git push -q origin HEAD:main; then
+              gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" --jq .status
+              exit 0
+            fi
+            sleep 5
+          done
+          echo "Could not save after three tries."; exit 1
