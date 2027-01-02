@@ -129,6 +129,11 @@
                url: "https://perth.wa.gov.au/public-notices/road-closure---optus-stadium-big-bash-league---4-january",
                impact: "4:30pm-10pm in East Perth: Trafalgar Rd, Nile St, Sailani Ave and part of Waterloo Cres. Burswood side: Camfield Dr, one section 12:45pm-10:15pm and the other 4:30pm-10:15pm." },
         why: "Scorchers v Brisbane Heat, 4 January. The record had no streets or times. Streets and times read from the City notice on 1 Jan 2027." },
+      { id: "EV-2026/184",
+        set: { url: "https://roadnationals.org.au/the-event/road-closures",
+               desc: "Sporting event over consecutive days at different venues: Fri 8 Jan criterium in Northbridge; Sat 9 Jan road race, Kings Park and CBD; Sun 10 Jan Gran Fondo and road race.",
+               impact: "Approx. 50,000 attendees across the three days. Road closures: Fri 8 Jan, Francis, Lake, James, Aberdeen and William St in Northbridge, the first from 3am and most until 10pm. Sat 9 Jan, St Georges Tce (Barrack St to Malcolm St) and William St (Hay St to Birdiya Dr) 5am-5:30pm, Kings Park Rd (Colin St to Malcolm St), Malcolm St and St Georges Tce from Milligan St to Malcolm St 4am-5:30pm. Sun 10 Jan, the same streets from the same times until 7:30pm, plus The Esplanade (Barrack St to William St) 6am-10:30am. More streets on the organiser's page. No East Perth street is on that list, but some East Perth bus stops close on both weekend days." },
+        why: "2027 Road Nationals. The record had no road closures and still said dates tentative. Main streets and times from the organiser's road closures page, and East Perth stops from Transperth updates 26497 and 26498, read 2 Jan 2027." },
     ],
 
     /* ---- replace: one scraped record that is actually several ---- */
