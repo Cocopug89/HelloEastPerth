@@ -22,9 +22,10 @@
  * the pipeline ever does start applying it the results are identical (both are idempotent and
  * dedupe by id). Belt and braces, deliberately.
  *
- * THREE OPERATIONS
+ * FOUR OPERATIONS
  *   overrides  patch named fields on a record that already exists, matched by id
  *   replace    remove a record by id and substitute one or more records
+ *   eventOverrides  patch a What's On listing, matched by href
  *   seed       add records no scrape can produce (target: disruptions | events | notices)
  *
  * Anything with an `end` (disruptions) in the past is dropped automatically, so a finished event
@@ -134,6 +135,17 @@
                desc: "Sporting event over consecutive days at different venues: Fri 8 Jan criterium in Northbridge; Sat 9 Jan road race, Kings Park and CBD; Sun 10 Jan Gran Fondo and road race.",
                impact: "Approx. 50,000 attendees across the three days. Road closures each day: see the separate closure entries." },
         why: "2027 Road Nationals. The record had no road closures and still said dates tentative. Link is the organiser's road closures page, read 2 Jan 2027. Streets and times are in the two RC-2027-ROADNATS seeds below." },
+      { id: "EV-2026/327",
+        set: { impact: "Approx. 60,000 attendees across the season, 10am-10pm. SkyVista Observation Wheel: 10am-9:30pm daily, 2-31 January 2027." },
+        why: "SkyVista January hours. Read on the organiser's page (rideskyvista.com.au), 2 Jan 2027." }
+    ],
+
+    /* ---- eventOverrides: patch a What's On listing, matched by exact href. `from` is the value being
+       corrected: once the pulled listing no longer says that, the source has changed and the patch stands down. ---- */
+    eventOverrides: [
+      { href: "https://www.visitperth.com/events/riverside-nights-fun-fair/",
+        from: { date: "26 Dec - 31 Jan" }, set: { date: "26 Dec - 25 Jan" },
+        why: "The fair ends 25 January. The organiser's site says so (riversidenightsfunfair.com.au, read 2 Jan 2027), and so does the text of the Visit Perth page; only that page's date field says 31 January. The SkyVista wheel does run to 31 January." }
     ],
 
     /* ---- replace: one scraped record that is actually several ---- */
@@ -212,7 +224,33 @@
         { title: "Meditative Poetry Writing Circle", key: "1244302605589",
           href: "https://www.eventbrite.com.au/e/meditative-poetry-writing-circle-tickets-1244302605589",
           date: "23 Jan", venue: "Kinky Lizard Espresso Bar, Royal St, East Perth", zone: "east",
-          cat: "Workshops & Talks", dres: 1, last: "2027-01-23" }
+          cat: "Workshops & Talks", dres: 1, last: "2027-01-23" },
+        /* Sport at the WACA Ground, Optus Stadium and HBF Park: no puller reads these fixtures. Dates and
+           times read on the WA Cricket, Optus Stadium and HBF Park pages, 2 Jan 2027. */
+        { title: "WNCL: Western Australia Women v Victoria Women (1pm to 9pm)",
+          href: "https://wacricketmembership.com.au/events/",
+          date: "08 Jan", venue: "WACA Ground", zone: "east",
+          cat: "Sport", dres: 1, last: "2027-01-08" },
+        { title: "WNCL: Western Australia Women v Victoria Women (1pm to 9pm)",
+          href: "https://wacricketmembership.com.au/events/",
+          date: "10 Jan", venue: "WACA Ground", zone: "east",
+          cat: "Sport", dres: 1, last: "2027-01-10" },
+        { title: "Perth Scorchers v Brisbane Heat (first ball 6:15pm)",
+          href: "https://optusstadium.com.au/whats-on/perth-scorchers-v-brisbane-heat",
+          date: "04 Jan", venue: "Optus Stadium", zone: "east",
+          cat: "Sport", dres: 1, last: "2027-01-04" },
+        { title: "Perth Scorchers v Melbourne Renegades (first ball 4:15pm)",
+          href: "https://optusstadium.com.au/whats-on/perth-scorchers-v-melbourne-renegades",
+          date: "13 Jan", venue: "Optus Stadium", zone: "east",
+          cat: "Sport", dres: 1, last: "2027-01-13" },
+        { title: "Perth Glory v Macarthur FC (6:45pm)",
+          href: "https://www.hbfpark.com.au/events",
+          date: "08 Jan", venue: "HBF Park", zone: "other",
+          cat: "Sport", dres: 1, last: "2027-01-08" },
+        { title: "Perth Glory v Central Coast Mariners (6:45pm)",
+          href: "https://www.hbfpark.com.au/events",
+          date: "16 Jan", venue: "HBF Park", zone: "other",
+          cat: "Sport", dres: 1, last: "2027-01-16" }
       ],
 
       /* SOURCE GAP: HUB.notices carries CITY OF PERTH statutory notices only, and consultations.js
@@ -275,6 +313,15 @@
     (M.seed.disruptions || []).forEach(function (rec) {
       if (past(rec.end)) return;
       if (findIdx(H.disruptions, rec.id) < 0) H.disruptions.push(rec);
+    });
+
+    /* eventOverrides */
+    (M.eventOverrides || []).forEach(function (o) {
+      (H.events || []).forEach(function (e) {
+        if (!e || e.href !== o.href) return;
+        if (o.from && Object.keys(o.from).some(function (k) { return e[k] !== o.from[k]; })) return;
+        Object.keys(o.set).forEach(function (k) { e[k] = o.set[k]; });
+      });
     });
 
     /* seed - events (dropped the day after `last`; skipped when a PULLED record has the same href, or its href
